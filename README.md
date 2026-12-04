@@ -17,7 +17,7 @@ Compare public quotes and trades across **12 configured market data venues**. Op
 
 > **How does AGG add up open interest?** In a synthetic test, 2 Bybit contracts at 1 BTC each and 100 OKX contracts at 0.01 BTC each give **2 BTC + 1 BTC = 3 BTC of open interest**. The different contract sizes explain why the engine converts the quantities first. [Check the calculation](tests/test_aggregation.py)
 
-**Unsigned Windows x64 beta.** [Download OptionMesh 0.1.6](https://github.com/0xinmarket/OptionMesh/releases/download/v0.1.6/OptionMesh-Windows-x64.exe). Windows may warn or block installation depending on your settings. OptionMesh is free for personal use. Professional or commercial use requires prior written permission. [License](LICENSE)
+**Unsigned Windows x64 beta.** [Download OptionMesh 0.1.7](https://github.com/0xinmarket/OptionMesh/releases/download/v0.1.7/OptionMesh-Windows-x64.exe). Windows may warn or block installation depending on your settings. OptionMesh is free for personal use. Professional or commercial use requires prior written permission. [License](LICENSE)
 
 <p align="center">
   <a href="https://www.optionmesh.io/"><img src="docs/readme/website.svg" alt="Visit the OptionMesh website" height="38"></a>
@@ -247,7 +247,7 @@ Read one expiry down the matrix to see how implied volatility varies by strike. 
 
 ## Windows installation
 
-The Windows x64 beta is unsigned and free for personal use. It opens without an OptionMesh account or activation key. After qualification and publication, this section will link to the installer and checksum on the exact GitHub release.
+The Windows x64 beta is unsigned and free for personal use. It opens without an OptionMesh account or activation key. Get the installer and its SHA-256 checksum from the [v0.1.7 GitHub release](https://github.com/0xinmarket/OptionMesh/releases/tag/v0.1.7).
 
 1. Find **`OptionMesh-Windows-x64.exe`** and the SHA-256 checksum for that version. Compare the file’s hash with the published checksum. Windows may show a warning or block an unsigned installer, depending on your settings.
 2. Run the installer for your Windows account. The terminal opens when installation finishes.
@@ -257,16 +257,21 @@ Preferences, retained market history, Academy notes and lesson progress belong t
 
 ## Command line for agents
 
-The Windows beta includes the desktop app, a read-only CLI and the local engine, with no separate Python download. The CLI reads market data and diagnostics from the same local engine as the desktop panels. See the [CLI guide](docs/agent-cli.md) for setup and commands.
-
-In the **development build**, run the following from the application directory. The first command describes the available commands and parameters as JSON and works with the terminal closed. The second asks the running desktop engine for up to five BTC chain rows from Deribit.
+The Windows beta includes a read-only CLI that uses the same local engine as the desktop app. In PowerShell, find the installed CLI from the **OptionMesh Terminal** Start menu shortcut.
 
 ```powershell
-.\resources\engine\optionmesh.exe capabilities
-.\resources\engine\optionmesh.exe option-chain --symbol BTC --mode RAW --venue deribit --limit 5
+$programs = [Environment]::GetFolderPath('Programs')
+$link = Join-Path $programs 'OptionMesh Terminal.lnk'
+$desktopExe = (New-Object -ComObject WScript.Shell).CreateShortcut($link).TargetPath
+$cli = Join-Path (Split-Path -Parent $desktopExe) 'resources\engine\optionmesh.exe'
+
+& $cli capabilities
+& $cli status
 ```
 
-For market reads, check the exit code and the JSON `ok` field, then inspect the timestamps and coverage in `data`. Preserve the distinction between a missing field, a measured zero and an empty result. A successful request can return partial or retained observations. The installed CLI guide will accompany the first qualified public release that includes it.
+`capabilities` lists the available commands and filters as JSON, even when the terminal is closed. Open OptionMesh Terminal before running `status` or requesting market data. Check the exit code and the JSON `ok` field. For market reads, check observation timestamps and coverage before using the result.
+
+[CLI guide](docs/agent-cli.md) · [OptionMesh CLI skill](.agents/skills/optionmesh-cli/SKILL.md)
 
 ## Build from source
 
