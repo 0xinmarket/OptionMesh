@@ -34,6 +34,7 @@ import { preloadStartupModules, type StartupPreloadProgress, type StartupPreload
 import { getResourceSnapshot, loadResource, preloadResource, useTerminalResource } from './lib/terminalStore'
 import { immediateIdlePreloadNeighbors } from './lib/idleModulePreload'
 import { useMarketUpdateStream } from './lib/useMarketUpdates'
+import { marketFeedLabel } from './lib/marketFeedLabel'
 import { desktopBridge, isDesktopRuntime, type DesktopEngineStatus } from './lib/desktopBridge'
 import { setDesktopBackedLocalStorage, synchronizeDesktopPreferences } from './lib/desktopPreferences'
 import { DesktopUpdates } from './components/DesktopUpdates'
@@ -651,16 +652,7 @@ function TerminalApp({ engineReady = true }: { engineReady?: boolean } = {}) {
   }
   const activeSearchResult = searchOpen && normalizedSearch ? searchResults[searchActiveIndex] : undefined
   const activeSearchId = activeSearchResult ? `${searchListboxId}-option-${searchActiveIndex}` : undefined
-  const backendFeedState = (bootstrap?.service_state ?? 'SYNCHRONIZING').toUpperCase()
-  const transportFeedState = (bootstrap?.transport_state ?? '').toUpperCase()
-  const realtimeFeedConnected = transportFeedState === 'CONNECTED' && marketUpdates.socketState === 'OPEN'
-  const feedState = !online ? 'LIVE DATA UNAVAILABLE'
-    : !engineReady || bootError ? 'LOCAL ENGINE UNAVAILABLE'
-    : realtimeFeedConnected
-    ? 'LIVE'
-    : bootstrap && marketUpdates.socketState !== 'OPEN' && backendFeedState === 'LIVE'
-      ? 'RECONNECTING'
-      : backendFeedState
+  const feedState = marketFeedLabel(online, engineReady && !bootError, bootstrap, marketUpdates.socketState)
   const feedIsLive = feedState === 'LIVE'
   const snapshotBackedPages = new Set<Page>(['overview', 'gex', 'volatility', 'contract-lookup', 'market-tide', 'options-chain'])
   const headerChainDescriptor = useMemo(() => (page === 'volatility' ? volatilityDisplayResource : page === 'options-chain' ? optionChainQuotesResource : volatilityChainResource)(mode, bootstrap?.session_id ?? '', rawVenues, globalTicker), [page, mode, bootstrap?.session_id, rawVenues, globalTicker])

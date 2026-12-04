@@ -4,6 +4,7 @@
 
 - OptionMesh opens directly without an activation step.
 - Academy and locally retained market data are available offline.
+- The data feed reports when live data is unavailable, even if Windows still reports a local network connection.
 - The update arrow shows available Windows beta releases and offers a direct download of the selected installer.
 - The Windows beta installer opens OptionMesh when installation finishes. To update, save your work and close OptionMesh before opening the downloaded installer.
 - Closing OptionMesh waits for Academy notes and preferences to be saved. If saving fails, the terminal stays open so you can retry.
