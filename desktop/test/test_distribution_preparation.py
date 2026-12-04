@@ -169,7 +169,7 @@ class DistributionTests(unittest.TestCase):
         self.save_approval_fixture()
         approval = self.source / "public-distribution-approval.json"
         approved = approval.read_text(encoding="utf-8")
-        approval.write_text(approved.replace("fixture-lazy-val", "wrong-review"), encoding="utf-8")
+        approval.write_text(approved.replace("fixture-lightweight-charts-drawing", "wrong-review"), encoding="utf-8")
         with self.assertRaisesRegex(ValueError, "matching reviews"):
             distribution.prepare(self.repo, self.destination, require_approved=True)
         approval.write_text(approved, encoding="utf-8")
@@ -180,27 +180,15 @@ class DistributionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Distribution blocked"):
             distribution.verify_staged(self.repo, self.destination, require_approved=True)
 
-    def test_public_beta_requires_approval_and_drawing_notice_without_lazy_val(self):
-        drawing = next(component for component in self.inventory["components"]
-                       if component["name"] == "lightweight-charts-drawing")
-        drawing["provenance"] = "VERSION_TEXT_VERIFIED"
-        drawing["versionEvidence"] = {"reference": "fixture-lightweight-charts-drawing", "file": "LICENSE.txt"}
-        self.save_inventory()
-        with self.assertRaisesRegex(ValueError, "approved license"):
-            distribution.validate(self.repo, require_approved=True, public_beta=True)
+    def test_approval_requires_evidence_for_every_delivered_component(self):
         self.save_approval_fixture()
         path = self.source / "public-distribution-approval.json"
         approval = json.loads(path.read_text(encoding="utf-8"))
-        del approval["componentEvidence"][f"lazy-val@{distribution.VERSIONED_NOTICES['lazy-val']}"]
+        drawing_version = distribution.VERSIONED_NOTICES["lightweight-charts-drawing"]
+        del approval["componentEvidence"][f"lightweight-charts-drawing@{drawing_version}"]
         path.write_text(json.dumps(approval), encoding="utf-8")
-        manifest = distribution.prepare(self.repo, self.destination, require_approved=True, public_beta=True)
-        self.assertEqual(distribution.verify_staged(self.repo, self.destination, True, True), manifest)
         with self.assertRaisesRegex(ValueError, "approval does not match"):
             distribution.validate(self.repo, require_approved=True)
-        approval["componentEvidence"][f"lightweight-charts-drawing@{drawing['version']}"] = "wrong-review"
-        path.write_text(json.dumps(approval), encoding="utf-8")
-        with self.assertRaisesRegex(ValueError, "matching reviews"):
-            distribution.validate(self.repo, require_approved=True, public_beta=True)
 
     def test_unlisted_activation_file_refused(self):
         (self.notices / "activation.json").write_text("private")

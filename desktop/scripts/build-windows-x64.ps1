@@ -1,4 +1,4 @@
-param(
+﻿param(
     [switch] $DiagnosticUnsigned,
     [switch] $PublicBeta,
     [switch] $Qualification,
@@ -85,18 +85,24 @@ function Assert-CleanGitTree {
     }
 }
 
-function New-PublicBetaProject {
-    param([string] $DesktopRoot, [string] $StagingRoot, [string] $ReleaseRoot)
-    $betaRoot = Join-Path $StagingRoot 'beta-app'
-    [IO.Directory]::CreateDirectory($betaRoot) | Out-Null
-    Copy-Item -LiteralPath (Join-Path $DesktopRoot 'dist') -Destination $betaRoot -Recurse
+function New-WindowsPackageProject {
+    param([string] $DesktopRoot, [string] $StagingRoot, [string] $ReleaseRoot, [switch] $PublicBeta)
+    $appRoot = Join-Path $StagingRoot 'windows-app'
+    [IO.Directory]::CreateDirectory($appRoot) | Out-Null
+    Copy-Item -LiteralPath (Join-Path $DesktopRoot 'dist') -Destination $appRoot -Recurse
     $metadata = Get-Content -Raw -LiteralPath (Join-Path $DesktopRoot 'package.json') | ConvertFrom-Json
     $config = $metadata.build
-    $config.nsis.oneClick = $true
-    $config.nsis.allowToChangeInstallationDirectory = $false
-    $config.nsis.runAfterFinish = $true
-    $guard = (Resolve-Path -LiteralPath (Join-Path $DesktopRoot 'scripts\public-beta-installer.nsh')).Path
-    $config.nsis | Add-Member -NotePropertyName include -NotePropertyValue $guard
+    if ($PublicBeta) {
+        $config.nsis.oneClick = $true
+        $config.nsis.allowToChangeInstallationDirectory = $false
+        $config.nsis.runAfterFinish = $true
+        $guard = (Resolve-Path -LiteralPath (Join-Path $DesktopRoot 'scripts\public-beta-installer.nsh')).Path
+        $config.nsis | Add-Member -NotePropertyName include -NotePropertyValue $guard
+        $metadata.PSObject.Properties.Remove('dependencies')
+    } else {
+        & node (Join-Path $DesktopRoot 'scripts\stage-updater-runtime.mjs') $DesktopRoot $appRoot
+        if ($LASTEXITCODE -ne 0) { throw 'The verified desktop updater could not be staged.' }
+    }
     $config.directories.output = $ReleaseRoot
     $config | Add-Member -NotePropertyName electronVersion -NotePropertyValue $metadata.devDependencies.electron
     $config | Add-Member -NotePropertyName npmRebuild -NotePropertyValue $false
@@ -104,11 +110,11 @@ function New-PublicBetaProject {
     $config.win.icon = Join-Path $DesktopRoot $config.win.icon
     $config.nsis.installerIcon = Join-Path $DesktopRoot $config.nsis.installerIcon
     $config.nsis.uninstallerIcon = Join-Path $DesktopRoot $config.nsis.uninstallerIcon
-    foreach ($property in @('build', 'dependencies', 'devDependencies', 'scripts')) { $metadata.PSObject.Properties.Remove($property) }
+    foreach ($property in @('build', 'devDependencies', 'scripts')) { $metadata.PSObject.Properties.Remove($property) }
     $utf8 = [Text.UTF8Encoding]::new($false)
-    [IO.File]::WriteAllText((Join-Path $betaRoot 'package.json'), ($metadata | ConvertTo-Json -Depth 20), $utf8)
-    [IO.File]::WriteAllText((Join-Path $betaRoot 'electron-builder.json'), ($config | ConvertTo-Json -Depth 20), $utf8)
-    return $betaRoot
+    [IO.File]::WriteAllText((Join-Path $appRoot 'package.json'), ($metadata | ConvertTo-Json -Depth 20), $utf8)
+    [IO.File]::WriteAllText((Join-Path $appRoot 'electron-builder.json'), ($config | ConvertTo-Json -Depth 20), $utf8)
+    return $appRoot
 }
 
 Assert-WindowsX64
@@ -155,7 +161,6 @@ $env:OPTIONMESH_SMOKE_PYTHON = $PythonExecutable
 $distributionScript = Join-Path $PSScriptRoot 'prepare-distribution.py'
 $approvalArguments = @()
 if (-not $DiagnosticUnsigned) { $approvalArguments = @('--require-approved') }
-if ($PublicBeta) { $approvalArguments += '--public-beta' }
 & $PythonExecutable $distributionScript @approvalArguments
 if ($LASTEXITCODE -ne 0) { throw 'Distribution documents are missing, stale or awaiting approval. No output cleaned.' }
 [IO.Directory]::CreateDirectory($allowedBuildRoot) | Out-Null
@@ -240,19 +245,20 @@ Invoke-InDirectory $desktopRoot { npm.cmd run validate }
 # Build steps may synchronize generated assets. Re-check the complete source tree
 # immediately before packaging so the manifest always describes immutable inputs.
 Assert-CleanGitTree -Root $repoRoot
-if ($PublicBeta) {
-    # Building from the staged project prevents dependency discovery from falling back to the signed desktop project.
-    $betaRoot = New-PublicBetaProject -DesktopRoot $desktopRoot -StagingRoot $stagingRoot -ReleaseRoot $releaseRoot
-    $builder = Join-Path $desktopRoot 'node_modules\electron-builder\cli.js'
-    Invoke-InDirectory $betaRoot { node $builder --win nsis --x64 --publish never --config electron-builder.json }
-    $asar = Join-Path $desktopRoot 'node_modules\@electron\asar\bin\asar.js'
-    $archive = @(& node $asar list (Join-Path $releaseRoot 'win-unpacked\resources\app.asar'))
-    if ($LASTEXITCODE -ne 0 -or -not ($archive -match 'dist[\\/]main[\\/]main\.js$') -or
-        ($archive -match '[\\/]node_modules(?:[\\/]|$)')) {
-        throw 'Public beta must contain the compiled desktop app without runtime Node dependencies.'
-    }
-} else {
-    Invoke-InDirectory $desktopRoot { npx.cmd electron-builder --win nsis --x64 --publish never }
+$appRoot = New-WindowsPackageProject -DesktopRoot $desktopRoot -StagingRoot $stagingRoot -ReleaseRoot $releaseRoot -PublicBeta:$PublicBeta
+$builder = Join-Path $desktopRoot 'node_modules\electron-builder\cli.js'
+Invoke-InDirectory $appRoot { node $builder --win nsis --x64 --publish never --config electron-builder.json }
+$asar = Join-Path $desktopRoot 'node_modules\@electron\asar\bin\asar.js'
+$archive = @(& node $asar list (Join-Path $releaseRoot 'win-unpacked\resources\app.asar'))
+if ($LASTEXITCODE -ne 0 -or -not ($archive -match 'dist[\\/]main[\\/]main\.js$') -or
+    ($archive -match '[\\/]node_modules[\\/]lazy-val(?:[\\/]|$)')) {
+    throw 'The installer must contain the compiled desktop app without the third-party lazy-val package.'
+}
+if ($PublicBeta -and ($archive -match '[\\/]node_modules(?:[\\/]|$)')) {
+    throw 'Public beta must contain the compiled desktop app without runtime Node dependencies.'
+}
+if (-not $PublicBeta -and -not ($archive -match '[\\/]electron-updater[\\/]out[\\/]updater-lazy-value\.cjs$')) {
+    throw 'The installer is missing the reviewed updater runtime.'
 }
 
 $unpackedExecutable = Join-Path $releaseRoot 'win-unpacked\OptionMesh Terminal.exe'

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "PREPARED_REQUIRES_DISTRIBUTION_REVIEW",
-  "scope": "Installed frontend production dependencies, Python runtime closure and desktop electron-updater runtime closure; native attribution review remains separate.",
+  "scope": "Installed frontend production dependencies, Python runtime closure and staged desktop electron-updater runtime closure; native attribution review remains separate.",
   "referenceCommit": "7316a1145f983492be0e04a6e0bfc98c2f7780d6",
   "inputs": {
     "frontend-v2/package-lock.json": "fe2a20b1532f28b075e2ad495a9bf0646d516b65857e063e229cfeb3e34ca3ab",
@@ -2946,22 +2946,6 @@
     },
     {
       "ecosystem": "npm",
-      "name": "lazy-val",
-      "version": "1.0.5",
-      "license": "MIT",
-      "notices": [
-        {
-          "file": "desktop-npm-lazy-val-1.0.5/a5096f950984-package.json",
-          "sha256": "a5096f95098452cf6fe5c8ac9be8f13f59ab7c9f605ba5ef92c91b2c505744f0"
-        }
-      ],
-      "provenance": "VERSION_TEXT_UNRESOLVED",
-      "packageJsonSha256": "a5096f95098452cf6fe5c8ac9be8f13f59ab7c9f605ba5ef92c91b2c505744f0",
-      "versionEvidence": null,
-      "evidence": "Published gitHead b69ad4119f1b19bdab13c61ee2fcc88d46b89071 has no license text; preserved package.json declares MIT but is not a complete notice."
-    },
-    {
-      "ecosystem": "npm",
       "name": "lodash.escaperegexp",
       "version": "4.1.2",
       "license": "MIT",
@@ -3288,7 +3272,6 @@
     "desktop-npm-universalify-2.0.1/3fda5977c090-LICENSE": "3fda5977c0904e226190b4e21d64340c1731e2142d6fe5f3dee0090a216b8b63",
     "desktop-npm-js-yaml-4.3.2/a07bc24468b9-LICENSE": "a07bc24468b9654ce76a547d47a2db282d07733b715db4c73a98bd63961f9550",
     "desktop-npm-argparse-2.0.1/de4d1f2d2ad5-LICENSE": "de4d1f2d2ad5ad0cfd1657a106476b31cb5db5ef9d1ff842b237c0c81f0c8a23",
-    "desktop-npm-lazy-val-1.0.5/a5096f950984-package.json": "a5096f95098452cf6fe5c8ac9be8f13f59ab7c9f605ba5ef92c91b2c505744f0",
     "desktop-npm-lodash.escaperegexp-4.1.2/ffd8b33b3545-LICENSE": "ffd8b33b354585f4ce119f19c53728281e48a97b074491eb6bf6d5c5ff305272",
     "desktop-npm-lodash.isequal-4.5.0/e159c6d48c98-LICENSE": "e159c6d48c989185448658f276375bfb2300362ec6d4ae5525a2d49c4bcb947d",
     "desktop-npm-semver-7.7.4/4ec3d4c66cd8-LICENSE": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b",

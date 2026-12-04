@@ -15,7 +15,7 @@ INPUTS = (
     "frontend-v2/package-lock.json", "desktop/package-lock.json",
     "requirements-runtime.txt", "requirements-build.txt",
 )
-VERSIONED_NOTICES = {"lightweight-charts-drawing": "0.2.1", "lazy-val": "1.0.5"}
+VERSIONED_NOTICES = {"lightweight-charts-drawing": "0.2.1"}
 
 
 def digest(path):
@@ -71,7 +71,7 @@ def valid_public_contact(contact):
     return url.scheme == "https" and bool(url.hostname) and url.username is None and url.password is None
 
 
-def validate(repo, require_approved=False, public_beta=False):
+def validate(repo, require_approved=False):
     source = repo / "docs/distribution"
     inventory_path = source / "notices/inventory.json"
     inventory = json.loads(inventory_path.read_text(encoding="utf-8"))
@@ -107,10 +107,7 @@ def validate(repo, require_approved=False, public_beta=False):
         versioned_components = {
             f"{name}@{version}" for name, version in VERSIONED_NOTICES.items()
         }
-        allowed_components = {"highcharts", "futura"} | versioned_components
-        # The Windows beta packager verifies that its ASAR contains no Node dependencies.
-        beta_omissions = {f"lazy-val@{VERSIONED_NOTICES['lazy-val']}"} if public_beta else set()
-        required_components = allowed_components - beta_omissions
+        required_components = {"highcharts", "futura"} | versioned_components
         evidence = approval.get("componentEvidence", {})
         holder, contact = approval.get("holder"), approval.get("contact")
         holder_identified = isinstance(holder, str) and bool(holder.strip())
@@ -128,7 +125,7 @@ def validate(repo, require_approved=False, public_beta=False):
                 or not attribution_matches
                 or not valid_public_contact(contact) or contact not in license_text
                 or "Draft for approval" in license_text
-                or not isinstance(evidence, dict) or not required_components <= set(evidence) <= allowed_components
+                or not isinstance(evidence, dict) or set(evidence) != required_components
                 or any(not isinstance(value, str) or not value.strip() for value in evidence.values())):
             raise ValueError("Distribution approval does not match the license and current notices")
         required_reviews = required_components & versioned_components
@@ -145,8 +142,8 @@ def validate(repo, require_approved=False, public_beta=False):
     return selected
 
 
-def prepare(repo, destination, require_approved=False, public_beta=False):
-    selected = validate(repo, require_approved, public_beta)
+def prepare(repo, destination, require_approved=False):
+    selected = validate(repo, require_approved)
     destination = destination.resolve()
     if (repo.resolve().is_relative_to(destination)
             or destination.is_relative_to((repo / "docs").resolve())
@@ -170,8 +167,8 @@ def prepare(repo, destination, require_approved=False, public_beta=False):
     return manifest
 
 
-def verify_staged(repo, destination, require_approved=False, public_beta=False):
-    selected = validate(repo, require_approved, public_beta)
+def verify_staged(repo, destination, require_approved=False):
+    selected = validate(repo, require_approved)
     expected = [{"file": name, "bytes": path.stat().st_size, "sha256": digest(path)}
                 for path, name in selected]
     manifest = json.loads((destination / "distribution-manifest.json").read_text(encoding="utf-8"))
@@ -194,15 +191,12 @@ if __name__ == "__main__":
     operation.add_argument("--destination", type=Path)
     operation.add_argument("--verify", type=Path)
     parser.add_argument("--require-approved", action="store_true")
-    parser.add_argument("--public-beta", action="store_true")
     args = parser.parse_args()
-    if args.public_beta and not args.require_approved:
-        parser.error("--public-beta requires --require-approved")
     if args.verify:
-        result = verify_staged(REPO, args.verify, args.require_approved, args.public_beta)
+        result = verify_staged(REPO, args.verify, args.require_approved)
         print(json.dumps({"verifiedFiles": result["fileCount"]}))
     elif args.destination:
-        result = prepare(REPO, args.destination, args.require_approved, args.public_beta)
+        result = prepare(REPO, args.destination, args.require_approved)
         print(json.dumps({"status": result["status"], "fileCount": result["fileCount"]}))
     else:
-        print(json.dumps({"validatedFiles": len(validate(REPO, args.require_approved, args.public_beta))}))
+        print(json.dumps({"validatedFiles": len(validate(REPO, args.require_approved))}))

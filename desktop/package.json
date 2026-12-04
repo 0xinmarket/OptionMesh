@@ -15,7 +15,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "lint": "eslint \"src/**/*.{ts,cts}\" \"test/**/*.ts\"",
     "test": "vitest run && npm run test:release-preparation && npm run test:cache-seed-script && npm run test:installer-script && npm run test:distribution-script",
-    "test:release-preparation": "node --test test/stageWindowsCandidate.check.mjs",
+    "test:release-preparation": "node --test test/stageWindowsCandidate.check.mjs test/updaterRuntime.check.mjs",
     "test:distribution-script": "powershell -NoProfile -ExecutionPolicy Bypass -File test/distributionScript.test.ps1",
     "test:cache-seed-script": "powershell -NoProfile -ExecutionPolicy Bypass -File test/cacheSeedScript.test.ps1",
     "test:installer-script": "powershell -NoProfile -ExecutionPolicy Bypass -File test/installerSmokeScript.test.ps1",
@@ -45,7 +45,7 @@
     "productName": "OptionMesh Terminal",
     "asar": true,
     "directories": {
-      "output": "artifacts/releases/0.1.6"
+      "output": "artifacts/releases/0.1.7"
     },
     "files": [
       "dist/**",
