@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-09-11",
+  "symbols": {
+    "ADA": {
+      "official_page": "https://cardano.org/",
+      "asset_url": "https://cardano.org/img/cardano-logo-blue.svg",
+      "mode": "icon-only-extraction",
+      "transformation": "extracted only the first 30 icon paths (Path, path1..path29), excluded wordmark paths 30..36, cropped the viewBox to the icon bounds, stripped path ids, and kept #0033ad unchanged",
+      "source_sha256": "0bf123fb0410180ea5f759bd31664fdb9939481e9ffb73279d192d1ae6a0058d",
+      "final_sha256": "74b5af056d6e718cb0ccfecdbd6e441ace0003da18a31daf971e068e8c582793"
+    },
+    "AVAX": {
+      "official_page": "https://www.avax.network/",
+      "asset_url": "https://www.avax.network/favicon-light.svg",
+      "mode": "verbatim",
+      "transformation": "none; final file byte-for-byte matches the verified source SVG",
+      "source_sha256": "8843998a7b91875f3dc6027bd1383ccf97c3d1534d2f3e56d363706039146882",
+      "final_sha256": "8843998a7b91875f3dc6027bd1383ccf97c3d1534d2f3e56d363706039146882"
+    },
+    "BNB": {
+      "official_page": "https://www.bnbchain.org/en",
+      "asset_url": "https://raw.githubusercontent.com/bnb-chain/bnb-chain.github.io/main/docs/bnb-greenfield/static/img/logo.svg",
+      "mode": "verbatim",
+      "transformation": "none; final file byte-for-byte matches the verified source SVG",
+      "source_sha256": "d7900a03d83ceae34baad83d470154ee1f88167ea466a0bbc822630b55c2ecbf",
+      "final_sha256": "d7900a03d83ceae34baad83d470154ee1f88167ea466a0bbc822630b55c2ecbf"
+    },
+    "BTC": {
+      "official_page": "https://bitcoin.org/",
+      "asset_url": "https://bitcoin.org/img/icons/logotop.svg",
+      "mode": "icon-only-extraction",
+      "transformation": "extracted only the second path from the first logo group, removed the orange circle and wordmark, recropped the viewBox around the glyph, and changed fill from white to #F7931A per user choice",
+      "source_sha256": "785eb928cb63ebe7b8ab71d6930c277c3ad04fa6252ce667a939898bbb8882c6",
+      "final_sha256": "2985faa859cc86d65a70cdb2b652f535b11110cdbbb231bf0938310b18974fad"
+    },
+    "CC": {
+      "official_page": "https://www.canton.network/brand-kit-trademark-use",
+      "asset_url": "https://www.canton.network/hubfs/canton-logo-black.svg",
+      "mode": "icon-only-extraction",
+      "transformation": "extracted the first 204 official Canton symbol paths, excluded the final six white Canton wordmark paths, cropped to viewBox 0 0 329 369, and preserved official #030206 and #F3FF97 fills",
+      "source_sha256": "ed8540a4f61f5025eb0074766f84a0167b69c4281ae351c59f398a912be794d2",
+      "final_sha256": "71af7c7dcca3f64ab0b8f04378b94ab292812941adf7f4105ef2b1632f9a69fd"
+    },
+    "DOGE": {
+      "official_page": "https://dogecoin.com/",
+      "asset_url": "https://raw.githubusercontent.com/dogecoin/dogecoin/master/share/pixmaps/dogecoin128.svg",
+      "mode": "icon-only-extraction-and-recolored",
+      "transformation": "extracted only the official Dogecoin D glyph path from the source artwork, removed the coin circles and Shiba illustration, cropped the viewBox to the glyph bounds, and recolored the original white overlay to Dogecoin gold #C2A633",
+      "source_sha256": "8ba3f3514987ad1642e3ac05bcaaf43dde06bb286cdb8cd1fcf2e1efe2651b44",
+      "final_sha256": "27c2545858e4553e8c4637d62676c98c674b086394f44b6c78088e254a2e0394"
+    },
+    "ETH": {
+      "official_page": "https://ethereum.org/en/assets/",
+      "asset_url": "https://ethereum.org/images/assets/svgs/eth-diamond-purple.svg",
+      "mode": "normalized-text",
+      "transformation": "repository text normalization adds a trailing LF; SVG payload is otherwise unchanged",
+      "source_sha256": "7320e64e211db747308cc3e546e5360d42f3790b7a14fba0504573790e17f124",
+      "final_sha256": "e3a014af43787324cf496034c1b0d42e3ec8171cdf57be8e99d88951e2094b44"
+    },
+    "HYPE": {
+      "official_page": "https://hyperliquid.xyz/",
+      "asset_url": "https://raw.githubusercontent.com/hyperliquid-dex/hyperliquid-stats-web/main/public/img/logo%20copy.svg",
+      "mode": "icon-only-extraction-and-recolored",
+      "transformation": "extracted only the first brandmark path, excluded all wordmark paths, cropped the viewBox without clipping, and recolored #072723 to official light #97FCE3 for Carbon Ledger legibility; geometry unchanged",
+      "source_sha256": "2aa9a9cd8a3871231ce9241a9ca54bb678209bdc82bb23d0b00ca407123861fb",
+      "final_sha256": "9f963d7be59f6d8c6f7272089950724ee8e4662c1a90f8e2b88f977d36928c15"
+    },
+    "LTC": {
+      "official_page": "https://litecoin.org/",
+      "asset_url": "https://litecoin.org/assets/ltc-DIEMRQHk.svg",
+      "mode": "icon-only-extraction",
+      "transformation": "extracted the official Litecoin L-stroke subpath from the compound mark, removed the enclosing circular subpath, cropped the viewBox to the glyph bounds, and preserved official blue #345D9D",
+      "source_sha256": "9af8334893afd38d21e666f67097cfb156eec29a02bbea4d252970abfec26693",
+      "final_sha256": "07b26ee76ef77de5a47e8a4ea740d2b2b9b804332f0c197d98e6904b438b19db"
+    },
+    "MNT": {
+      "official_page": "https://www.mantle.xyz/",
+      "asset_url": "https://www.mantle.xyz/",
+      "mode": "icon-only-extraction",
+      "transformation": "extracted the 16 brandmark paths from the official inline 129x34 header SVG, excluded the eight Mantle wordmark paths, cropped the viewBox to 0 0 34 34, and preserved the official white fill",
+      "source_sha256": "5f62ec5b931d6845deb3e317c38e71a4e470f3ad3279ae0a0a5c864eb9d288b8",
+      "final_sha256": "f35b26d1362b855851b6ee49a5e7e280e9c4f59077cbca99992000e37ad729df"
+    },
+    "SOL": {
+      "official_page": "https://solana.com/branding",
+      "asset_url": "https://solana.com/src/img/branding/solanaLogoMark.svg",
+      "mode": "verbatim",
+      "transformation": "none; final file byte-for-byte matches the verified source SVG",
+      "source_sha256": "3d3401109aa061dec40a8659f1847817a8e647f98de1e65e76e86a95bbe1f08a",
+      "final_sha256": "3d3401109aa061dec40a8659f1847817a8e647f98de1e65e76e86a95bbe1f08a"
+    },
+    "SUI": {
+      "official_page": "https://sui.io/",
+      "asset_url": "https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/691b669368b8677fe201e79a_logo-sui.svg",
+      "mode": "icon-only-extraction",
+      "transformation": "extracted only the final fill-rule evenodd Sui droplet path, excluded the four wordmark paths, and used viewBox 0 0 26 33; white fill preserved",
+      "source_sha256": "d585f7eb21394c17ebfab1b240bf3f583ebb55185a2114ad823860c0d946b917",
+      "final_sha256": "eee411cb2994006c0363ad12ed56f2fe3abfeb436dce46932b1ec4094003e314"
+    },
+    "TRX": {
+      "official_page": "https://tron.network/",
+      "asset_url": "https://tron.network/favicon.svg",
+      "mode": "verbatim",
+      "transformation": "none; final file byte-for-byte matches the verified source SVG",
+      "source_sha256": "8d48c2ffbd6255f5f027ee977609de5aa3c534db0a55ea03b6cd426700b86fe3",
+      "final_sha256": "8d48c2ffbd6255f5f027ee977609de5aa3c534db0a55ea03b6cd426700b86fe3"
+    },
+    "XAUT": {
+      "official_page": "https://gold.tether.to/",
+      "asset_url": "https://gold.tether.to/favicon.svg",
+      "mode": "sanitized",
+      "transformation": "removed nested SVG wrapper and responsive style block; geometry and colors unchanged",
+      "source_sha256": "d77122a3d04fee641ec5ce131d9ac390bdb0ee1247d002e75df7081aadd6c2d0",
+      "final_sha256": "c388699a96243eb1f84f2ade75df45a26156e8c5a49999baa474d6d6cae0db05"
+    },
+    "XRP": {
+      "official_page": "https://github.com/XRPLF/xrpl-node-configurator",
+      "asset_url": "https://raw.githubusercontent.com/XRPLF/xrpl-node-configurator/main/public/img/xrp_symbol_white.svg",
+      "mode": "sanitized",
+      "transformation": "removed unused xmlns:xlink declaration; geometry and colors unchanged",
+      "source_sha256": "36a51f79a166abff290e1472aa1ff5dcc8789b65775cfb8e7de32c698cc3eef8",
+      "final_sha256": "066a9659513451d168ed0ee8722fc489b10d003dc493abff206c2d2da2fe5c7a"
+    },
+    "ZEC": {
+      "official_page": "https://z.cash/",
+      "asset_url": "https://z.cash/wp-content/uploads/2023/03/zcash-logo.svg",
+      "mode": "icon-only-extraction-and-recolored",
+      "transformation": "extracted only the official Zcash Z glyph, removed the enclosing gold circle, translated the glyph to a local viewBox, and recolored the original white inset to official gold #F3B724",
+      "source_sha256": "6f6c9e5284da79f50bdb70c6c99071b2462e0dd8340315e79410641dffc339f8",
+      "final_sha256": "c0068b55ac35abbbd34e3ed561d16ac972c75579bae995ef5343f1900f297c84"
+    }
+  }
+}

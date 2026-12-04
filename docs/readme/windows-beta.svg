@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="167" height="38" viewBox="0 0 167 38" role="img">
+  <title>Windows x64 beta</title>
+  <rect x=".5" y=".5" width="166" height="37" rx="8" fill="#1E2036" stroke="#686980"/>
+  <g fill="none" stroke="#E3DCFF" stroke-width="1.5" stroke-linejoin="round">
+    <rect x="11.5" y="12" width="16" height="11.5" rx="1.5"/><path d="M19.5 24v3m-4 0h8"/>
+  </g>
+  <text x="35" y="24" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Windows x64 beta</text>
+</svg>

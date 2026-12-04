@@ -1,0 +1,62 @@
+/* Dense data tables keep the complete contract context legible inside the modal. */
+.contract-rich-table th,
+.contract-rich-table td {
+  padding-right: 3px;
+  padding-left: 3px;
+  text-align: center;
+}
+
+.contract-rich-table th {
+  height: 34px;
+  color: #aeb3c4;
+  font-size: 8px;
+  line-height: 1.12;
+  white-space: normal;
+}
+
+.contract-rich-table td {
+  overflow: hidden;
+  height: 32px;
+  font-size: 9px;
+  text-overflow: ellipsis;
+}
+
+.contract-rich-table th:first-child,
+.contract-rich-table td:first-child {
+  padding-left: 8px;
+}
+
+.contract-rich-table th:last-child,
+.contract-rich-table td:last-child {
+  padding-right: 8px;
+}
+
+.contract-rich-table .contract-balance {
+  width: 54px;
+  height: 16px;
+}
+
+.contract-bear-bull {
+  display: inline-flex;
+  width: 54px;
+  height: 6px;
+  overflow: hidden;
+  vertical-align: middle;
+}
+
+.contract-bear-bull b {
+  display: block;
+  min-width: 0;
+  background: #ee4c6b;
+}
+
+.contract-bear-bull i {
+  display: block;
+  min-width: 0;
+  background: #36c7a0;
+}
+
+@media (max-width: 1250px) {
+  .contract-rich-table th { font-size: 7px; }
+  .contract-rich-table td { font-size: 8px; }
+}

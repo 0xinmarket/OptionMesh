@@ -1,0 +1,3301 @@
+{
+  "schemaVersion": 1,
+  "status": "PREPARED_REQUIRES_DISTRIBUTION_REVIEW",
+  "scope": "Installed frontend production dependencies, Python runtime closure and desktop electron-updater runtime closure; native attribution review remains separate.",
+  "referenceCommit": "7316a1145f983492be0e04a6e0bfc98c2f7780d6",
+  "inputs": {
+    "frontend-v2/package-lock.json": "25b68f977a111085193856f5b1cb0ebd16a8a156a24c8b86be549344addabca9",
+    "desktop/package-lock.json": "24e26d524d7c5d7f09a75998100b000b916cf70f054e6425e7087ef59c3a63b6",
+    "requirements-runtime.txt": "5c342ef5e7ead51d1c69775c01dea93113a1e533e04a4f5785a5438f6975d70e",
+    "requirements-build.txt": "1a8d12d120c31840fa428ac24c1acf026d104a0f94eba513f9e77faf929f22ef"
+  },
+  "components": [
+    {
+      "ecosystem": "npm",
+      "name": "@types/d3-array",
+      "version": "3.0.3",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_d3-array/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/d3-color",
+      "version": "3.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_d3-color/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/d3-delaunay",
+      "version": "6.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_d3-delaunay/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/d3-format",
+      "version": "3.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_d3-format/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/d3-geo",
+      "version": "3.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_d3-geo/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/d3-interpolate",
+      "version": "3.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_d3-interpolate/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/d3-path",
+      "version": "3.1.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_d3-path/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/d3-scale",
+      "version": "4.0.2",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_d3-scale/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/d3-shape",
+      "version": "3.1.7",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_d3-shape/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/d3-time",
+      "version": "3.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_d3-time/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/d3-time-format",
+      "version": "2.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_d3-time-format/dea926534182-LICENSE",
+          "sha256": "dea9265341829002e2c23a7372393eb2ed6e26085fb623f38a4ba0af833f30a6"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/debug",
+      "version": "4.1.13",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_debug/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/estree",
+      "version": "1.0.9",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_estree/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/estree-jsx",
+      "version": "1.0.5",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_estree-jsx/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/geojson",
+      "version": "7946.0.16",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_geojson/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/hast",
+      "version": "3.0.5",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_hast/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/katex",
+      "version": "0.16.8",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_katex/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/mdast",
+      "version": "4.0.4",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_mdast/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/ms",
+      "version": "2.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_ms/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/react",
+      "version": "19.2.18",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_react/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/unist",
+      "version": "3.0.3",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__types_unist/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@ungap/structured-clone",
+      "version": "1.4.0",
+      "license": "ISC",
+      "notices": [
+        {
+          "file": "npm-node_modules__ungap_structured-clone/dc6d4961d8b6-LICENSE",
+          "sha256": "dc6d4961d8b6ee747231582ae9c53ce1d66bf76bc9f5a28f554c0e97210953bf"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@visx/axis",
+      "version": "4.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__visx_axis/8c766533b7d4-LICENSE",
+          "sha256": "8c766533b7d4200b4dfb1a1afff396e3665460d21d7b4c34d059efcb5a332c84"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@visx/curve",
+      "version": "4.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__visx_curve/8c766533b7d4-LICENSE",
+          "sha256": "8c766533b7d4200b4dfb1a1afff396e3665460d21d7b4c34d059efcb5a332c84"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@visx/event",
+      "version": "4.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__visx_event/8c766533b7d4-LICENSE",
+          "sha256": "8c766533b7d4200b4dfb1a1afff396e3665460d21d7b4c34d059efcb5a332c84"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@visx/group",
+      "version": "4.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__visx_group/8c766533b7d4-LICENSE",
+          "sha256": "8c766533b7d4200b4dfb1a1afff396e3665460d21d7b4c34d059efcb5a332c84"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@visx/point",
+      "version": "4.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__visx_point/8c766533b7d4-LICENSE",
+          "sha256": "8c766533b7d4200b4dfb1a1afff396e3665460d21d7b4c34d059efcb5a332c84"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@visx/scale",
+      "version": "4.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__visx_scale/8c766533b7d4-LICENSE",
+          "sha256": "8c766533b7d4200b4dfb1a1afff396e3665460d21d7b4c34d059efcb5a332c84"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@visx/shape",
+      "version": "4.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__visx_shape/8c766533b7d4-LICENSE",
+          "sha256": "8c766533b7d4200b4dfb1a1afff396e3665460d21d7b4c34d059efcb5a332c84"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@visx/text",
+      "version": "4.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules__visx_text/8c766533b7d4-LICENSE",
+          "sha256": "8c766533b7d4200b4dfb1a1afff396e3665460d21d7b4c34d059efcb5a332c84"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@visx/vendor",
+      "version": "4.0.0",
+      "license": "MIT and ISC",
+      "notices": [
+        {
+          "file": "npm-node_modules__visx_vendor/8c766533b7d4-LICENSE",
+          "sha256": "8c766533b7d4200b4dfb1a1afff396e3665460d21d7b4c34d059efcb5a332c84"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "bail",
+      "version": "2.0.2",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_bail/63cb98b3f6ab-license",
+          "sha256": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "balanced-match",
+      "version": "0.4.2",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_balanced-match/a1bd5deadb6a-LICENSE.md",
+          "sha256": "a1bd5deadb6a06dd74efa852c1b8b23f63b67f2214fbe9c8bd591da51da69268"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ccount",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_ccount/63cb98b3f6ab-license",
+          "sha256": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "character-entities",
+      "version": "2.0.2",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_character-entities/63cb98b3f6ab-license",
+          "sha256": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "character-entities-html4",
+      "version": "2.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_character-entities-html4/63cb98b3f6ab-license",
+          "sha256": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "character-entities-legacy",
+      "version": "3.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_character-entities-legacy/63cb98b3f6ab-license",
+          "sha256": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "character-reference-invalid",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_character-reference-invalid/63cb98b3f6ab-license",
+          "sha256": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "classnames",
+      "version": "2.5.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_classnames/0c1c24dcc129-LICENSE",
+          "sha256": "0c1c24dcc129cb0c02ee9803cfa7a50061c236a3b59b36a714c27f3ade66d7be"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "comma-separated-tokens",
+      "version": "2.0.3",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_comma-separated-tokens/ca4662cb5d1b-license",
+          "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "commander",
+      "version": "15.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_commander/04512a63dce4-LICENSE",
+          "sha256": "04512a63dce4d2d506ad612dc0bd7681ccf6e3655f7b6eaef7dfac8323d1ec0b"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "csstype",
+      "version": "3.2.3",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_csstype/11d55bd4541c-LICENSE",
+          "sha256": "11d55bd4541c75ee7879547ac49089c489163dae49551389713c3d026cab383e"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "d3-array",
+      "version": "3.2.1",
+      "license": "ISC",
+      "notices": [
+        {
+          "file": "npm-node_modules_d3-array/faa682e3e430-LICENSE",
+          "sha256": "faa682e3e430941f958d26180458f5934a62f58dac4d70ccdd15608c15d0f884"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "d3-color",
+      "version": "3.1.0",
+      "license": "ISC",
+      "notices": [
+        {
+          "file": "npm-node_modules_d3-color/faa682e3e430-LICENSE",
+          "sha256": "faa682e3e430941f958d26180458f5934a62f58dac4d70ccdd15608c15d0f884"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "d3-delaunay",
+      "version": "6.0.2",
+      "license": "ISC",
+      "notices": [
+        {
+          "file": "npm-node_modules_d3-delaunay/582c3022bd01-LICENSE",
+          "sha256": "582c3022bd01942336095f92b58a90b1be624dc547d987555c6c956512dd24c1"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "d3-format",
+      "version": "3.1.0",
+      "license": "ISC",
+      "notices": [
+        {
+          "file": "npm-node_modules_d3-format/e008c5e25a6b-LICENSE",
+          "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "d3-geo",
+      "version": "3.1.0",
+      "license": "ISC",
+      "notices": [
+        {
+          "file": "npm-node_modules_d3-geo/c53822a70309-LICENSE",
+          "sha256": "c53822a70309da589d4a7821c3a0dfc9449bbb4429cecaa295e0cb0461b950c9"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "d3-interpolate",
+      "version": "3.0.1",
+      "license": "ISC",
+      "notices": [
+        {
+          "file": "npm-node_modules_d3-interpolate/e008c5e25a6b-LICENSE",
+          "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "d3-path",
+      "version": "3.1.0",
+      "license": "ISC",
+      "notices": [
+        {
+          "file": "npm-node_modules_d3-path/a09b0d6d76e7-LICENSE",
+          "sha256": "a09b0d6d76e768fca2085fad05743ee81ddd11946bcda160a3cf5e1081a479aa"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "d3-scale",
+      "version": "4.0.2",
+      "license": "ISC",
+      "notices": [
+        {
+          "file": "npm-node_modules_d3-scale/e008c5e25a6b-LICENSE",
+          "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "d3-shape",
+      "version": "3.2.0",
+      "license": "ISC",
+      "notices": [
+        {
+          "file": "npm-node_modules_d3-shape/faa682e3e430-LICENSE",
+          "sha256": "faa682e3e430941f958d26180458f5934a62f58dac4d70ccdd15608c15d0f884"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "d3-time",
+      "version": "3.1.0",
+      "license": "ISC",
+      "notices": [
+        {
+          "file": "npm-node_modules_d3-time/faa682e3e430-LICENSE",
+          "sha256": "faa682e3e430941f958d26180458f5934a62f58dac4d70ccdd15608c15d0f884"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "d3-time-format",
+      "version": "4.1.0",
+      "license": "ISC",
+      "notices": [
+        {
+          "file": "npm-node_modules_d3-time-format/e008c5e25a6b-LICENSE",
+          "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "debug",
+      "version": "4.4.3",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_debug/3a61c6c96caf-LICENSE",
+          "sha256": "3a61c6c96caf5c1d9b623fb9b04c822b783dfcb78aa7e49c76a3f643e6ed7f95"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "decode-named-character-reference",
+      "version": "1.3.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_decode-named-character-reference/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "delaunator",
+      "version": "5.1.0",
+      "license": "ISC",
+      "notices": [
+        {
+          "file": "npm-node_modules_delaunator/0b348fff5638-LICENSE",
+          "sha256": "0b348fff56384b43dbb37593906904e56d0f9deb51eae590d4dc6d427fbf1808"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "dequal",
+      "version": "2.0.3",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_dequal/306fa513e39b-license",
+          "sha256": "306fa513e39b23a6e8747520de761809d206b99800ef41907b530226574c59ae"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "devlop",
+      "version": "1.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_devlop/6f296a5eccc1-license",
+          "sha256": "6f296a5eccc1dc96714bb94ebaa9cac25b0a1467d74cc5263ac4d0646ab01f62"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "echarts",
+      "version": "6.1.0",
+      "license": "Apache-2.0",
+      "notices": [
+        {
+          "file": "npm-node_modules_echarts/634293835b43-LICENSE",
+          "sha256": "634293835b43a6dd2094fa39182a3d9a6b9ca43b7fdb9ac354e8037af2a3093a"
+        },
+        {
+          "file": "npm-node_modules_echarts/d491d358344f-NOTICE",
+          "sha256": "d491d358344f842685c1b1585970999db65fe30ecf7ef3867af8814f4016c016"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "entities",
+      "version": "6.0.1",
+      "license": "BSD-2-Clause",
+      "notices": [
+        {
+          "file": "npm-node_modules_entities/cb992345949c-LICENSE",
+          "sha256": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "escape-string-regexp",
+      "version": "5.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_escape-string-regexp/5c932d88256b-license",
+          "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "estree-util-is-identifier-name",
+      "version": "3.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_estree-util-is-identifier-name/536804b3adbf-license",
+          "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "extend",
+      "version": "3.0.2",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_extend/97af7428f93a-LICENSE",
+          "sha256": "97af7428f93afbab9bf79cd09254da1357161794f4255eb1b4599f04dd2d2e7c"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "fancy-canvas",
+      "version": "2.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "upstream-1-52d2ba0c8f8f.txt",
+          "sha256": "52d2ba0c8f8f4532bd524358d679693ff3dd9e40c56fe0c0c63061ed0733aa18",
+          "source": "https://raw.githubusercontent.com/tradingview/fancy-canvas/master/LICENSE",
+          "reference": "upstream default branch; not an installed-version pin"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "hast-util-from-dom",
+      "version": "5.0.1",
+      "license": "ISC",
+      "notices": [
+        {
+          "file": "npm-node_modules_hast-util-from-dom/c01b44788e18-license",
+          "sha256": "c01b44788e1829e81cb20d621c93c07a08ea010063118b956739f2ab050d17ca"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "hast-util-from-html",
+      "version": "2.0.3",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_hast-util-from-html/e620971c29d7-license",
+          "sha256": "e620971c29d750df627f71f4e629618ef8fcbbea134ab95b344fc0c1a757cad1"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "hast-util-from-html-isomorphic",
+      "version": "2.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_hast-util-from-html-isomorphic/fb5678944a63-license",
+          "sha256": "fb5678944a6345b1d30a8fe006aef2be2f6bb1c22431a7cc92674fb0944a7578"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "hast-util-from-parse5",
+      "version": "8.0.3",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_hast-util-from-parse5/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "hast-util-is-element",
+      "version": "3.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_hast-util-is-element/ca4662cb5d1b-license",
+          "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "hast-util-parse-selector",
+      "version": "4.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_hast-util-parse-selector/ca4662cb5d1b-license",
+          "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "hast-util-raw",
+      "version": "9.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_hast-util-raw/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "hast-util-to-jsx-runtime",
+      "version": "2.3.6",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_hast-util-to-jsx-runtime/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "hast-util-to-parse5",
+      "version": "8.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_hast-util-to-parse5/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "hast-util-to-text",
+      "version": "4.0.2",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_hast-util-to-text/691115fe0234-license",
+          "sha256": "691115fe0234b1f05cb52a9c4aded367e389784a6501af824e85a7e54ca47d38"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "hast-util-whitespace",
+      "version": "3.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_hast-util-whitespace/ca4662cb5d1b-license",
+          "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "hastscript",
+      "version": "9.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_hastscript/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "highcharts",
+      "version": "13.1.1",
+      "license": "https://www.highcharts.com/license",
+      "notices": [
+        {
+          "file": "npm-node_modules_highcharts/46db1c675802-LICENSE.txt",
+          "sha256": "46db1c6758029ffeb4e66bde22655fa23910ab6f10c366b501bf6cee96b32406"
+        }
+      ],
+      "provenance": "VERIFIED_PACKAGE_LICENSE_TEXT"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "html-url-attributes",
+      "version": "3.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_html-url-attributes/e18cf5173e92-license",
+          "sha256": "e18cf5173e928f808f0cd208097fee8fbec9d28fc0255213938e4c559e29ff58"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "html-void-elements",
+      "version": "3.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_html-void-elements/ca4662cb5d1b-license",
+          "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "inline-style-parser",
+      "version": "0.2.7",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_inline-style-parser/395c95f20598-LICENSE",
+          "sha256": "395c95f20598da653ff1eb1cb9d74947c7fac689697147f1d192fd0242a0e635"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "internmap",
+      "version": "2.0.3",
+      "license": "ISC",
+      "notices": [
+        {
+          "file": "npm-node_modules_internmap/9ea8903938da-LICENSE",
+          "sha256": "9ea8903938dab5f12c4572d60725069bec2d1b0dc3bcc210b09bae946a5ebb1f"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "is-alphabetical",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_is-alphabetical/ca4662cb5d1b-license",
+          "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "is-alphanumerical",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_is-alphanumerical/ca4662cb5d1b-license",
+          "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "is-decimal",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_is-decimal/ca4662cb5d1b-license",
+          "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "is-hexadecimal",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_is-hexadecimal/ca4662cb5d1b-license",
+          "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "is-plain-obj",
+      "version": "4.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_is-plain-obj/5c932d88256b-license",
+          "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "katex",
+      "version": "0.18.10",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_katex/766ccc1f306c-LICENSE",
+          "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "lightweight-charts",
+      "version": "5.2.1",
+      "license": "Apache-2.0",
+      "notices": [
+        {
+          "file": "npm-node_modules_lightweight-charts/70c9d5382506-LICENSE",
+          "sha256": "70c9d5382506dd184465425c08a99ad9bd6d9ac1313c252968ba0b585e5ef823"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "lightweight-charts-drawing",
+      "version": "0.2.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "upstream-2-5cde65930fec.txt",
+          "sha256": "5cde65930fec689a2ee5cbebdbadfb15a1692e302205e2bd7ac043a61a19f8d1",
+          "source": "https://registry.npmjs.org/lightweight-charts-drawing/-/lightweight-charts-drawing-0.2.1.tgz",
+          "reference": "npm:lightweight-charts-drawing@0.2.1:package/LICENSE"
+        }
+      ],
+      "provenance": "VERSION_TEXT_VERIFIED",
+      "versionEvidence": {
+        "file": "upstream-2-5cde65930fec.txt",
+        "reference": "npm:lightweight-charts-drawing@0.2.1:package/LICENSE"
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "lightweight-charts-indicators",
+      "version": "0.5.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_lightweight-charts-indicators/a2dd10fb1c57-LICENSE",
+          "sha256": "a2dd10fb1c57bdd11d6c01698edb29d6dd6e4f766e8a076191045a9b1d526a84"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "longest-streak",
+      "version": "3.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_longest-streak/9f084fac69d8-license",
+          "sha256": "9f084fac69d8cf1e6ce983ba5a3499c7695ed74a26ec625c38f0fd19fddd5e10"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "markdown-table",
+      "version": "3.0.4",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_markdown-table/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "math-expression-evaluator",
+      "version": "1.4.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_math-expression-evaluator/d2b8270ba2cd-LICENSE",
+          "sha256": "d2b8270ba2cdf9c5cfd6a6ad5f920d6817346d03d29b64474b0748df4208b3a2"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mdast-util-find-and-replace",
+      "version": "3.0.2",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_mdast-util-find-and-replace/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mdast-util-from-markdown",
+      "version": "2.0.3",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_mdast-util-from-markdown/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mdast-util-gfm",
+      "version": "3.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_mdast-util-gfm/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mdast-util-gfm-autolink-literal",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_mdast-util-gfm-autolink-literal/536804b3adbf-license",
+          "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mdast-util-gfm-footnote",
+      "version": "2.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_mdast-util-gfm-footnote/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mdast-util-gfm-strikethrough",
+      "version": "2.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_mdast-util-gfm-strikethrough/536804b3adbf-license",
+          "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mdast-util-gfm-table",
+      "version": "2.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_mdast-util-gfm-table/536804b3adbf-license",
+          "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mdast-util-gfm-task-list-item",
+      "version": "2.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_mdast-util-gfm-task-list-item/536804b3adbf-license",
+          "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mdast-util-math",
+      "version": "3.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_mdast-util-math/536804b3adbf-license",
+          "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mdast-util-mdx-expression",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_mdast-util-mdx-expression/536804b3adbf-license",
+          "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mdast-util-mdx-jsx",
+      "version": "3.2.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_mdast-util-mdx-jsx/536804b3adbf-license",
+          "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mdast-util-mdxjs-esm",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_mdast-util-mdxjs-esm/536804b3adbf-license",
+          "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mdast-util-phrasing",
+      "version": "4.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_mdast-util-phrasing/b6d1a4e1831b-license",
+          "sha256": "b6d1a4e1831b177acc96f22a817d4f0f4c18419355badc3125754445fc69e3a7"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mdast-util-to-hast",
+      "version": "13.2.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_mdast-util-to-hast/ca4662cb5d1b-license",
+          "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mdast-util-to-markdown",
+      "version": "2.1.2",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_mdast-util-to-markdown/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "mdast-util-to-string",
+      "version": "4.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_mdast-util-to-string/63cb98b3f6ab-license",
+          "sha256": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark",
+      "version": "4.0.2",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-core-commonmark",
+      "version": "2.0.3",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-core-commonmark/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-extension-gfm",
+      "version": "3.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-extension-gfm/536804b3adbf-license",
+          "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-extension-gfm-autolink-literal",
+      "version": "2.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-extension-gfm-autolink-literal/536804b3adbf-license",
+          "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-extension-gfm-footnote",
+      "version": "2.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-extension-gfm-footnote/807a88522a85-license",
+          "sha256": "807a88522a850092aece49486207c17c313c4d5708ac276524840fe1caa0b0fa"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-extension-gfm-strikethrough",
+      "version": "2.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-extension-gfm-strikethrough/536804b3adbf-license",
+          "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-extension-gfm-table",
+      "version": "2.1.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-extension-gfm-table/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-extension-gfm-tagfilter",
+      "version": "2.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-extension-gfm-tagfilter/536804b3adbf-license",
+          "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-extension-gfm-task-list-item",
+      "version": "2.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-extension-gfm-task-list-item/536804b3adbf-license",
+          "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-extension-math",
+      "version": "3.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-extension-math/536804b3adbf-license",
+          "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-factory-destination",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-factory-destination/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-factory-label",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-factory-label/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-factory-space",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-factory-space/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-factory-title",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-factory-title/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-factory-whitespace",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-factory-whitespace/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-util-character",
+      "version": "2.1.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-util-character/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-util-chunked",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-util-chunked/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-util-classify-character",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-util-classify-character/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-util-combine-extensions",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-util-combine-extensions/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-util-decode-numeric-character-reference",
+      "version": "2.0.2",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-util-decode-numeric-character-reference/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-util-decode-string",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-util-decode-string/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-util-encode",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-util-encode/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-util-html-tag-name",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-util-html-tag-name/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-util-normalize-identifier",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-util-normalize-identifier/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-util-resolve-all",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-util-resolve-all/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-util-sanitize-uri",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-util-sanitize-uri/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-util-subtokenize",
+      "version": "2.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-util-subtokenize/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-util-symbol",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-util-symbol/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromark-util-types",
+      "version": "2.0.2",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_micromark-util-types/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ms",
+      "version": "2.1.3",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_ms/1662fae9b531-license.md",
+          "sha256": "1662fae9b5314d11cf51284e2dcd1f006a354f7343f08712a730fcff9a359801"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "oakscriptjs",
+      "version": "0.5.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_oakscriptjs/b2e2b7e5fcba-LICENSE",
+          "sha256": "b2e2b7e5fcbab7931db67f0a7f0d2b460cd57b7fb1251c2bbab88ff8d0c1ab0d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "parse-entities",
+      "version": "4.0.2",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_parse-entities/5d0698266086-license",
+          "sha256": "5d0698266086f217bb11ea0499d33453e401fe479fb9126ad04e625e63d3557b"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@types/unist",
+      "version": "2.0.11",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_parse-entities_node_modules__types_unist/c2cfccb812fe-LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "parse5",
+      "version": "7.3.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_parse5/8c535800331e-LICENSE",
+          "sha256": "8c535800331e1e4439835555b3f9edc7fe9dee2fab0d8bbbd5a982e8b8343d4d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "property-information",
+      "version": "7.2.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_property-information/5d0698266086-license",
+          "sha256": "5d0698266086f217bb11ea0499d33453e401fe479fb9126ad04e625e63d3557b"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "react",
+      "version": "19.2.8",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_react/da6d3703ed11-LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "react-dom",
+      "version": "19.2.8",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_react-dom/da6d3703ed11-LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "react-markdown",
+      "version": "10.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_react-markdown/f6196c64e144-license",
+          "sha256": "f6196c64e144f9a6fa9154c3a80bc8b89615a9567934b83a8951879f06ba2aef"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "reduce-css-calc",
+      "version": "1.3.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_reduce-css-calc/6024969fce75-LICENSE",
+          "sha256": "6024969fce7508164a212916e885ac7ec5ef556cedd88346ce1524813e0d2b54"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "reduce-function-call",
+      "version": "1.0.3",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_reduce-function-call/233c2d900e85-LICENSE",
+          "sha256": "233c2d900e858715d0d4ff6449dc91ecd9845aa602a2f69f8dcfeabd8578e847"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "balanced-match",
+      "version": "1.0.2",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_reduce-function-call_node_modules_balanced-match/a1bd5deadb6a-LICENSE.md",
+          "sha256": "a1bd5deadb6a06dd74efa852c1b8b23f63b67f2214fbe9c8bd591da51da69268"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "rehype-katex",
+      "version": "7.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "upstream-0-cb992262f361.txt",
+          "sha256": "cb992262f361a5359e6771c28740d33c7041e15332ae8537fae40538992591a9",
+          "source": "https://raw.githubusercontent.com/remarkjs/remark-math/rehype-katex@7.0.1/license",
+          "reference": "rehype-katex@7.0.1; shared repository license"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "rehype-raw",
+      "version": "7.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_rehype-raw/ca4662cb5d1b-license",
+          "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "remark-gfm",
+      "version": "4.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_remark-gfm/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "remark-math",
+      "version": "6.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "upstream-0-cb992262f361.txt",
+          "sha256": "cb992262f361a5359e6771c28740d33c7041e15332ae8537fae40538992591a9",
+          "source": "https://raw.githubusercontent.com/remarkjs/remark-math/rehype-katex@7.0.1/license",
+          "reference": "rehype-katex@7.0.1; shared repository license"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "remark-parse",
+      "version": "11.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_remark-parse/413654b0a78b-license",
+          "sha256": "413654b0a78b98661dce96d2aff2e4d075603d220b8483e28b1aa010ccc138b4"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "remark-rehype",
+      "version": "11.1.2",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_remark-rehype/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "remark-stringify",
+      "version": "11.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_remark-stringify/413654b0a78b-license",
+          "sha256": "413654b0a78b98661dce96d2aff2e4d075603d220b8483e28b1aa010ccc138b4"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "robust-predicates",
+      "version": "3.0.3",
+      "license": "Unlicense",
+      "notices": [
+        {
+          "file": "npm-node_modules_robust-predicates/88d9b4eb6057-LICENSE",
+          "sha256": "88d9b4eb60579c191ec391ca04c16130572d7eedc4a86daa58bf28c6e14c9bcd"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "scheduler",
+      "version": "0.27.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_scheduler/da6d3703ed11-LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "space-separated-tokens",
+      "version": "2.0.2",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_space-separated-tokens/ca4662cb5d1b-license",
+          "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "stringify-entities",
+      "version": "4.0.4",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_stringify-entities/9f084fac69d8-license",
+          "sha256": "9f084fac69d8cf1e6ce983ba5a3499c7695ed74a26ec625c38f0fd19fddd5e10"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "style-to-js",
+      "version": "1.1.21",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_style-to-js/bbb380e5c1a7-LICENSE",
+          "sha256": "bbb380e5c1a717079378d6ea4d33c8a5a81655d4612b749f882e34e46712aab5"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "style-to-object",
+      "version": "1.0.14",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_style-to-object/896c9fd6b5fc-LICENSE",
+          "sha256": "896c9fd6b5fc48ac31800b9d29a6e3ffcb0c2d534ed077ebfa5c2fa388cc38b7"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "three",
+      "version": "0.186.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_three/8b378ebe60e2-LICENSE",
+          "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "trim-lines",
+      "version": "3.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_trim-lines/9f084fac69d8-license",
+          "sha256": "9f084fac69d8cf1e6ce983ba5a3499c7695ed74a26ec625c38f0fd19fddd5e10"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "trough",
+      "version": "2.2.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_trough/6c03fd41cfd7-license",
+          "sha256": "6c03fd41cfd7c92d8aa8a2fa521b94b2683f059123281dcf921ddea9216b6254"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "tslib",
+      "version": "2.3.0",
+      "license": "0BSD",
+      "notices": [
+        {
+          "file": "npm-node_modules_tslib/210b19e54313-LICENSE.txt",
+          "sha256": "210b19e543130388c68654b7497e967119ce17145f66ab7d85688fbd70f08751"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "unified",
+      "version": "11.0.5",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_unified/05811400116e-license",
+          "sha256": "05811400116ed61f1a7693b78fe8ca6598c155a12f3978e609db4df648a4cb3d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "unist-util-find-after",
+      "version": "5.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_unist-util-find-after/63cb98b3f6ab-license",
+          "sha256": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "unist-util-is",
+      "version": "6.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_unist-util-is/82974dbf2639-license",
+          "sha256": "82974dbf2639d13edab95c32ed9cb6c0867ede272cd2e07ce47ce8548fe55c05"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "unist-util-position",
+      "version": "5.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_unist-util-position/63cb98b3f6ab-license",
+          "sha256": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "unist-util-remove-position",
+      "version": "5.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_unist-util-remove-position/ca4662cb5d1b-license",
+          "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "unist-util-stringify-position",
+      "version": "4.0.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_unist-util-stringify-position/ca4662cb5d1b-license",
+          "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "unist-util-visit",
+      "version": "5.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_unist-util-visit/63cb98b3f6ab-license",
+          "sha256": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "unist-util-visit-parents",
+      "version": "6.0.2",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_unist-util-visit-parents/ca4662cb5d1b-license",
+          "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "vfile",
+      "version": "6.0.3",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_vfile/05811400116e-license",
+          "sha256": "05811400116ed61f1a7693b78fe8ca6598c155a12f3978e609db4df648a4cb3d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "vfile-location",
+      "version": "5.0.3",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_vfile-location/ca4662cb5d1b-license",
+          "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "vfile-message",
+      "version": "4.0.3",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_vfile-message/dd1081884a92-license",
+          "sha256": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "web-namespaces",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_web-namespaces/ca4662cb5d1b-license",
+          "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "zrender",
+      "version": "6.1.0",
+      "license": "BSD-3-Clause",
+      "notices": [
+        {
+          "file": "npm-node_modules_zrender/a681e9d183c7-LICENSE",
+          "sha256": "a681e9d183c72b4af4856935893805eb48c08f0f5a3f260203db7444c20fb98a"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "zwitch",
+      "version": "2.0.4",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "npm-node_modules_zwitch/ca4662cb5d1b-license",
+          "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "uvicorn",
+      "version": "0.52.1",
+      "license": "BSD-3-Clause",
+      "notices": [
+        {
+          "file": "python-uvicorn/efe1acf3e62f-LICENSE.md",
+          "sha256": "efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "h11",
+      "version": "0.16.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "python-h11/37db5bb85926-LICENSE.txt",
+          "sha256": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "click",
+      "version": "8.5.0",
+      "license": "BSD-3-Clause",
+      "notices": [
+        {
+          "file": "python-click/9a8ad106a394-LICENSE.txt",
+          "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "fastapi",
+      "version": "0.135.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "python-fastapi/4ec89ffc8148-LICENSE",
+          "sha256": "4ec89ffc81485b97fec584b2d4a961032eeffe834453894fd9c1274906cc744e"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "annotated-doc",
+      "version": "0.0.5",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "python-annotated-doc/fff170779a6a-LICENSE",
+          "sha256": "fff170779a6acbf65abdb405c087f1cee1786691e4a96a4034517e4a504a0cdf"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "typing-inspection",
+      "version": "0.4.4",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "python-typing-inspection/804b59b25f2c-LICENSE",
+          "sha256": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "license": "PSF-2.0",
+      "notices": [
+        {
+          "file": "python-typing-extensions/3b2f81fe21d1-LICENSE",
+          "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "pydantic",
+      "version": "2.13.5",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "python-pydantic/a9e186f3ca16-LICENSE",
+          "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "pydantic-core",
+      "version": "2.46.5",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "python-pydantic-core/fbe7f615f18d-LICENSE",
+          "sha256": "fbe7f615f18d135c07000e5a86325db27f42c7729699ef166ac1f7a3f4586bf4"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "python-annotated-types/fe1049884b1a-LICENSE",
+          "sha256": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "starlette",
+      "version": "1.6.0",
+      "license": "BSD-3-Clause",
+      "notices": [
+        {
+          "file": "python-starlette/dcb95677a022-LICENSE.md",
+          "sha256": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "anyio",
+      "version": "4.15.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "python-anyio/5361ac9dc58f-LICENSE",
+          "sha256": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "idna",
+      "version": "3.19",
+      "license": "BSD-3-Clause",
+      "notices": [
+        {
+          "file": "python-idna/1a9a4f0e3d47-LICENSE.md",
+          "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "pyarrow",
+      "version": "19.0.1",
+      "license": "Apache Software License",
+      "notices": [
+        {
+          "file": "python-pyarrow/cc5f1e893a19-LICENSE.txt",
+          "sha256": "cc5f1e893a19a0c358119d45583b57b38ce3a24797df6b7805531c44c46c3917"
+        },
+        {
+          "file": "python-pyarrow/d3b4d686f941-NOTICE.txt",
+          "sha256": "d3b4d686f941f7681f324a3c61dd03c182d07da18ce9a4a7c8f41380d18b15fd"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "websockets",
+      "version": "15.0.1",
+      "license": "BSD-3-Clause",
+      "notices": [
+        {
+          "file": "python-websockets/0f44514998ac-LICENSE",
+          "sha256": "0f44514998aca209d3482d10204a8adf2aa4296ff157a36a5c0922f2280632d3"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "websocket-client",
+      "version": "1.9.0",
+      "license": "Apache-2.0",
+      "notices": [
+        {
+          "file": "python-websocket-client/d7ad8d0966aa-LICENSE",
+          "sha256": "d7ad8d0966aa363d45c7b16b0838cadcd51676acdf215ad967307d581b47872c"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "urllib3",
+      "version": "2.8.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "python-urllib3/130e3a64d5fd-LICENSE.txt",
+          "sha256": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "requests",
+      "version": "2.34.2",
+      "license": "Apache-2.0",
+      "notices": [
+        {
+          "file": "python-requests/09e8a9bcec80-LICENSE",
+          "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b"
+        },
+        {
+          "file": "python-requests/f5110972deda-NOTICE",
+          "sha256": "f5110972dedad2b4e9d314518daf3b7d72d6e02e499acd802181de6f74571dcc"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "certifi",
+      "version": "2026.10.19",
+      "license": "MPL-2.0",
+      "notices": [
+        {
+          "file": "python-certifi-2026.10.19/LICENSE",
+          "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
+        }
+      ],
+      "provenance": "INSTALLED_VERSION_NOTICE_REFRESH_20261104"
+    },
+    {
+      "ecosystem": "python",
+      "name": "charset-normalizer",
+      "version": "3.5.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "python-charset-normalizer/18577485d370-LICENSE",
+          "sha256": "18577485d3704f1a479ded8e573c0976cfed315fd2fd17983fa988da4c2f70d1"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "scipy",
+      "version": "1.18.0",
+      "license": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or without\n modification, are permitted provided that the following conditions\n are met:\n\n 1. Redistributions of source code must retain the above copyright\n    notice, this list of conditions and the following disclaimer.\n\n 2. Redistributions in binary form must reproduce the above\n    copyright notice, this list of conditions and the following\n    disclaimer in the documentation and/or other materials provided\n    with the distribution.\n\n 3. Neither the name of the copyright holder nor the names of its\n    contributors may be used to endorse or promote products derived\n    from this software without specific prior written permission.\n\n THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT\n LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR\n A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT\n OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,\n SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT\n LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,\n DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY\n THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\n (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\n OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\n ----\n\n\n ----\n\n This binary distribution of SciPy can also bundle the following software\n (depending on the build):\n\n\n Name: OpenBLAS\n Files: scipy.libs\\libscipy_openblas*.dll\n Description: bundled as a dynamically linked library\n Availability: https://github.com/OpenMathLib/OpenBLAS/\n License: BSD-3-Clause\n   Copyright (c) 2011-2014, The OpenBLAS Project\n   All rights reserved.\n\n   Redistribution and use in source and binary forms, with or without\n   modification, are permitted provided that the following conditions are\n   met:\n\n      1. Redistributions of source code must retain the above copyright\n         notice, this list of conditions and the following disclaimer.\n\n      2. Redistributions in binary form must reproduce the above copyright\n         notice, this list of conditions and the following disclaimer in\n         the documentation and/or other materials provided with the\n         distribution.\n      3. Neither the name of the OpenBLAS project nor the names of \n         its contributors may be used to endorse or promote products \n         derived from this software without specific prior written \n         permission.\n\n   THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\n   AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\n   IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\n   ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\n   LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\n   DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\n   SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\n   CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\n   OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE\n   USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\n\n Name: LAPACK\n Files: scipy.libs\\libscipy_openblas*.dll\n Description: bundled in OpenBLAS\n Availability: https://github.com/OpenMathLib/OpenBLAS/\n License: BSD-3-Clause-Open-MPI\n   Copyright (c) 1992-2013 The University of Tennessee and The University\n                           of Tennessee Research Foundation.  All rights\n                           reserved.\n   Copyright (c) 2000-2013 The University of California Berkeley. All\n                           rights reserved.\n   Copyright (c) 2006-2013 The University of Colorado Denver.  All rights\n                           reserved.\n\n   $COPYRIGHT$\n\n   Additional copyrights may follow\n\n   $HEADER$\n\n   Redistribution and use in source and binary forms, with or without\n   modification, are permitted provided that the following conditions are\n   met:\n\n   - Redistributions of source code must retain the above copyright\n     notice, this list of conditions and the following disclaimer.\n\n   - Redistributions in binary form must reproduce the above copyright\n     notice, this list of conditions and the following disclaimer listed\n     in this license in the documentation and/or other materials\n     provided with the distribution.\n\n   - Neither the name of the copyright holders nor the names of its\n     contributors may be used to endorse or promote products derived from\n     this software without specific prior written permission.\n\n   The copyright holders provide no reassurances that the source code\n   provided does not infringe any patent, copyright, or any other\n   intellectual property rights of third parties.  The copyright holders\n   disclaim any liability to any recipient for claims brought against\n   recipient by any third party for infringement of that parties\n   intellectual property rights.\n\n   THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n   \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT\n   LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR\n   A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT\n   OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,\n   SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT\n   LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,\n   DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY\n   THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\n   (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\n   OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\n\n Name: GCC runtime library\n Files: scipy.libs\\libscipy_openblas*.dll\n Description: statically linked to files compiled with gcc\n Availability: https://gcc.gnu.org/git/?p=gcc.git;a=tree;f=libgfortran\n License: GPL-3.0-or-later WITH GCC-exception-3.1\n   Copyright (C) 2002-2017 Free Software Foundation, Inc.\n\n   Libgfortran is free software; you can redistribute it and/or modify\n   it under the terms of the GNU General Public License as published by\n   the Free Software Foundation; either version 3, or (at your option)\n   any later version.\n\n   Libgfortran is distributed in the hope that it will be useful,\n   but WITHOUT ANY WARRANTY; without even the implied warranty of\n   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n   GNU General Public License for more details.\n\n   Under Section 7 of GPL version 3, you are granted additional\n   permissions described in the GCC Runtime Library Exception, version\n   3.1, as published by the Free Software Foundation.\n\n   You should have received a copy of the GNU General Public License and\n   a copy of the GCC Runtime Library Exception along with this program;\n   see the files COPYING3 and COPYING.RUNTIME respectively.  If not, see\n   <http://www.gnu.org/licenses/>.\n\n\n ----\n\n Full text of license texts referred to above follows (that they are\n listed below does not necessarily imply the conditions apply to the\n present binary release):\n\n ----\n\n GCC RUNTIME LIBRARY EXCEPTION\n\n Version 3.1, 31 March 2009\n\n Copyright (C) 2009 Free Software Foundation, Inc. <http://fsf.org/>\n\n Everyone is permitted to copy and distribute verbatim copies of this\n license document, but changing it is not allowed.\n\n This GCC Runtime Library Exception (\"Exception\") is an additional\n permission under section 7 of the GNU General Public License, version\n 3 (\"GPLv3\"). It applies to a given file (the \"Runtime Library\") that\n bears a notice placed by the copyright holder of the file stating that\n the file is governed by GPLv3 along with this Exception.\n\n When you use GCC to compile a program, GCC may combine portions of\n certain GCC header files and runtime libraries with the compiled\n program. The purpose of this Exception is to allow compilation of\n non-GPL (including proprietary) programs to use, in this way, the\n header files and runtime libraries covered by this Exception.\n\n 0. Definitions.\n\n A file is an \"Independent Module\" if it either requires the Runtime\n Library for execution after a Compilation Process, or makes use of an\n interface provided by the Runtime Library, but is not otherwise based\n on the Runtime Library.\n\n \"GCC\" means a version of the GNU Compiler Collection, with or without\n modifications, governed by version 3 (or a specified later version) of\n the GNU General Public License (GPL) with the option of using any\n subsequent versions published by the FSF.\n\n \"GPL-compatible Software\" is software whose conditions of propagation,\n modification and use would permit combination with GCC in accord with\n the license of GCC.\n\n \"Target Code\" refers to output from any compiler for a real or virtual\n target processor architecture, in executable form or suitable for\n input to an assembler, loader, linker and/or execution\n phase. Notwithstanding that, Target Code does not include data in any\n format that is used as a compiler intermediate representation, or used\n for producing a compiler intermediate representation.\n\n The \"Compilation Process\" transforms code entirely represented in\n non-intermediate languages designed for human-written code, and/or in\n Java Virtual Machine byte code, into Target Code. Thus, for example,\n use of source code generators and preprocessors need not be considered\n part of the Compilation Process, since the Compilation Process can be\n understood as starting with the output of the generators or\n preprocessors.\n\n A Compilation Process is \"Eligible\" if it is done using GCC, alone or\n with other GPL-compatible software, or if it is done without using any\n work based on GCC. For example, using non-GPL-compatible Software to\n optimize any GCC intermediate representations would not qualify as an\n Eligible Compilation Process.\n\n 1. Grant of Additional Permission.\n\n You have permission to propagate a work of Target Code formed by\n combining the Runtime Library with Independent Modules, even if such\n propagation would otherwise violate the terms of GPLv3, provided that\n all Target Code was generated by Eligible Compilation Processes. You\n may then convey such a combination under terms of your choice,\n consistent with the licensing of the Independent Modules.\n\n 2. No Weakening of GCC Copyleft.\n\n The availability of this Exception does not imply any general\n presumption that third-party software is unaffected by the copyleft\n requirements of the license of GCC.\n\n ----\n\n                     GNU GENERAL PUBLIC LICENSE\n                        Version 3, 29 June 2007\n\n  Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>\n  Everyone is permitted to copy and distribute verbatim copies\n  of this license document, but changing it is not allowed.\n\n                             Preamble\n\n   The GNU General Public License is a free, copyleft license for\n software and other kinds of works.\n\n   The licenses for most software and other practical works are designed\n to take away your freedom to share and change the works.  By contrast,\n the GNU General Public License is intended to guarantee your freedom to\n share and change all versions of a program--to make sure it remains free\n software for all its users.  We, the Free Software Foundation, use the\n GNU General Public License for most of our software; it applies also to\n any other work released this way by its authors.  You can apply it to\n your programs, too.\n\n   When we speak of free software, we are referring to freedom, not\n price.  Our General Public Licenses are designed to make sure that you\n have the freedom to distribute copies of free software (and charge for\n them if you wish), that you receive source code or can get it if you\n want it, that you can change the software or use pieces of it in new\n free programs, and that you know you can do these things.\n\n   To protect your rights, we need to prevent others from denying you\n these rights or asking you to surrender the rights.  Therefore, you have\n certain responsibilities if you distribute copies of the software, or if\n you modify it: responsibilities to respect the freedom of others.\n\n   For example, if you distribute copies of such a program, whether\n gratis or for a fee, you must pass on to the recipients the same\n freedoms that you received.  You must make sure that they, too, receive\n or can get the source code.  And you must show them these terms so they\n know their rights.\n\n   Developers that use the GNU GPL protect your rights with two steps:\n (1) assert copyright on the software, and (2) offer you this License\n giving you legal permission to copy, distribute and/or modify it.\n\n   For the developers' and authors' protection, the GPL clearly explains\n that there is no warranty for this free software.  For both users' and\n authors' sake, the GPL requires that modified versions be marked as\n changed, so that their problems will not be attributed erroneously to\n authors of previous versions.\n\n   Some devices are designed to deny users access to install or run\n modified versions of the software inside them, although the manufacturer\n can do so.  This is fundamentally incompatible with the aim of\n protecting users' freedom to change the software.  The systematic\n pattern of such abuse occurs in the area of products for individuals to\n use, which is precisely where it is most unacceptable.  Therefore, we\n have designed this version of the GPL to prohibit the practice for those\n products.  If such problems arise substantially in other domains, we\n stand ready to extend this provision to those domains in future versions\n of the GPL, as needed to protect the freedom of users.\n\n   Finally, every program is threatened constantly by software patents.\n States should not allow patents to restrict development and use of\n software on general-purpose computers, but in those that do, we wish to\n avoid the special danger that patents applied to a free program could\n make it effectively proprietary.  To prevent this, the GPL assures that\n patents cannot be used to render the program non-free.\n\n   The precise terms and conditions for copying, distribution and\n modification follow.\n\n                        TERMS AND CONDITIONS\n\n   0. Definitions.\n\n   \"This License\" refers to version 3 of the GNU General Public License.\n\n   \"Copyright\" also means copyright-like laws that apply to other kinds of\n works, such as semiconductor masks.\n\n   \"The Program\" refers to any copyrightable work licensed under this\n License.  Each licensee is addressed as \"you\".  \"Licensees\" and\n \"recipients\" may be individuals or organizations.\n\n   To \"modify\" a work means to copy from or adapt all or part of the work\n in a fashion requiring copyright permission, other than the making of an\n exact copy.  The resulting work is called a \"modified version\" of the\n earlier work or a work \"based on\" the earlier work.\n\n   A \"covered work\" means either the unmodified Program or a work based\n on the Program.\n\n   To \"propagate\" a work means to do anything with it that, without\n permission, would make you directly or secondarily liable for\n infringement under applicable copyright law, except executing it on a\n computer or modifying a private copy.  Propagation includes copying,\n distribution (with or without modification), making available to the\n public, and in some countries other activities as well.\n\n   To \"convey\" a work means any kind of propagation that enables other\n parties to make or receive copies.  Mere interaction with a user through\n a computer network, with no transfer of a copy, is not conveying.\n\n   An interactive user interface displays \"Appropriate Legal Notices\"\n to the extent that it includes a convenient and prominently visible\n feature that (1) displays an appropriate copyright notice, and (2)\n tells the user that there is no warranty for the work (except to the\n extent that warranties are provided), that licensees may convey the\n work under this License, and how to view a copy of this License.  If\n the interface presents a list of user commands or options, such as a\n menu, a prominent item in the list meets this criterion.\n\n   1. Source Code.\n\n   The \"source code\" for a work means the preferred form of the work\n for making modifications to it.  \"Object code\" means any non-source\n form of a work.\n\n   A \"Standard Interface\" means an interface that either is an official\n standard defined by a recognized standards body, or, in the case of\n interfaces specified for a particular programming language, one that\n is widely used among developers working in that language.\n\n   The \"System Libraries\" of an executable work include anything, other\n than the work as a whole, that (a) is included in the normal form of\n packaging a Major Component, but which is not part of that Major\n Component, and (b) serves only to enable use of the work with that\n Major Component, or to implement a Standard Interface for which an\n implementation is available to the public in source code form.  A\n \"Major Component\", in this context, means a major essential component\n (kernel, window system, and so on) of the specific operating system\n (if any) on which the executable work runs, or a compiler used to\n produce the work, or an object code interpreter used to run it.\n\n   The \"Corresponding Source\" for a work in object code form means all\n the source code needed to generate, install, and (for an executable\n work) run the object code and to modify the work, including scripts to\n control those activities.  However, it does not include the work's\n System Libraries, or general-purpose tools or generally available free\n programs which are used unmodified in performing those activities but\n which are not part of the work.  For example, Corresponding Source\n includes interface definition files associated with source files for\n the work, and the source code for shared libraries and dynamically\n linked subprograms that the work is specifically designed to require,\n such as by intimate data communication or control flow between those\n subprograms and other parts of the work.\n\n   The Corresponding Source need not include anything that users\n can regenerate automatically from other parts of the Corresponding\n Source.\n\n   The Corresponding Source for a work in source code form is that\n same work.\n\n   2. Basic Permissions.\n\n   All rights granted under this License are granted for the term of\n copyright on the Program, and are irrevocable provided the stated\n conditions are met.  This License explicitly affirms your unlimited\n permission to run the unmodified Program.  The output from running a\n covered work is covered by this License only if the output, given its\n content, constitutes a covered work.  This License acknowledges your\n rights of fair use or other equivalent, as provided by copyright law.\n\n   You may make, run and propagate covered works that you do not\n convey, without conditions so long as your license otherwise remains\n in force.  You may convey covered works to others for the sole purpose\n of having them make modifications exclusively for you, or provide you\n with facilities for running those works, provided that you comply with\n the terms of this License in conveying all material for which you do\n not control copyright.  Those thus making or running the covered works\n for you must do so exclusively on your behalf, under your direction\n and control, on terms that prohibit them from making any copies of\n your copyrighted material outside their relationship with you.\n\n   Conveying under any other circumstances is permitted solely under\n the conditions stated below.  Sublicensing is not allowed; section 10\n makes it unnecessary.\n\n   3. Protecting Users' Legal Rights From Anti-Circumvention Law.\n\n   No covered work shall be deemed part of an effective technological\n measure under any applicable law fulfilling obligations under article\n 11 of the WIPO copyright treaty adopted on 20 December 1996, or\n similar laws prohibiting or restricting circumvention of such\n measures.\n\n   When you convey a covered work, you waive any legal power to forbid\n circumvention of technological measures to the extent such circumvention\n is effected by exercising rights under this License with respect to\n the covered work, and you disclaim any intention to limit operation or\n modification of the work as a means of enforcing, against the work's\n users, your or third parties' legal rights to forbid circumvention of\n technological measures.\n\n   4. Conveying Verbatim Copies.\n\n   You may convey verbatim copies of the Program's source code as you\n receive it, in any medium, provided that you conspicuously and\n appropriately publish on each copy an appropriate copyright notice;\n keep intact all notices stating that this License and any\n non-permissive terms added in accord with section 7 apply to the code;\n keep intact all notices of the absence of any warranty; and give all\n recipients a copy of this License along with the Program.\n\n   You may charge any price or no price for each copy that you convey,\n and you may offer support or warranty protection for a fee.\n\n   5. Conveying Modified Source Versions.\n\n   You may convey a work based on the Program, or the modifications to\n produce it from the Program, in the form of source code under the\n terms of section 4, provided that you also meet all of these conditions:\n\n     a) The work must carry prominent notices stating that you modified\n     it, and giving a relevant date.\n\n     b) The work must carry prominent notices stating that it is\n     released under this License and any conditions added under section\n     7.  This requirement modifies the requirement in section 4 to\n     \"keep intact all notices\".\n\n     c) You must license the entire work, as a whole, under this\n     License to anyone who comes into possession of a copy.  This\n     License will therefore apply, along with any applicable section 7\n     additional terms, to the whole of the work, and all its parts,\n     regardless of how they are packaged.  This License gives no\n     permission to license the work in any other way, but it does not\n     invalidate such permission if you have separately received it.\n\n     d) If the work has interactive user interfaces, each must display\n     Appropriate Legal Notices; however, if the Program has interactive\n     interfaces that do not display Appropriate Legal Notices, your\n     work need not make them do so.\n\n   A compilation of a covered work with other separate and independent\n works, which are not by their nature extensions of the covered work,\n and which are not combined with it such as to form a larger program,\n in or on a volume of a storage or distribution medium, is called an\n \"aggregate\" if the compilation and its resulting copyright are not\n used to limit the access or legal rights of the compilation's users\n beyond what the individual works permit.  Inclusion of a covered work\n in an aggregate does not cause this License to apply to the other\n parts of the aggregate.\n\n   6. Conveying Non-Source Forms.\n\n   You may convey a covered work in object code form under the terms\n of sections 4 and 5, provided that you also convey the\n machine-readable Corresponding Source under the terms of this License,\n in one of these ways:\n\n     a) Convey the object code in, or embodied in, a physical product\n     (including a physical distribution medium), accompanied by the\n     Corresponding Source fixed on a durable physical medium\n     customarily used for software interchange.\n\n     b) Convey the object code in, or embodied in, a physical product\n     (including a physical distribution medium), accompanied by a\n     written offer, valid for at least three years and valid for as\n     long as you offer spare parts or customer support for that product\n     model, to give anyone who possesses the object code either (1) a\n     copy of the Corresponding Source for all the software in the\n     product that is covered by this License, on a durable physical\n     medium customarily used for software interchange, for a price no\n     more than your reasonable cost of physically performing this\n     conveying of source, or (2) access to copy the\n     Corresponding Source from a network server at no charge.\n\n     c) Convey individual copies of the object code with a copy of the\n     written offer to provide the Corresponding Source.  This\n     alternative is allowed only occasionally and noncommercially, and\n     only if you received the object code with such an offer, in accord\n     with subsection 6b.\n\n     d) Convey the object code by offering access from a designated\n     place (gratis or for a charge), and offer equivalent access to the\n     Corresponding Source in the same way through the same place at no\n     further charge.  You need not require recipients to copy the\n     Corresponding Source along with the object code.  If the place to\n     copy the object code is a network server, the Corresponding Source\n     may be on a different server (operated by you or a third party)\n     that supports equivalent copying facilities, provided you maintain\n     clear directions next to the object code saying where to find the\n     Corresponding Source.  Regardless of what server hosts the\n     Corresponding Source, you remain obligated to ensure that it is\n     available for as long as needed to satisfy these requirements.\n\n     e) Convey the object code using peer-to-peer transmission, provided\n     you inform other peers where the object code and Corresponding\n     Source of the work are being offered to the general public at no\n     charge under subsection 6d.\n\n   A separable portion of the object code, whose source code is excluded\n from the Corresponding Source as a System Library, need not be\n included in conveying the object code work.\n\n   A \"User Product\" is either (1) a \"consumer product\", which means any\n tangible personal property which is normally used for personal, family,\n or household purposes, or (2) anything designed or sold for incorporation\n into a dwelling.  In determining whether a product is a consumer product,\n doubtful cases shall be resolved in favor of coverage.  For a particular\n product received by a particular user, \"normally used\" refers to a\n typical or common use of that class of product, regardless of the status\n of the particular user or of the way in which the particular user\n actually uses, or expects or is expected to use, the product.  A product\n is a consumer product regardless of whether the product has substantial\n commercial, industrial or non-consumer uses, unless such uses represent\n the only significant mode of use of the product.\n\n   \"Installation Information\" for a User Product means any methods,\n procedures, authorization keys, or other information required to install\n and execute modified versions of a covered work in that User Product from\n a modified version of its Corresponding Source.  The information must\n suffice to ensure that the continued functioning of the modified object\n code is in no case prevented or interfered with solely because\n modification has been made.\n\n   If you convey an object code work under this section in, or with, or\n specifically for use in, a User Product, and the conveying occurs as\n part of a transaction in which the right of possession and use of the\n User Product is transferred to the recipient in perpetuity or for a\n fixed term (regardless of how the transaction is characterized), the\n Corresponding Source conveyed under this section must be accompanied\n by the Installation Information.  But this requirement does not apply\n if neither you nor any third party retains the ability to install\n modified object code on the User Product (for example, the work has\n been installed in ROM).\n\n   The requirement to provide Installation Information does not include a\n requirement to continue to provide support service, warranty, or updates\n for a work that has been modified or installed by the recipient, or for\n the User Product in which it has been modified or installed.  Access to a\n network may be denied when the modification itself materially and\n adversely affects the operation of the network or violates the rules and\n protocols for communication across the network.\n\n   Corresponding Source conveyed, and Installation Information provided,\n in accord with this section must be in a format that is publicly\n documented (and with an implementation available to the public in\n source code form), and must require no special password or key for\n unpacking, reading or copying.\n\n   7. Additional Terms.\n\n   \"Additional permissions\" are terms that supplement the terms of this\n License by making exceptions from one or more of its conditions.\n Additional permissions that are applicable to the entire Program shall\n be treated as though they were included in this License, to the extent\n that they are valid under applicable law.  If additional permissions\n apply only to part of the Program, that part may be used separately\n under those permissions, but the entire Program remains governed by\n this License without regard to the additional permissions.\n\n   When you convey a copy of a covered work, you may at your option\n remove any additional permissions from that copy, or from any part of\n it.  (Additional permissions may be written to require their own\n removal in certain cases when you modify the work.)  You may place\n additional permissions on material, added by you to a covered work,\n for which you have or can give appropriate copyright permission.\n\n   Notwithstanding any other provision of this License, for material you\n add to a covered work, you may (if authorized by the copyright holders of\n that material) supplement the terms of this License with terms:\n\n     a) Disclaiming warranty or limiting liability differently from the\n     terms of sections 15 and 16 of this License; or\n\n     b) Requiring preservation of specified reasonable legal notices or\n     author attributions in that material or in the Appropriate Legal\n     Notices displayed by works containing it; or\n\n     c) Prohibiting misrepresentation of the origin of that material, or\n     requiring that modified versions of such material be marked in\n     reasonable ways as different from the original version; or\n\n     d) Limiting the use for publicity purposes of names of licensors or\n     authors of the material; or\n\n     e) Declining to grant rights under trademark law for use of some\n     trade names, trademarks, or service marks; or\n\n     f) Requiring indemnification of licensors and authors of that\n     material by anyone who conveys the material (or modified versions of\n     it) with contractual assumptions of liability to the recipient, for\n     any liability that these contractual assumptions directly impose on\n     those licensors and authors.\n\n   All other non-permissive additional terms are considered \"further\n restrictions\" within the meaning of section 10.  If the Program as you\n received it, or any part of it, contains a notice stating that it is\n governed by this License along with a term that is a further\n restriction, you may remove that term.  If a license document contains\n a further restriction but permits relicensing or conveying under this\n License, you may add to a covered work material governed by the terms\n of that license document, provided that the further restriction does\n not survive such relicensing or conveying.\n\n   If you add terms to a covered work in accord with this section, you\n must place, in the relevant source files, a statement of the\n additional terms that apply to those files, or a notice indicating\n where to find the applicable terms.\n\n   Additional terms, permissive or non-permissive, may be stated in the\n form of a separately written license, or stated as exceptions;\n the above requirements apply either way.\n\n   8. Termination.\n\n   You may not propagate or modify a covered work except as expressly\n provided under this License.  Any attempt otherwise to propagate or\n modify it is void, and will automatically terminate your rights under\n this License (including any patent licenses granted under the third\n paragraph of section 11).\n\n   However, if you cease all violation of this License, then your\n license from a particular copyright holder is reinstated (a)\n provisionally, unless and until the copyright holder explicitly and\n finally terminates your license, and (b) permanently, if the copyright\n holder fails to notify you of the violation by some reasonable means\n prior to 60 days after the cessation.\n\n   Moreover, your license from a particular copyright holder is\n reinstated permanently if the copyright holder notifies you of the\n violation by some reasonable means, this is the first time you have\n received notice of violation of this License (for any work) from that\n copyright holder, and you cure the violation prior to 30 days after\n your receipt of the notice.\n\n   Termination of your rights under this section does not terminate the\n licenses of parties who have received copies or rights from you under\n this License.  If your rights have been terminated and not permanently\n reinstated, you do not qualify to receive new licenses for the same\n material under section 10.\n\n   9. Acceptance Not Required for Having Copies.\n\n   You are not required to accept this License in order to receive or\n run a copy of the Program.  Ancillary propagation of a covered work\n occurring solely as a consequence of using peer-to-peer transmission\n to receive a copy likewise does not require acceptance.  However,\n nothing other than this License grants you permission to propagate or\n modify any covered work.  These actions infringe copyright if you do\n not accept this License.  Therefore, by modifying or propagating a\n covered work, you indicate your acceptance of this License to do so.\n\n   10. Automatic Licensing of Downstream Recipients.\n\n   Each time you convey a covered work, the recipient automatically\n receives a license from the original licensors, to run, modify and\n propagate that work, subject to this License.  You are not responsible\n for enforcing compliance by third parties with this License.\n\n   An \"entity transaction\" is a transaction transferring control of an\n organization, or substantially all assets of one, or subdividing an\n organization, or merging organizations.  If propagation of a covered\n work results from an entity transaction, each party to that\n transaction who receives a copy of the work also receives whatever\n licenses to the work the party's predecessor in interest had or could\n give under the previous paragraph, plus a right to possession of the\n Corresponding Source of the work from the predecessor in interest, if\n the predecessor has it or can get it with reasonable efforts.\n\n   You may not impose any further restrictions on the exercise of the\n rights granted or affirmed under this License.  For example, you may\n not impose a license fee, royalty, or other charge for exercise of\n rights granted under this License, and you may not initiate litigation\n (including a cross-claim or counterclaim in a lawsuit) alleging that\n any patent claim is infringed by making, using, selling, offering for\n sale, or importing the Program or any portion of it.\n\n   11. Patents.\n\n   A \"contributor\" is a copyright holder who authorizes use under this\n License of the Program or a work on which the Program is based.  The\n work thus licensed is called the contributor's \"contributor version\".\n\n   A contributor's \"essential patent claims\" are all patent claims\n owned or controlled by the contributor, whether already acquired or\n hereafter acquired, that would be infringed by some manner, permitted\n by this License, of making, using, or selling its contributor version,\n but do not include claims that would be infringed only as a\n consequence of further modification of the contributor version.  For\n purposes of this definition, \"control\" includes the right to grant\n patent sublicenses in a manner consistent with the requirements of\n this License.\n\n   Each contributor grants you a non-exclusive, worldwide, royalty-free\n patent license under the contributor's essential patent claims, to\n make, use, sell, offer for sale, import and otherwise run, modify and\n propagate the contents of its contributor version.\n\n   In the following three paragraphs, a \"patent license\" is any express\n agreement or commitment, however denominated, not to enforce a patent\n (such as an express permission to practice a patent or covenant not to\n sue for patent infringement).  To \"grant\" such a patent license to a\n party means to make such an agreement or commitment not to enforce a\n patent against the party.\n\n   If you convey a covered work, knowingly relying on a patent license,\n and the Corresponding Source of the work is not available for anyone\n to copy, free of charge and under the terms of this License, through a\n publicly available network server or other readily accessible means,\n then you must either (1) cause the Corresponding Source to be so\n available, or (2) arrange to deprive yourself of the benefit of the\n patent license for this particular work, or (3) arrange, in a manner\n consistent with the requirements of this License, to extend the patent\n license to downstream recipients.  \"Knowingly relying\" means you have\n actual knowledge that, but for the patent license, your conveying the\n covered work in a country, or your recipient's use of the covered work\n in a country, would infringe one or more identifiable patents in that\n country that you have reason to believe are valid.\n\n   If, pursuant to or in connection with a single transaction or\n arrangement, you convey, or propagate by procuring conveyance of, a\n covered work, and grant a patent license to some of the parties\n receiving the covered work authorizing them to use, propagate, modify\n or convey a specific copy of the covered work, then the patent license\n you grant is automatically extended to all recipients of the covered\n work and works based on it.\n\n   A patent license is \"discriminatory\" if it does not include within\n the scope of its coverage, prohibits the exercise of, or is\n conditioned on the non-exercise of one or more of the rights that are\n specifically granted under this License.  You may not convey a covered\n work if you are a party to an arrangement with a third party that is\n in the business of distributing software, under which you make payment\n to the third party based on the extent of your activity of conveying\n the work, and under which the third party grants, to any of the\n parties who would receive the covered work from you, a discriminatory\n patent license (a) in connection with copies of the covered work\n conveyed by you (or copies made from those copies), or (b) primarily\n for and in connection with specific products or compilations that\n contain the covered work, unless you entered into that arrangement,\n or that patent license was granted, prior to 28 March 2007.\n\n   Nothing in this License shall be construed as excluding or limiting\n any implied license or other defenses to infringement that may\n otherwise be available to you under applicable patent law.\n\n   12. No Surrender of Others' Freedom.\n\n   If conditions are imposed on you (whether by court order, agreement or\n otherwise) that contradict the conditions of this License, they do not\n excuse you from the conditions of this License.  If you cannot convey a\n covered work so as to satisfy simultaneously your obligations under this\n License and any other pertinent obligations, then as a consequence you may\n not convey it at all.  For example, if you agree to terms that obligate you\n to collect a royalty for further conveying from those to whom you convey\n the Program, the only way you could satisfy both those terms and this\n License would be to refrain entirely from conveying the Program.\n\n   13. Use with the GNU Affero General Public License.\n\n   Notwithstanding any other provision of this License, you have\n permission to link or combine any covered work with a work licensed\n under version 3 of the GNU Affero General Public License into a single\n combined work, and to convey the resulting work.  The terms of this\n License will continue to apply to the part which is the covered work,\n but the special requirements of the GNU Affero General Public License,\n section 13, concerning interaction through a network will apply to the\n combination as such.\n\n   14. Revised Versions of this License.\n\n   The Free Software Foundation may publish revised and/or new versions of\n the GNU General Public License from time to time.  Such new versions will\n be similar in spirit to the present version, but may differ in detail to\n address new problems or concerns.\n\n   Each version is given a distinguishing version number.  If the\n Program specifies that a certain numbered version of the GNU General\n Public License \"or any later version\" applies to it, you have the\n option of following the terms and conditions either of that numbered\n version or of any later version published by the Free Software\n Foundation.  If the Program does not specify a version number of the\n GNU General Public License, you may choose any version ever published\n by the Free Software Foundation.\n\n   If the Program specifies that a proxy can decide which future\n versions of the GNU General Public License can be used, that proxy's\n public statement of acceptance of a version permanently authorizes you\n to choose that version for the Program.\n\n   Later license versions may give you additional or different\n permissions.  However, no additional obligations are imposed on any\n author or copyright holder as a result of your choosing to follow a\n later version.\n\n   15. Disclaimer of Warranty.\n\n   THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY\n APPLICABLE LAW.  EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT\n HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM \"AS IS\" WITHOUT WARRANTY\n OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO,\n THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR\n PURPOSE.  THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM\n IS WITH YOU.  SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF\n ALL NECESSARY SERVICING, REPAIR OR CORRECTION.\n\n   16. Limitation of Liability.\n\n   IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING\n WILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MODIFIES AND/OR CONVEYS\n THE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY\n GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE\n USE OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF\n DATA OR DATA BEING RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD\n PARTIES OR A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS),\n EVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF\n SUCH DAMAGES.\n\n   17. Interpretation of Sections 15 and 16.\n\n   If the disclaimer of warranty and limitation of liability provided\n above cannot be given local legal effect according to their terms,\n reviewing courts shall apply local law that most closely approximates\n an absolute waiver of all civil liability in connection with the\n Program, unless a warranty or assumption of liability accompanies a\n copy of the Program in return for a fee.\n\n                      END OF TERMS AND CONDITIONS\n\n             How to Apply These Terms to Your New Programs\n\n   If you develop a new program, and you want it to be of the greatest\n possible use to the public, the best way to achieve this is to make it\n free software which everyone can redistribute and change under these terms.\n\n   To do so, attach the following notices to the program.  It is safest\n to attach them to the start of each source file to most effectively\n state the exclusion of warranty; and each file should have at least\n the \"copyright\" line and a pointer to where the full notice is found.\n\n     <one line to give the program's name and a brief idea of what it does.>\n     Copyright (C) <year>  <name of author>\n\n     This program is free software: you can redistribute it and/or modify\n     it under the terms of the GNU General Public License as published by\n     the Free Software Foundation, either version 3 of the License, or\n     (at your option) any later version.\n\n     This program is distributed in the hope that it will be useful,\n     but WITHOUT ANY WARRANTY; without even the implied warranty of\n     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n     GNU General Public License for more details.\n\n     You should have received a copy of the GNU General Public License\n     along with this program.  If not, see <http://www.gnu.org/licenses/>.\n\n Also add information on how to contact you by electronic and paper mail.\n\n   If the program does terminal interaction, make it output a short\n notice like this when it starts in an interactive mode:\n\n     <program>  Copyright (C) <year>  <name of author>\n     This program comes with ABSOLUTELY NO WARRANTY; for details type `show w'.\n     This is free software, and you are welcome to redistribute it\n     under certain conditions; type `show c' for details.\n\n The hypothetical commands `show w' and `show c' should show the appropriate\n parts of the General Public License.  Of course, your program's commands\n might be different; for a GUI interface, you would use an \"about box\".\n\n   You should also get your employer (if you work as a programmer) or school,\n if any, to sign a \"copyright disclaimer\" for the program, if necessary.\n For more information on this, and how to apply and follow the GNU GPL, see\n <http://www.gnu.org/licenses/>.\n\n   The GNU General Public License does not permit incorporating your program\n into proprietary programs.  If your program is a subroutine library, you\n may consider it more useful to permit linking proprietary applications with\n the library.  If this is what you want to do, use the GNU Lesser General\n Public License instead of this License.  But first, please read\n <http://www.gnu.org/philosophy/why-not-lgpl.html>.\n",
+      "notices": [
+        {
+          "file": "python-scipy/e4c4acc31e82-LICENSE",
+          "sha256": "e4c4acc31e8287066d7c995d26e3ef902ca1977ee187b260b11c278366503811"
+        },
+        {
+          "file": "python-scipy/c04661685cff-LICENSE.md",
+          "sha256": "c04661685cff9d8035fe1c4c3ab357e7f7633cafc06a73e9d90c3c5fede8a86a"
+        },
+        {
+          "file": "python-scipy/6cc2ed6e35b8-LICENSE_DOP",
+          "sha256": "6cc2ed6e35b8f376ff3d8f86aeef4e0c34c2309bd6f4a0565936d577839ba023"
+        },
+        {
+          "file": "python-scipy/2a6ebb495e26-COPYING_QHULL.txt",
+          "sha256": "2a6ebb495e26dd5f88cbc40c593733da6edb27b64936f70409cd5a1acafb1c32"
+        },
+        {
+          "file": "python-scipy/f0f5c56b298e-LICENSE.txt",
+          "sha256": "f0f5c56b298ec9795df1199edc328a987242716d14a1bde6813112e22dc15f99"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "numpy",
+      "version": "2.5.1",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "notices": [
+        {
+          "file": "python-numpy/d544761558b5-LICENSE.txt",
+          "sha256": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150"
+        },
+        {
+          "file": "python-numpy/d78dbb208b80-LICENSE",
+          "sha256": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7"
+        },
+        {
+          "file": "python-numpy/b4bc2f4fa1c9-LICENSE.md",
+          "sha256": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a"
+        },
+        {
+          "file": "python-numpy/a804dff0ead9-LICENSE.txt",
+          "sha256": "a804dff0ead9fadc5293456410bcbfc32bf024be9c4513459663fb7b442d2341"
+        },
+        {
+          "file": "python-numpy/aea41976c720-COPYING",
+          "sha256": "aea41976c720f91bd19725c16916a1ace40eb1ea42620d340e587a5de4bbcea0"
+        },
+        {
+          "file": "python-numpy/d208152e2777-LICENSE",
+          "sha256": "d208152e2777ffd0126eacc1bd21c0320d69e4e6b622d21a2a12a47e8ef73763"
+        },
+        {
+          "file": "python-numpy/a73297785353-LICENSE.md",
+          "sha256": "a732977853530066790c42817087f4829b518dd98d340c916acbfd227e39d3cb"
+        },
+        {
+          "file": "python-numpy/585483905b13-LICENSE",
+          "sha256": "585483905b13d4b42f800c55ba99e89d6e2e33ccd5f503e201c07531d148ff41"
+        },
+        {
+          "file": "python-numpy/8db000e158c1-LICENSE.md",
+          "sha256": "8db000e158c162e7249787852d8c69764706502ccee725c06641b31c1e95c8af"
+        },
+        {
+          "file": "python-numpy/19060ef465e1-LICENSE.txt",
+          "sha256": "19060ef465e1797d682ee0fc3081bd25ab1395e995e43d25c9d13c95d9a3cd6b"
+        },
+        {
+          "file": "python-numpy/cf5619f25b11-LICENSE.md",
+          "sha256": "cf5619f25b112d5ce7c896efffc8e610bcb345dfadcc19f2c1460aa48fff2c9e"
+        },
+        {
+          "file": "python-numpy/92c106998843-LICENSE.md",
+          "sha256": "92c10699884321f1c2947fe2a70ab23b0fbf1507f756d89dd08f38c61fc3d4fa"
+        },
+        {
+          "file": "python-numpy/41190663b77b-LICENSE.md",
+          "sha256": "41190663b77bee5302386495a07b7eabfbfa571aa0ae2f11da6764162062fc4f"
+        },
+        {
+          "file": "python-numpy/322ac46d870c-LICENSE.md",
+          "sha256": "322ac46d870c8aeead6c53adcccc839296fb3c8e456eae155081297daf7f8013"
+        },
+        {
+          "file": "python-numpy/28cad82ce137-LICENSE.md",
+          "sha256": "28cad82ce1379dc529df30da78ec012d7d0d1d576b03ddcb93388aee53659f59"
+        },
+        {
+          "file": "python-numpy/454ec7350e47-LICENSE.md",
+          "sha256": "454ec7350e478e037061850b67395753b425b1cb0a34bbc26290b020bf89d763"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "pandas",
+      "version": "2.3.3",
+      "license": "BSD 3-Clause License\n\n Copyright (c) 2008-2011, AQR Capital Management, LLC, Lambda Foundry, Inc. and PyData Development Team\n All rights reserved.\n\n Copyright (c) 2011-2023, Open source contributors.\n\n Redistribution and use in source and binary forms, with or without\n modification, are permitted provided that the following conditions are met:\n\n * Redistributions of source code must retain the above copyright notice, this\n   list of conditions and the following disclaimer.\n\n * Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n\n * Neither the name of the copyright holder nor the names of its\n   contributors may be used to endorse or promote products derived from\n   this software without specific prior written permission.\n\n THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\n AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\n IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\n DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\n FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\n DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\n SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\n CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\n OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\n OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n",
+      "notices": [
+        {
+          "file": "python-pandas/533eb6d0b98e-LICENSE",
+          "sha256": "533eb6d0b98e5be3ddd12dce97be35dd11282f5c47cdf8d08c81756fd5d70a26"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "tzdata",
+      "version": "2026.3",
+      "license": "Apache-2.0",
+      "notices": [
+        {
+          "file": "python-tzdata/df58f69ea886-LICENSE",
+          "sha256": "df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46"
+        },
+        {
+          "file": "python-tzdata/c71d239df917-LICENSE_APACHE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "pytz",
+      "version": "2026.3.post1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "python-pytz/be8b1a37ebe2-LICENSE.txt",
+          "sha256": "be8b1a37ebe26c592a90f6c0eb33103a7f383ce2f4d7498c0af9a526990a07b8"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "license": "Dual License",
+      "notices": [
+        {
+          "file": "python-python-dateutil/ba00f51a0d92-LICENSE",
+          "sha256": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "python",
+      "name": "six",
+      "version": "1.17.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "python-six/4375ba20e2b9-LICENSE",
+          "sha256": "4375ba20e2b9c6c4e7cad2940a628fd90e95cc3d50ee92aae755715d8ba1fbd0"
+        }
+      ],
+      "provenance": "PRESERVED_EXISTING_INVENTORY"
+    },
+    {
+      "ecosystem": "runtime",
+      "name": "Electron/Chromium",
+      "version": "44.9.3",
+      "provenance": "INSTALLED_VERSION_NOTICE_REFRESH_20261104",
+      "notices": [
+        {
+          "file": "electron/LICENSE.electron.txt",
+          "sha256": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d"
+        },
+        {
+          "file": "electron/LICENSES.chromium.html",
+          "sha256": "e6e6b1f9cb0f32235412be113de7716333e88121f9159a0ea0ff3be652021af7"
+        }
+      ]
+    },
+    {
+      "ecosystem": "runtime",
+      "name": "Python",
+      "version": "3.12.14",
+      "provenance": "BUILD_INTERPRETER",
+      "notices": [
+        {
+          "file": "python-runtime/LICENSE.txt",
+          "sha256": "886a0ead2d89030ee62dbff52b04e47ab91998341295bb9c56fb952b4e081c7a"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "electron-updater",
+      "version": "6.8.12",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "desktop-npm-electron-updater-6.8.12/bed8d0ab3e60-LICENSE",
+          "sha256": "bed8d0ab3e6031817f775a641ff37313b0f5591bc8ba0ed79b978dafbd4231ce"
+        }
+      ],
+      "provenance": "INSTALLED_DESKTOP_RUNTIME_PACKAGE",
+      "packageJsonSha256": "40291c3325a3ffc20fc302b25d068c4f1f7eafd7a9c0fe46be2aaff01c8f5a73"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "fs-extra",
+      "version": "10.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "desktop-npm-fs-extra-10.1.0/1e76029602ae-LICENSE",
+          "sha256": "1e76029602ae9b21cc4e612db2496d92febed882ba13ba745f8b3309e85f9d39"
+        }
+      ],
+      "provenance": "INSTALLED_DESKTOP_RUNTIME_PACKAGE",
+      "packageJsonSha256": "bf7cf7b87f05cd0718b28fdda520a34b1a1c47f8b5939c2f520accc38787f864"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "graceful-fs",
+      "version": "4.2.11",
+      "license": "ISC",
+      "notices": [
+        {
+          "file": "desktop-npm-graceful-fs-4.2.11/f65c5d9f22a3-LICENSE",
+          "sha256": "f65c5d9f22a317b2a10803bd1868461ce6499c2ed7217bc80c0cc772a748789c"
+        }
+      ],
+      "provenance": "INSTALLED_DESKTOP_RUNTIME_PACKAGE",
+      "packageJsonSha256": "5747d4ba6b17165c6ecac30ab3a331715f41c7ad546e1f1574dab1bdcb116181"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "jsonfile",
+      "version": "6.2.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "desktop-npm-jsonfile-6.2.1/a9801fb52ba2-LICENSE",
+          "sha256": "a9801fb52ba22ef808682a094da8a7a480584b7ed0dfd0d888ab543616335031"
+        }
+      ],
+      "provenance": "INSTALLED_DESKTOP_RUNTIME_PACKAGE",
+      "packageJsonSha256": "df710d3401289ba32728b5459ac334bf99b18259900ca22b2401f48d92892613"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "universalify",
+      "version": "2.0.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "desktop-npm-universalify-2.0.1/3fda5977c090-LICENSE",
+          "sha256": "3fda5977c0904e226190b4e21d64340c1731e2142d6fe5f3dee0090a216b8b63"
+        }
+      ],
+      "provenance": "INSTALLED_DESKTOP_RUNTIME_PACKAGE",
+      "packageJsonSha256": "10e53f10939bb8a4a73af6e06829b670bbf9da66a36edcc644441852806b87ee"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "js-yaml",
+      "version": "4.3.2",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "desktop-npm-js-yaml-4.3.2/a07bc24468b9-LICENSE",
+          "sha256": "a07bc24468b9654ce76a547d47a2db282d07733b715db4c73a98bd63961f9550"
+        }
+      ],
+      "provenance": "INSTALLED_DESKTOP_RUNTIME_PACKAGE",
+      "packageJsonSha256": "3eeb05aa0ceb4c3686e44c9b5d9b88f914b099ba9a7426b36947e65c6373d9a5"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "argparse",
+      "version": "2.0.1",
+      "license": "Python-2.0",
+      "notices": [
+        {
+          "file": "desktop-npm-argparse-2.0.1/de4d1f2d2ad5-LICENSE",
+          "sha256": "de4d1f2d2ad5ad0cfd1657a106476b31cb5db5ef9d1ff842b237c0c81f0c8a23"
+        }
+      ],
+      "provenance": "INSTALLED_DESKTOP_RUNTIME_PACKAGE",
+      "packageJsonSha256": "688bace28e14392b3a1c4137eb56bc48b684dbf5cb56278ed7056cd2ece07990"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "lazy-val",
+      "version": "1.0.5",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "desktop-npm-lazy-val-1.0.5/a5096f950984-package.json",
+          "sha256": "a5096f95098452cf6fe5c8ac9be8f13f59ab7c9f605ba5ef92c91b2c505744f0"
+        }
+      ],
+      "provenance": "VERSION_TEXT_UNRESOLVED",
+      "packageJsonSha256": "a5096f95098452cf6fe5c8ac9be8f13f59ab7c9f605ba5ef92c91b2c505744f0",
+      "versionEvidence": null,
+      "evidence": "Published gitHead b69ad4119f1b19bdab13c61ee2fcc88d46b89071 has no license text; preserved package.json declares MIT but is not a complete notice."
+    },
+    {
+      "ecosystem": "npm",
+      "name": "lodash.escaperegexp",
+      "version": "4.1.2",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "desktop-npm-lodash.escaperegexp-4.1.2/ffd8b33b3545-LICENSE",
+          "sha256": "ffd8b33b354585f4ce119f19c53728281e48a97b074491eb6bf6d5c5ff305272"
+        }
+      ],
+      "provenance": "INSTALLED_DESKTOP_RUNTIME_PACKAGE",
+      "packageJsonSha256": "2b5c665392bde5fbf35c5ac18e958c788131021b4725b4defa71a61d9864e879"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "lodash.isequal",
+      "version": "4.5.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "desktop-npm-lodash.isequal-4.5.0/e159c6d48c98-LICENSE",
+          "sha256": "e159c6d48c989185448658f276375bfb2300362ec6d4ae5525a2d49c4bcb947d"
+        }
+      ],
+      "provenance": "INSTALLED_DESKTOP_RUNTIME_PACKAGE",
+      "packageJsonSha256": "a4a7f6dd65e9868560283e99b63274b059c77294c118ecbf6769ee0080d3fbe4"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "semver",
+      "version": "7.7.4",
+      "license": "ISC",
+      "notices": [
+        {
+          "file": "desktop-npm-semver-7.7.4/4ec3d4c66cd8-LICENSE",
+          "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
+        }
+      ],
+      "provenance": "INSTALLED_DESKTOP_RUNTIME_PACKAGE",
+      "packageJsonSha256": "ba0d1b548512e65c15b1cddbcd6caa16cc9070e8af8987d02ba929a1f06c0177"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "tiny-typed-emitter",
+      "version": "2.1.0",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "desktop-npm-tiny-typed-emitter-2.1.0/4b3faf884ee7-LICENSE",
+          "sha256": "4b3faf884ee71eec3df920b66c98fc6618af28e824cf3a32ef3d8774048cc76d"
+        }
+      ],
+      "provenance": "INSTALLED_DESKTOP_RUNTIME_PACKAGE",
+      "packageJsonSha256": "80bcd9ca0974f7a9a8ded0226718282961028b4f18070eb376417cd6b3394a90"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "builder-util-runtime",
+      "version": "9.7.1",
+      "license": "MIT",
+      "notices": [
+        {
+          "file": "desktop-npm-builder-util-runtime-9.7.1/bed8d0ab3e60-LICENSE",
+          "sha256": "bed8d0ab3e6031817f775a641ff37313b0f5591bc8ba0ed79b978dafbd4231ce"
+        }
+      ],
+      "provenance": "INSTALLED_DESKTOP_RUNTIME_PACKAGE",
+      "packageJsonSha256": "18ed354c1ad0b8560e34c52ea3e91094edbbee0dd3dda0c06830552a81ac0a7c"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "sax",
+      "version": "1.6.1",
+      "license": "BlueOak-1.0.0",
+      "notices": [
+        {
+          "file": "desktop-npm-sax-1.6.1/8a1af140fdfb-LICENSE.md",
+          "sha256": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+        }
+      ],
+      "provenance": "INSTALLED_DESKTOP_RUNTIME_PACKAGE",
+      "packageJsonSha256": "d7e5ff764b48b9532d1b9a8b481b8d54336e6309e362571e993645b790bea657"
+    }
+  ],
+  "files": {
+    "electron/LICENSE.electron.txt": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d",
+    "electron/LICENSES.chromium.html": "e6e6b1f9cb0f32235412be113de7716333e88121f9159a0ea0ff3be652021af7",
+    "npm-node_modules__types_d3-array/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_d3-color/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_d3-delaunay/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_d3-format/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_d3-geo/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_d3-interpolate/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_d3-path/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_d3-scale/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_d3-shape/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_d3-time-format/dea926534182-LICENSE": "dea9265341829002e2c23a7372393eb2ed6e26085fb623f38a4ba0af833f30a6",
+    "npm-node_modules__types_d3-time/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_debug/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_estree-jsx/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_estree/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_geojson/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_hast/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_katex/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_mdast/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_ms/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_react/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__types_unist/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules__ungap_structured-clone/dc6d4961d8b6-LICENSE": "dc6d4961d8b6ee747231582ae9c53ce1d66bf76bc9f5a28f554c0e97210953bf",
+    "npm-node_modules__visx_axis/8c766533b7d4-LICENSE": "8c766533b7d4200b4dfb1a1afff396e3665460d21d7b4c34d059efcb5a332c84",
+    "npm-node_modules__visx_curve/8c766533b7d4-LICENSE": "8c766533b7d4200b4dfb1a1afff396e3665460d21d7b4c34d059efcb5a332c84",
+    "npm-node_modules__visx_event/8c766533b7d4-LICENSE": "8c766533b7d4200b4dfb1a1afff396e3665460d21d7b4c34d059efcb5a332c84",
+    "npm-node_modules__visx_group/8c766533b7d4-LICENSE": "8c766533b7d4200b4dfb1a1afff396e3665460d21d7b4c34d059efcb5a332c84",
+    "npm-node_modules__visx_point/8c766533b7d4-LICENSE": "8c766533b7d4200b4dfb1a1afff396e3665460d21d7b4c34d059efcb5a332c84",
+    "npm-node_modules__visx_scale/8c766533b7d4-LICENSE": "8c766533b7d4200b4dfb1a1afff396e3665460d21d7b4c34d059efcb5a332c84",
+    "npm-node_modules__visx_shape/8c766533b7d4-LICENSE": "8c766533b7d4200b4dfb1a1afff396e3665460d21d7b4c34d059efcb5a332c84",
+    "npm-node_modules__visx_text/8c766533b7d4-LICENSE": "8c766533b7d4200b4dfb1a1afff396e3665460d21d7b4c34d059efcb5a332c84",
+    "npm-node_modules__visx_vendor/8c766533b7d4-LICENSE": "8c766533b7d4200b4dfb1a1afff396e3665460d21d7b4c34d059efcb5a332c84",
+    "npm-node_modules_bail/63cb98b3f6ab-license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf",
+    "npm-node_modules_balanced-match/a1bd5deadb6a-LICENSE.md": "a1bd5deadb6a06dd74efa852c1b8b23f63b67f2214fbe9c8bd591da51da69268",
+    "npm-node_modules_ccount/63cb98b3f6ab-license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf",
+    "npm-node_modules_character-entities-html4/63cb98b3f6ab-license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf",
+    "npm-node_modules_character-entities-legacy/63cb98b3f6ab-license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf",
+    "npm-node_modules_character-entities/63cb98b3f6ab-license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf",
+    "npm-node_modules_character-reference-invalid/63cb98b3f6ab-license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf",
+    "npm-node_modules_classnames/0c1c24dcc129-LICENSE": "0c1c24dcc129cb0c02ee9803cfa7a50061c236a3b59b36a714c27f3ade66d7be",
+    "npm-node_modules_comma-separated-tokens/ca4662cb5d1b-license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+    "npm-node_modules_commander/04512a63dce4-LICENSE": "04512a63dce4d2d506ad612dc0bd7681ccf6e3655f7b6eaef7dfac8323d1ec0b",
+    "npm-node_modules_csstype/11d55bd4541c-LICENSE": "11d55bd4541c75ee7879547ac49089c489163dae49551389713c3d026cab383e",
+    "npm-node_modules_d3-array/faa682e3e430-LICENSE": "faa682e3e430941f958d26180458f5934a62f58dac4d70ccdd15608c15d0f884",
+    "npm-node_modules_d3-color/faa682e3e430-LICENSE": "faa682e3e430941f958d26180458f5934a62f58dac4d70ccdd15608c15d0f884",
+    "npm-node_modules_d3-delaunay/582c3022bd01-LICENSE": "582c3022bd01942336095f92b58a90b1be624dc547d987555c6c956512dd24c1",
+    "npm-node_modules_d3-format/e008c5e25a6b-LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+    "npm-node_modules_d3-geo/c53822a70309-LICENSE": "c53822a70309da589d4a7821c3a0dfc9449bbb4429cecaa295e0cb0461b950c9",
+    "npm-node_modules_d3-interpolate/e008c5e25a6b-LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+    "npm-node_modules_d3-path/a09b0d6d76e7-LICENSE": "a09b0d6d76e768fca2085fad05743ee81ddd11946bcda160a3cf5e1081a479aa",
+    "npm-node_modules_d3-scale/e008c5e25a6b-LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+    "npm-node_modules_d3-shape/faa682e3e430-LICENSE": "faa682e3e430941f958d26180458f5934a62f58dac4d70ccdd15608c15d0f884",
+    "npm-node_modules_d3-time-format/e008c5e25a6b-LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+    "npm-node_modules_d3-time/faa682e3e430-LICENSE": "faa682e3e430941f958d26180458f5934a62f58dac4d70ccdd15608c15d0f884",
+    "npm-node_modules_debug/3a61c6c96caf-LICENSE": "3a61c6c96caf5c1d9b623fb9b04c822b783dfcb78aa7e49c76a3f643e6ed7f95",
+    "npm-node_modules_decode-named-character-reference/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_delaunator/0b348fff5638-LICENSE": "0b348fff56384b43dbb37593906904e56d0f9deb51eae590d4dc6d427fbf1808",
+    "npm-node_modules_dequal/306fa513e39b-license": "306fa513e39b23a6e8747520de761809d206b99800ef41907b530226574c59ae",
+    "npm-node_modules_devlop/6f296a5eccc1-license": "6f296a5eccc1dc96714bb94ebaa9cac25b0a1467d74cc5263ac4d0646ab01f62",
+    "npm-node_modules_echarts/634293835b43-LICENSE": "634293835b43a6dd2094fa39182a3d9a6b9ca43b7fdb9ac354e8037af2a3093a",
+    "npm-node_modules_echarts/d491d358344f-NOTICE": "d491d358344f842685c1b1585970999db65fe30ecf7ef3867af8814f4016c016",
+    "npm-node_modules_entities/cb992345949c-LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "npm-node_modules_escape-string-regexp/5c932d88256b-license": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3",
+    "npm-node_modules_estree-util-is-identifier-name/536804b3adbf-license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+    "npm-node_modules_extend/97af7428f93a-LICENSE": "97af7428f93afbab9bf79cd09254da1357161794f4255eb1b4599f04dd2d2e7c",
+    "npm-node_modules_hast-util-from-dom/c01b44788e18-license": "c01b44788e1829e81cb20d621c93c07a08ea010063118b956739f2ab050d17ca",
+    "npm-node_modules_hast-util-from-html-isomorphic/fb5678944a63-license": "fb5678944a6345b1d30a8fe006aef2be2f6bb1c22431a7cc92674fb0944a7578",
+    "npm-node_modules_hast-util-from-html/e620971c29d7-license": "e620971c29d750df627f71f4e629618ef8fcbbea134ab95b344fc0c1a757cad1",
+    "npm-node_modules_hast-util-from-parse5/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_hast-util-is-element/ca4662cb5d1b-license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+    "npm-node_modules_hast-util-parse-selector/ca4662cb5d1b-license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+    "npm-node_modules_hast-util-raw/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_hast-util-to-jsx-runtime/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_hast-util-to-parse5/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_hast-util-to-text/691115fe0234-license": "691115fe0234b1f05cb52a9c4aded367e389784a6501af824e85a7e54ca47d38",
+    "npm-node_modules_hast-util-whitespace/ca4662cb5d1b-license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+    "npm-node_modules_hastscript/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_highcharts/46db1c675802-LICENSE.txt": "46db1c6758029ffeb4e66bde22655fa23910ab6f10c366b501bf6cee96b32406",
+    "npm-node_modules_html-url-attributes/e18cf5173e92-license": "e18cf5173e928f808f0cd208097fee8fbec9d28fc0255213938e4c559e29ff58",
+    "npm-node_modules_html-void-elements/ca4662cb5d1b-license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+    "npm-node_modules_inline-style-parser/395c95f20598-LICENSE": "395c95f20598da653ff1eb1cb9d74947c7fac689697147f1d192fd0242a0e635",
+    "npm-node_modules_internmap/9ea8903938da-LICENSE": "9ea8903938dab5f12c4572d60725069bec2d1b0dc3bcc210b09bae946a5ebb1f",
+    "npm-node_modules_is-alphabetical/ca4662cb5d1b-license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+    "npm-node_modules_is-alphanumerical/ca4662cb5d1b-license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+    "npm-node_modules_is-decimal/ca4662cb5d1b-license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+    "npm-node_modules_is-hexadecimal/ca4662cb5d1b-license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+    "npm-node_modules_is-plain-obj/5c932d88256b-license": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3",
+    "npm-node_modules_katex/766ccc1f306c-LICENSE": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3",
+    "npm-node_modules_lightweight-charts-indicators/a2dd10fb1c57-LICENSE": "a2dd10fb1c57bdd11d6c01698edb29d6dd6e4f766e8a076191045a9b1d526a84",
+    "npm-node_modules_lightweight-charts/70c9d5382506-LICENSE": "70c9d5382506dd184465425c08a99ad9bd6d9ac1313c252968ba0b585e5ef823",
+    "npm-node_modules_longest-streak/9f084fac69d8-license": "9f084fac69d8cf1e6ce983ba5a3499c7695ed74a26ec625c38f0fd19fddd5e10",
+    "npm-node_modules_markdown-table/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_math-expression-evaluator/d2b8270ba2cd-LICENSE": "d2b8270ba2cdf9c5cfd6a6ad5f920d6817346d03d29b64474b0748df4208b3a2",
+    "npm-node_modules_mdast-util-find-and-replace/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_mdast-util-from-markdown/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_mdast-util-gfm-autolink-literal/536804b3adbf-license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+    "npm-node_modules_mdast-util-gfm-footnote/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_mdast-util-gfm-strikethrough/536804b3adbf-license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+    "npm-node_modules_mdast-util-gfm-table/536804b3adbf-license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+    "npm-node_modules_mdast-util-gfm-task-list-item/536804b3adbf-license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+    "npm-node_modules_mdast-util-gfm/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_mdast-util-math/536804b3adbf-license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+    "npm-node_modules_mdast-util-mdx-expression/536804b3adbf-license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+    "npm-node_modules_mdast-util-mdx-jsx/536804b3adbf-license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+    "npm-node_modules_mdast-util-mdxjs-esm/536804b3adbf-license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+    "npm-node_modules_mdast-util-phrasing/b6d1a4e1831b-license": "b6d1a4e1831b177acc96f22a817d4f0f4c18419355badc3125754445fc69e3a7",
+    "npm-node_modules_mdast-util-to-hast/ca4662cb5d1b-license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+    "npm-node_modules_mdast-util-to-markdown/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_mdast-util-to-string/63cb98b3f6ab-license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf",
+    "npm-node_modules_micromark-core-commonmark/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-extension-gfm-autolink-literal/536804b3adbf-license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+    "npm-node_modules_micromark-extension-gfm-footnote/807a88522a85-license": "807a88522a850092aece49486207c17c313c4d5708ac276524840fe1caa0b0fa",
+    "npm-node_modules_micromark-extension-gfm-strikethrough/536804b3adbf-license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+    "npm-node_modules_micromark-extension-gfm-table/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-extension-gfm-tagfilter/536804b3adbf-license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+    "npm-node_modules_micromark-extension-gfm-task-list-item/536804b3adbf-license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+    "npm-node_modules_micromark-extension-gfm/536804b3adbf-license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+    "npm-node_modules_micromark-extension-math/536804b3adbf-license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+    "npm-node_modules_micromark-factory-destination/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-factory-label/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-factory-space/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-factory-title/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-factory-whitespace/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-util-character/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-util-chunked/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-util-classify-character/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-util-combine-extensions/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-util-decode-numeric-character-reference/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-util-decode-string/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-util-encode/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-util-html-tag-name/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-util-normalize-identifier/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-util-resolve-all/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-util-sanitize-uri/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-util-subtokenize/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-util-symbol/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark-util-types/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_micromark/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_ms/1662fae9b531-license.md": "1662fae9b5314d11cf51284e2dcd1f006a354f7343f08712a730fcff9a359801",
+    "npm-node_modules_oakscriptjs/b2e2b7e5fcba-LICENSE": "b2e2b7e5fcbab7931db67f0a7f0d2b460cd57b7fb1251c2bbab88ff8d0c1ab0d",
+    "npm-node_modules_parse-entities/5d0698266086-license": "5d0698266086f217bb11ea0499d33453e401fe479fb9126ad04e625e63d3557b",
+    "npm-node_modules_parse-entities_node_modules__types_unist/c2cfccb812fe-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "npm-node_modules_parse5/8c535800331e-LICENSE": "8c535800331e1e4439835555b3f9edc7fe9dee2fab0d8bbbd5a982e8b8343d4d",
+    "npm-node_modules_property-information/5d0698266086-license": "5d0698266086f217bb11ea0499d33453e401fe479fb9126ad04e625e63d3557b",
+    "npm-node_modules_react-dom/da6d3703ed11-LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+    "npm-node_modules_react-markdown/f6196c64e144-license": "f6196c64e144f9a6fa9154c3a80bc8b89615a9567934b83a8951879f06ba2aef",
+    "npm-node_modules_react/da6d3703ed11-LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+    "npm-node_modules_reduce-css-calc/6024969fce75-LICENSE": "6024969fce7508164a212916e885ac7ec5ef556cedd88346ce1524813e0d2b54",
+    "npm-node_modules_reduce-function-call/233c2d900e85-LICENSE": "233c2d900e858715d0d4ff6449dc91ecd9845aa602a2f69f8dcfeabd8578e847",
+    "npm-node_modules_reduce-function-call_node_modules_balanced-match/a1bd5deadb6a-LICENSE.md": "a1bd5deadb6a06dd74efa852c1b8b23f63b67f2214fbe9c8bd591da51da69268",
+    "npm-node_modules_rehype-raw/ca4662cb5d1b-license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+    "npm-node_modules_remark-gfm/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_remark-parse/413654b0a78b-license": "413654b0a78b98661dce96d2aff2e4d075603d220b8483e28b1aa010ccc138b4",
+    "npm-node_modules_remark-rehype/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_remark-stringify/413654b0a78b-license": "413654b0a78b98661dce96d2aff2e4d075603d220b8483e28b1aa010ccc138b4",
+    "npm-node_modules_robust-predicates/88d9b4eb6057-LICENSE": "88d9b4eb60579c191ec391ca04c16130572d7eedc4a86daa58bf28c6e14c9bcd",
+    "npm-node_modules_scheduler/da6d3703ed11-LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+    "npm-node_modules_space-separated-tokens/ca4662cb5d1b-license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+    "npm-node_modules_stringify-entities/9f084fac69d8-license": "9f084fac69d8cf1e6ce983ba5a3499c7695ed74a26ec625c38f0fd19fddd5e10",
+    "npm-node_modules_style-to-js/bbb380e5c1a7-LICENSE": "bbb380e5c1a717079378d6ea4d33c8a5a81655d4612b749f882e34e46712aab5",
+    "npm-node_modules_style-to-object/896c9fd6b5fc-LICENSE": "896c9fd6b5fc48ac31800b9d29a6e3ffcb0c2d534ed077ebfa5c2fa388cc38b7",
+    "npm-node_modules_three/8b378ebe60e2-LICENSE": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "npm-node_modules_trim-lines/9f084fac69d8-license": "9f084fac69d8cf1e6ce983ba5a3499c7695ed74a26ec625c38f0fd19fddd5e10",
+    "npm-node_modules_trough/6c03fd41cfd7-license": "6c03fd41cfd7c92d8aa8a2fa521b94b2683f059123281dcf921ddea9216b6254",
+    "npm-node_modules_tslib/210b19e54313-LICENSE.txt": "210b19e543130388c68654b7497e967119ce17145f66ab7d85688fbd70f08751",
+    "npm-node_modules_unified/05811400116e-license": "05811400116ed61f1a7693b78fe8ca6598c155a12f3978e609db4df648a4cb3d",
+    "npm-node_modules_unist-util-find-after/63cb98b3f6ab-license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf",
+    "npm-node_modules_unist-util-is/82974dbf2639-license": "82974dbf2639d13edab95c32ed9cb6c0867ede272cd2e07ce47ce8548fe55c05",
+    "npm-node_modules_unist-util-position/63cb98b3f6ab-license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf",
+    "npm-node_modules_unist-util-remove-position/ca4662cb5d1b-license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+    "npm-node_modules_unist-util-stringify-position/ca4662cb5d1b-license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+    "npm-node_modules_unist-util-visit-parents/ca4662cb5d1b-license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+    "npm-node_modules_unist-util-visit/63cb98b3f6ab-license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf",
+    "npm-node_modules_vfile-location/ca4662cb5d1b-license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+    "npm-node_modules_vfile-message/dd1081884a92-license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb",
+    "npm-node_modules_vfile/05811400116e-license": "05811400116ed61f1a7693b78fe8ca6598c155a12f3978e609db4df648a4cb3d",
+    "npm-node_modules_web-namespaces/ca4662cb5d1b-license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+    "npm-node_modules_zrender/a681e9d183c7-LICENSE": "a681e9d183c72b4af4856935893805eb48c08f0f5a3f260203db7444c20fb98a",
+    "npm-node_modules_zwitch/ca4662cb5d1b-license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+    "python-annotated-doc/fff170779a6a-LICENSE": "fff170779a6acbf65abdb405c087f1cee1786691e4a96a4034517e4a504a0cdf",
+    "python-annotated-types/fe1049884b1a-LICENSE": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d",
+    "python-anyio/5361ac9dc58f-LICENSE": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0",
+    "python-certifi/e93716da6b9c-LICENSE": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7",
+    "python-charset-normalizer/18577485d370-LICENSE": "18577485d3704f1a479ded8e573c0976cfed315fd2fd17983fa988da4c2f70d1",
+    "python-click/9a8ad106a394-LICENSE.txt": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d",
+    "python-fastapi/4ec89ffc8148-LICENSE": "4ec89ffc81485b97fec584b2d4a961032eeffe834453894fd9c1274906cc744e",
+    "python-h11/37db5bb85926-LICENSE.txt": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361",
+    "python-idna/1a9a4f0e3d47-LICENSE.md": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04",
+    "python-numpy/19060ef465e1-LICENSE.txt": "19060ef465e1797d682ee0fc3081bd25ab1395e995e43d25c9d13c95d9a3cd6b",
+    "python-numpy/28cad82ce137-LICENSE.md": "28cad82ce1379dc529df30da78ec012d7d0d1d576b03ddcb93388aee53659f59",
+    "python-numpy/322ac46d870c-LICENSE.md": "322ac46d870c8aeead6c53adcccc839296fb3c8e456eae155081297daf7f8013",
+    "python-numpy/41190663b77b-LICENSE.md": "41190663b77bee5302386495a07b7eabfbfa571aa0ae2f11da6764162062fc4f",
+    "python-numpy/454ec7350e47-LICENSE.md": "454ec7350e478e037061850b67395753b425b1cb0a34bbc26290b020bf89d763",
+    "python-numpy/585483905b13-LICENSE": "585483905b13d4b42f800c55ba99e89d6e2e33ccd5f503e201c07531d148ff41",
+    "python-numpy/8db000e158c1-LICENSE.md": "8db000e158c162e7249787852d8c69764706502ccee725c06641b31c1e95c8af",
+    "python-numpy/92c106998843-LICENSE.md": "92c10699884321f1c2947fe2a70ab23b0fbf1507f756d89dd08f38c61fc3d4fa",
+    "python-numpy/a73297785353-LICENSE.md": "a732977853530066790c42817087f4829b518dd98d340c916acbfd227e39d3cb",
+    "python-numpy/a804dff0ead9-LICENSE.txt": "a804dff0ead9fadc5293456410bcbfc32bf024be9c4513459663fb7b442d2341",
+    "python-numpy/aea41976c720-COPYING": "aea41976c720f91bd19725c16916a1ace40eb1ea42620d340e587a5de4bbcea0",
+    "python-numpy/b4bc2f4fa1c9-LICENSE.md": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a",
+    "python-numpy/cf5619f25b11-LICENSE.md": "cf5619f25b112d5ce7c896efffc8e610bcb345dfadcc19f2c1460aa48fff2c9e",
+    "python-numpy/d208152e2777-LICENSE": "d208152e2777ffd0126eacc1bd21c0320d69e4e6b622d21a2a12a47e8ef73763",
+    "python-numpy/d544761558b5-LICENSE.txt": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150",
+    "python-numpy/d78dbb208b80-LICENSE": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7",
+    "python-pandas/533eb6d0b98e-LICENSE": "533eb6d0b98e5be3ddd12dce97be35dd11282f5c47cdf8d08c81756fd5d70a26",
+    "python-pyarrow/cc5f1e893a19-LICENSE.txt": "cc5f1e893a19a0c358119d45583b57b38ce3a24797df6b7805531c44c46c3917",
+    "python-pyarrow/d3b4d686f941-NOTICE.txt": "d3b4d686f941f7681f324a3c61dd03c182d07da18ce9a4a7c8f41380d18b15fd",
+    "python-pydantic-core/fbe7f615f18d-LICENSE": "fbe7f615f18d135c07000e5a86325db27f42c7729699ef166ac1f7a3f4586bf4",
+    "python-pydantic/a9e186f3ca16-LICENSE": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3",
+    "python-python-dateutil/ba00f51a0d92-LICENSE": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e",
+    "python-pytz/be8b1a37ebe2-LICENSE.txt": "be8b1a37ebe26c592a90f6c0eb33103a7f383ce2f4d7498c0af9a526990a07b8",
+    "python-requests/09e8a9bcec80-LICENSE": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b",
+    "python-requests/f5110972deda-NOTICE": "f5110972dedad2b4e9d314518daf3b7d72d6e02e499acd802181de6f74571dcc",
+    "python-runtime/LICENSE.txt": "886a0ead2d89030ee62dbff52b04e47ab91998341295bb9c56fb952b4e081c7a",
+    "python-scipy/2a6ebb495e26-COPYING_QHULL.txt": "2a6ebb495e26dd5f88cbc40c593733da6edb27b64936f70409cd5a1acafb1c32",
+    "python-scipy/6cc2ed6e35b8-LICENSE_DOP": "6cc2ed6e35b8f376ff3d8f86aeef4e0c34c2309bd6f4a0565936d577839ba023",
+    "python-scipy/c04661685cff-LICENSE.md": "c04661685cff9d8035fe1c4c3ab357e7f7633cafc06a73e9d90c3c5fede8a86a",
+    "python-scipy/e4c4acc31e82-LICENSE": "e4c4acc31e8287066d7c995d26e3ef902ca1977ee187b260b11c278366503811",
+    "python-scipy/f0f5c56b298e-LICENSE.txt": "f0f5c56b298ec9795df1199edc328a987242716d14a1bde6813112e22dc15f99",
+    "python-six/4375ba20e2b9-LICENSE": "4375ba20e2b9c6c4e7cad2940a628fd90e95cc3d50ee92aae755715d8ba1fbd0",
+    "python-starlette/dcb95677a022-LICENSE.md": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf",
+    "python-typing-extensions/3b2f81fe21d1-LICENSE": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+    "python-typing-inspection/804b59b25f2c-LICENSE": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3",
+    "python-tzdata/c71d239df917-LICENSE_APACHE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "python-tzdata/df58f69ea886-LICENSE": "df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46",
+    "python-urllib3/130e3a64d5fd-LICENSE.txt": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686",
+    "python-uvicorn/efe1acf3e62f-LICENSE.md": "efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371",
+    "python-websocket-client/d7ad8d0966aa-LICENSE": "d7ad8d0966aa363d45c7b16b0838cadcd51676acdf215ad967307d581b47872c",
+    "python-websockets/0f44514998ac-LICENSE": "0f44514998aca209d3482d10204a8adf2aa4296ff157a36a5c0922f2280632d3",
+    "upstream-0-cb992262f361.txt": "cb992262f361a5359e6771c28740d33c7041e15332ae8537fae40538992591a9",
+    "upstream-1-52d2ba0c8f8f.txt": "52d2ba0c8f8f4532bd524358d679693ff3dd9e40c56fe0c0c63061ed0733aa18",
+    "upstream-2-5cde65930fec.txt": "5cde65930fec689a2ee5cbebdbadfb15a1692e302205e2bd7ac043a61a19f8d1",
+    "npm-highcharts-13.1.1/LICENSE.txt": "46db1c6758029ffeb4e66bde22655fa23910ab6f10c366b501bf6cee96b32406",
+    "python-certifi-2026.10.19/LICENSE": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7",
+    "desktop-npm-electron-updater-6.8.12/bed8d0ab3e60-LICENSE": "bed8d0ab3e6031817f775a641ff37313b0f5591bc8ba0ed79b978dafbd4231ce",
+    "desktop-npm-fs-extra-10.1.0/1e76029602ae-LICENSE": "1e76029602ae9b21cc4e612db2496d92febed882ba13ba745f8b3309e85f9d39",
+    "desktop-npm-graceful-fs-4.2.11/f65c5d9f22a3-LICENSE": "f65c5d9f22a317b2a10803bd1868461ce6499c2ed7217bc80c0cc772a748789c",
+    "desktop-npm-jsonfile-6.2.1/a9801fb52ba2-LICENSE": "a9801fb52ba22ef808682a094da8a7a480584b7ed0dfd0d888ab543616335031",
+    "desktop-npm-universalify-2.0.1/3fda5977c090-LICENSE": "3fda5977c0904e226190b4e21d64340c1731e2142d6fe5f3dee0090a216b8b63",
+    "desktop-npm-js-yaml-4.3.2/a07bc24468b9-LICENSE": "a07bc24468b9654ce76a547d47a2db282d07733b715db4c73a98bd63961f9550",
+    "desktop-npm-argparse-2.0.1/de4d1f2d2ad5-LICENSE": "de4d1f2d2ad5ad0cfd1657a106476b31cb5db5ef9d1ff842b237c0c81f0c8a23",
+    "desktop-npm-lazy-val-1.0.5/a5096f950984-package.json": "a5096f95098452cf6fe5c8ac9be8f13f59ab7c9f605ba5ef92c91b2c505744f0",
+    "desktop-npm-lodash.escaperegexp-4.1.2/ffd8b33b3545-LICENSE": "ffd8b33b354585f4ce119f19c53728281e48a97b074491eb6bf6d5c5ff305272",
+    "desktop-npm-lodash.isequal-4.5.0/e159c6d48c98-LICENSE": "e159c6d48c989185448658f276375bfb2300362ec6d4ae5525a2d49c4bcb947d",
+    "desktop-npm-semver-7.7.4/4ec3d4c66cd8-LICENSE": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b",
+    "desktop-npm-tiny-typed-emitter-2.1.0/4b3faf884ee7-LICENSE": "4b3faf884ee71eec3df920b66c98fc6618af28e824cf3a32ef3d8774048cc76d",
+    "desktop-npm-builder-util-runtime-9.7.1/bed8d0ab3e60-LICENSE": "bed8d0ab3e6031817f775a641ff37313b0f5591bc8ba0ed79b978dafbd4231ce",
+    "desktop-npm-sax-1.6.1/8a1af140fdfb-LICENSE.md": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+  },
+  "updatedAt": "2026-11-06",
+  "desktopRuntimeRoot": "electron-updater@6.8.12"
+}

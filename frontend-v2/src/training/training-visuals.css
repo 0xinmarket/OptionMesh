@@ -1,0 +1,47 @@
+.training-lesson-visual { container-type: inline-size; width: min(980px, calc(100% - 48px)); margin: 30px auto 4px; border-top: 1px solid rgba(130,136,255,.42); border-bottom: 1px solid var(--training-rule-strong); background: #050507; font-family: Futura, "Futura PT", "Trebuchet MS", sans-serif; }
+.training-lesson-visual > header { display: flex; min-height: 66px; align-items: center; justify-content: space-between; gap: 24px; padding: 12px 18px; }
+.training-lesson-visual > header div { display: grid; gap: 5px; }
+.training-lesson-visual > header span,
+.training-lesson-visual > header > b,
+.training-lesson-visual > footer span { color: #9297b8; font-size: 8px; font-weight: 700; letter-spacing: .105em; }
+.training-lesson-visual > header h2 { margin: 0; color: var(--training-bone); font-size: 17px; font-weight: 650; letter-spacing: -.018em; }
+.training-lesson-visual > header > b { color: #aeb4ff; white-space: nowrap; }
+.training-lesson-visual > footer { display: flex; align-items: center; justify-content: space-between; gap: 22px; border-top: 1px solid var(--training-rule); padding: 12px 18px 14px; }
+.training-lesson-visual > footer p { max-width: 68ch; margin: 0; color: #c3c2bd; font-size: 10px; line-height: 1.5; }
+.training-lesson-visual > footer span { color: #74778a; text-align: right; }
+.training-screen-open { display: block; width: 100%; border: 0; background: #000; padding: 0; text-align: left; cursor: zoom-in; }
+.training-screen-figure { position: relative; margin: 0; overflow: hidden; background: #000; aspect-ratio: 1682 / 912; }
+.training-screen-figure img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.training-screen-callout { position: absolute; display: flex; align-items: center; gap: 7px; transform: translate(-50%,-50%); }
+.training-screen-callout b { display: grid; width: 22px; height: 22px; flex: 0 0 auto; place-items: center; border: 1px solid rgba(208,211,255,.82); border-radius: 50%; background: #111184; box-shadow: 0 4px 14px rgba(0,0,0,.68); color: #fff; font-size: 9px; }
+.training-screen-callout em { max-width: 150px; border: 1px solid rgba(117,125,215,.48); border-radius: 6px; background: rgba(2,2,7,.92); padding: 5px 7px; color: #e6e5e0; font-size: 8px; font-style: normal; font-weight: 650; line-height: 1.25; }
+.training-visual-legend { display: none; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1px; border-top: 1px solid var(--training-rule); background: var(--training-rule); }
+.training-visual-legend p { display: flex; min-height: 38px; align-items: center; gap: 8px; margin: 0; background: #070709; padding: 7px 10px; color: #bbbcc4; font-size: 8px; line-height: 1.3; }
+.training-visual-legend b { display: grid; width: 18px; height: 18px; flex: 0 0 auto; place-items: center; border-radius: 50%; background: #111184; color: #fff; font-size: 8px; }
+.training-media-lightbox { position: fixed; z-index: 1200; inset: 0; display: grid; overflow: auto; place-items: center; background: rgba(0,0,0,.92); padding: 54px 28px 28px; }
+.training-media-lightbox .training-screen-figure { width: min(1600px, calc(100vw - 56px)); aspect-ratio: 1682 / 912; border: 1px solid rgba(130,136,255,.5); }
+.training-media-lightbox > p { width: min(1600px, calc(100vw - 56px)); margin: 12px 0 0; color: #c7c7c3; font-size: 11px; }
+.training-media-close { position: fixed; z-index: 1; top: 14px; right: 22px; height: 30px; border: 1px solid rgba(239,237,231,.28); border-radius: 7px; background: #101011; padding: 0 12px; color: #efede7; font: 650 9px Futura, "Futura PT", sans-serif; }
+.training-concept-canvas { margin: 0; background: #020203; }
+@container (max-width: 600px) {
+  .training-lesson-visual > header { flex-wrap: wrap; gap: 10px; }
+  .training-lesson-visual > header > b { white-space: normal; }
+  .education-contract-terms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .education-contract-terms li { min-width: 0; flex-wrap: wrap; }
+  .education-contract-terms li div { min-width: 0; overflow-wrap: anywhere; }
+  .education-rights { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .education-rights article { min-width: 0; overflow-wrap: anywhere; }
+  .training-concept-canvas .education-greeks { grid-template-columns: minmax(0, 1fr); }
+  .education-greeks-question { border-right: 0; border-bottom: 1px solid var(--edu-rule); }
+  .education-validation article div { grid-template-columns: minmax(0, 1fr); gap: 5px; overflow-wrap: anywhere; }
+}
+@media (max-width: 1100px) {
+  .training-lesson-visual { width: calc(100% - 34px); }
+  .training-screen-callout em { display: none; }
+  .training-visual-legend { display: grid; }
+  .training-lesson-visual > footer { align-items: flex-start; flex-direction: column; gap: 7px; }
+  .training-lesson-visual > footer span { text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .training-screen-open { scroll-behavior: auto; }
+}

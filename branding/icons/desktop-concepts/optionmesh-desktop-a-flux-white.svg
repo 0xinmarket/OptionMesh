@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="OptionMesh desktop icon, Flux background and white emblem">
+  <defs>
+    <linearGradient id="flux-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A2E86"/>
+      <stop offset="0.56" stop-color="#111184"/>
+      <stop offset="1" stop-color="#5635B2"/>
+    </linearGradient>
+  </defs>
+  <rect x="32" y="32" width="960" height="960" rx="216" fill="url(#flux-bg)"/>
+  <svg x="218" y="202" width="588" height="622" viewBox="6 13 34 36">
+    <path d="M 21.5 15 L 22 23.5 L 15.5 30 L 8 30 L 8 28.5 L 21.5 15 Z" fill="#F8F7F3"/>
+    <path d="M 23 15 L 28 15 L 28 23.5 L 38 29.5 L 37.5 31 L 28.5 31 L 23 25.5 L 23 15 Z" fill="#F8F7F3"/>
+    <path d="M 8 32 L 17.5 32 L 23 37.5 L 23 47 L 18 47 Q 18.75 44.42 17 43.5 L 17 38 L 9.5 35 L 8 33.5 L 8 32 Z" fill="#F8F7F3"/>
+    <path d="M 29.5 33 L 37.5 33 L 38 34.5 L 25.5 47 L 24 47 L 24 38.5 L 29.5 33 Z" fill="#F8F7F3"/>
+  </svg>
+</svg>
+

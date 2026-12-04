@@ -1,0 +1,19 @@
+.vol-strike-chart {
+  width: 100%;
+  height: 430px;
+  background: #000;
+}
+
+.vol-strike-chart.is-oi {
+  height: 320px;
+}
+
+.vol-strike-empty {
+  display: grid;
+  height: 260px;
+  place-items: center;
+  color: #858995;
+  font-family: Futura, "Futura PT", sans-serif;
+  font-size: 10px;
+}
+

@@ -1,0 +1,11 @@
+# Preserve upstream copyright/license bytes and their recorded SHA-256 values.
+docs/distribution/notices/** -text
+
+# Release input hashes must match a fresh checkout on Windows and macOS.
+LICENSE text eol=lf
+frontend-v2/src/assets/tickers/*.svg text eol=lf
+frontend-v2/src/training/content/manifest.json text eol=lf
+frontend-v2/package-lock.json text eol=lf
+desktop/package-lock.json text eol=lf
+requirements-runtime.txt text eol=lf
+requirements-build.txt text eol=lf

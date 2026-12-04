@@ -1,0 +1,105 @@
+.periscope-page { padding: 0 27px 34px 22px; color: #efefec; font-variant-numeric: tabular-nums; }
+.periscope-heading { display: flex; min-height: 70px; align-items: center; justify-content: space-between; gap: 24px; border-bottom: 1px solid rgba(235,238,255,.11); }
+.periscope-heading h1 { margin: 0; color: #f4f4ef; font-size: 19px; font-weight: 700; letter-spacing: -.025em; }
+.periscope-heading p { margin: 5px 0 0; color: #999ca5; font-size: 10px; font-weight: 700; }
+.periscope-heading > span { color: #858893; font-size: 8px; font-weight: 800; letter-spacing: .06em; text-align: right; white-space: nowrap; }
+.periscope-ribbon { display: flex; min-height: 48px; align-items: stretch; gap: 20px; border-bottom: 1px solid rgba(235,238,255,.1); color: #a7a9b1; font-size: 9px; font-weight: 800; letter-spacing: .035em; }
+.periscope-ribbon > span { display: inline-grid; align-content: center; gap: 3px; min-width: 86px; }
+.periscope-ribbon > span > small { color: #777a84; font-size: 7px; letter-spacing: .09em; }
+.periscope-ribbon > span > b { color: #f0f0ec; font-size: 12px; font-weight: 800; }
+.periscope-ribbon .is-positive b, .periscope-table .positive b { color: var(--signal-call); }
+.periscope-ribbon .is-negative b, .periscope-table .negative b { color: var(--signal-put); }
+.periscope-ribbon .is-muted b { color: #858893; }
+.periscope-ribbon > .underlying-select { min-width: 124px; flex: 0 0 124px; flex-direction: column; align-items: flex-start; justify-content: center; gap: 3px; border-right: 1px solid rgba(235,238,255,.1); padding-right: 14px; }
+.periscope-ribbon > .underlying-select > small { color: #777a84; font-size: 7px; letter-spacing: .09em; }
+.periscope-ribbon > .underlying-select .underlying-select-trigger { width: 100%; height: auto; justify-content: space-between; border: 0; background: transparent; padding: 0; }
+.periscope-ribbon > .underlying-select .underlying-select-trigger strong { margin-right: auto; font-size: 10px; font-weight: 500; letter-spacing: .02em; }
+.periscope-ribbon > .underlying-select .underlying-select-menu { top: calc(100% + 1px); right: auto; left: 0; }
+.periscope-ribbon > .periscope-refresh { height: var(--module-control-height); align-self: center; margin-left: auto; border: 1px solid var(--module-control-border); border-radius: 4px; background: #050506; color: #c6c8cf; padding: var(--module-control-padding); font: inherit; font-size: var(--module-control-font); font-weight: 800; letter-spacing: .045em; }
+.periscope-ribbon > .periscope-refresh:hover { border-color: rgba(135,145,240,.62); color: #fff; }
+.periscope-ribbon > .periscope-refresh:disabled { color: #777a84; cursor: wait; }
+.periscope-controls { display: flex; min-height: 58px; align-items: stretch; gap: 0; margin: 0; border-bottom: 1px solid rgba(236,238,255,.09); background: transparent; padding: 0; }
+.periscope-select { position: relative; display: flex; min-width: 124px; flex-direction: column; justify-content: center; border-right: 1px solid #25262a; padding: 0 14px; transition: background .16s ease; }
+.periscope-select:first-child { border-left: 1px solid #25262a; }.periscope-select:hover, .periscope-select.is-open { background: #0e0e11; }.periscope-select.is-disabled { cursor: not-allowed; opacity: .52; }
+.periscope-select > span { color: #858892; font-size: 7px; font-weight: 800; letter-spacing: .105em; }
+.periscope-select-trigger { display: flex; min-width: 0; align-items: center; justify-content: space-between; gap: 12px; margin-top: 4px; border: 0; background: transparent; color: #f2f2ee; padding: 0; font: inherit; font-size: 10px; font-weight: 700; letter-spacing: .01em; text-align: left; cursor: pointer; }
+.periscope-select-trigger:disabled { cursor: not-allowed; }.periscope-select-trigger svg { width: 12px; height: 12px; flex: 0 0 12px; fill: none; stroke: #80838c; stroke-linecap: square; stroke-width: 1.2; transition: transform .16s ease, stroke .16s ease; }.periscope-select.is-open .periscope-select-trigger svg { transform: rotate(180deg); stroke: #b9b8ff; }
+.periscope-select-trigger:focus-visible, .periscope-select-menu button:focus-visible { outline: 1px solid #8a82ff; outline-offset: 4px; }
+.periscope-select-menu { position: absolute; z-index: 20; top: calc(100% + 6px); left: 0; display: grid; width: 100%; max-height: 260px; overflow-y: auto; box-sizing: border-box; border: 1px solid #393a42; border-radius: 6px; background: #0b0b0e; box-shadow: 0 14px 28px rgba(0,0,0,.46); padding: 5px; }
+.periscope-select-menu::before { position: absolute; top: -1px; right: 8px; left: 8px; height: 1px; background: linear-gradient(90deg,#3a2575,#111184 52%,#0a2e86); content: ''; }.periscope-select-menu button { width: 100%; min-width: 0; overflow: hidden; border: 0; border-radius: 3px; background: transparent; color: #bfc0c6; padding: 8px 7px; font: inherit; font-size: 9px; font-weight: 700; text-align: left; text-overflow: ellipsis; white-space: nowrap; cursor: pointer; }.periscope-select-menu button:hover { background: #1a1a20; color: #fff; }.periscope-select-menu button.is-selected { background: linear-gradient(90deg,rgba(58,37,117,.76),rgba(17,17,132,.72) 52%,rgba(10,46,134,.64)); color: #fff; }.periscope-select-menu button.is-selected::after { float: right; color: #fff; content: '•'; }
+.periscope-control-status { align-self: center; margin-left: auto; color: #848892; font-size: 8px; font-weight: 800; letter-spacing: .08em; white-space: nowrap; }
+.periscope-provenance, .periscope-warning, .periscope-error { display: flex; min-height: 38px; align-items: center; margin: 0; border-bottom: 1px solid rgba(235,238,255,.08); padding: 0; font-size: 8px; font-weight: 700; letter-spacing: .045em; }
+.periscope-provenance { color: #858893; }
+.periscope-provenance b { margin-right: 10px; color: #d1d2d7; font-size: 8px; }
+.periscope-warning { color: #d9bf58; border-bottom-color: rgba(217,191,88,.28); }
+.periscope-error { color: #ff8b9e; border-bottom-color: rgba(255,85,116,.44); }
+.periscope-grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(380px, .92fr); gap: 14px; margin-top: 14px; }
+.periscope-workspace { grid-template-columns: minmax(0, 1.05fr) minmax(380px, .95fr); }
+.periscope-lower { grid-template-columns: minmax(0, 1fr); }
+.periscope-panel { min-width: 0; overflow: hidden; border: 1px solid rgba(235,238,255,.13); border-radius: 8px; background: #08080a; }
+.periscope-panel > header, .periscope-source > header { display: flex; min-height: 58px; align-items: flex-start; justify-content: space-between; gap: 12px; border-bottom: 1px solid rgba(235,238,255,.1); padding: 12px 14px; }
+.periscope-chart-style { align-self: center; flex: 0 0 150px; }
+.periscope-chart-style .periscope-select { min-height: 33px; min-width: 150px; border: 1px solid var(--module-control-border); background: #050506; padding: 0 9px; }
+.periscope-chart-style .periscope-select:hover, .periscope-chart-style .periscope-select.is-open { background: #0b0b0f; }
+.periscope-chart-style .periscope-select > span { font-size: 6px; }
+.periscope-chart-style .periscope-select-trigger { gap: 7px; margin-top: 1px; font-size: 9px; }
+.periscope-chart-style .periscope-select-menu { top: calc(100% + 5px); width: 100%; }
+.periscope-panel h2, .periscope-source h2 { margin: 0; color: #f0f0ec; font-size: 12px; font-weight: 800; letter-spacing: .005em; }
+.periscope-panel p, .periscope-source p { margin: 5px 0 0; color: #8e919a; font-size: 8px; font-weight: 700; line-height: 1.35; }
+.periscope-panel > header > span { color: #858893; font-size: 8px; font-weight: 800; letter-spacing: .07em; white-space: nowrap; }
+.periscope-price-chart, .periscope-price-chart > div { height: 416px; }
+.periscope-profile-chart, .periscope-profile-chart > div { height: 416px; }
+.periscope-secondary-chart, .periscope-secondary-chart > div { height: 358px; }
+.periscope-history { margin-top: 14px; }
+.periscope-history-chart, .periscope-history-chart > div { height: 358px; }
+.periscope-price-chart .highcharts-container, .periscope-profile-chart .highcharts-container, .periscope-secondary-chart .highcharts-container, .periscope-history-chart .highcharts-container { touch-action: none; user-select: none; }
+.periscope-empty-chart { display: grid; min-height: 280px; place-items: center; color: #858893; font-size: 9px; font-weight: 800; letter-spacing: .07em; text-align: center; }
+.periscope-empty-chart span { display: block; max-width: min(540px, 86%); }
+.periscope-empty-chart small { display: block; max-width: min(540px, 86%); overflow: hidden; color: #ff8b9e; font-size: 8px; font-weight: 700; letter-spacing: .04em; text-overflow: ellipsis; white-space: nowrap; }
+.periscope-source { margin-top: 14px; }
+.periscope-source > header { border-bottom-color: rgba(235,238,255,.12); }
+.periscope-source > header span { color: #858893; font-size: 8px; font-weight: 800; letter-spacing: .07em; white-space: nowrap; }
+.periscope-source-list { display: grid; padding: 0 14px; }
+.periscope-source-row { display: grid; grid-template-columns: minmax(172px, .92fr) repeat(4, minmax(138px, 1fr)); min-height: 68px; align-items: center; gap: 16px; border-bottom: 1px solid rgba(235,238,255,.08); }
+.periscope-source-row:last-child { border-bottom: 0; }
+.periscope-source-name { display: grid; gap: 5px; }
+.periscope-source-name strong { color: #f3f3ef; font-size: 11px; font-weight: 800; letter-spacing: .045em; }
+.periscope-source-name span { color: #858893; font-size: 8px; font-weight: 700; letter-spacing: .045em; }
+.periscope-source-measure { display: grid; grid-template-columns: 1fr; gap: 5px; min-width: 0; }
+.periscope-source-measure > span { color: #9699a4; font-size: 8px; font-weight: 800; letter-spacing: .045em; }
+.periscope-source-measure > i { display: block; height: 4px; overflow: hidden; background: #1b1d22; font-style: normal; }
+.periscope-source-measure > i > u { display: block; height: 100%; background: var(--signal-call); text-decoration: none; }
+.periscope-source-measure.negative > i > u { background: var(--signal-put); }
+.periscope-source-measure.muted > i > u { background: #686b74; }
+.periscope-source-measure > b { color: #f1f1ed; font-size: 10px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.periscope-source-measure.positive > b { color: var(--signal-call); }
+.periscope-source-measure.negative > b { color: var(--signal-put); }
+.periscope-source-empty { display: grid; min-height: 144px; place-items: center; color: #858893; font-size: 9px; font-weight: 800; letter-spacing: .07em; text-align: center; }
+.periscope-table-shell { --terminal-table-gutter: 18px; overflow-x: auto; background: #000; }
+.periscope-table { width: 100%; min-width: 1040px; border-collapse: collapse; table-layout: fixed; }
+.periscope-table th { height: 36px; border-bottom: 1px solid #30313a; background: #08080a; color: #bfc2cb; padding: 0 8px; font-size: var(--terminal-table-heading-size); font-weight: 800; letter-spacing: .025em; text-align: center; }
+.periscope-table th:first-child, .periscope-table td:first-child { width: 160px; text-align: left; }
+.periscope-table th:nth-last-child(1), .periscope-table th:nth-last-child(2) { width: 118px; }
+.periscope-table td { height: 42px; border-bottom: 1px solid #1f2025; color: #f0f0ec; padding: 0 8px; font-size: var(--terminal-table-data-size); font-weight: 800; text-align: center; white-space: nowrap; }
+.periscope-table tbody tr:nth-child(odd) { background: #08080a; }
+.periscope-table tbody tr:nth-child(even) { background: #101014; }
+.periscope-table tbody tr:hover { background: var(--flux-hover); box-shadow: inset 0 1px rgba(115,113,226,.28), inset 0 -1px rgba(50,93,212,.24); }
+.periscope-table strong { display: block; color: #f3f3ef; font-size: 10px; letter-spacing: .035em; }
+.periscope-table small { display: block; overflow: hidden; margin-top: 4px; color: #858893; font-size: 7px; font-weight: 800; letter-spacing: .055em; text-overflow: ellipsis; }
+.periscope-meter { display: inline-block; width: min(86px, 45%); height: 5px; margin-right: 8px; background: #1b1d22; vertical-align: middle; }
+.periscope-meter u { display: block; height: 100%; background: var(--signal-call); text-decoration: none; }
+.periscope-table .negative .periscope-meter u { background: var(--signal-put); }
+.periscope-table .muted .periscope-meter u { background: #60636c; }
+.periscope-table td > b { display: inline-block; min-width: 52px; text-align: right; }
+.periscope-empty-row { height: 152px !important; color: #858893 !important; text-align: center !important; }
+.om-flip-axis-tag { display: inline-flex; align-items: center; min-height: 17px; color: #f2a09f; font-family: var(--font-interface); font-size: 8px; font-weight: 700; letter-spacing: .035em; line-height: 1; white-space: nowrap; }
+.periscope-heading > span, .periscope-ribbon > span > small, .periscope-ribbon > .underlying-select > small, .periscope-select > span, .periscope-control-status, .periscope-provenance, .periscope-provenance b, .periscope-panel p, .periscope-source p, .periscope-panel > header > span, .periscope-empty-chart small, .periscope-source > header span, .periscope-source-name span, .periscope-source-measure > span, .periscope-table small, .om-chart-tooltip__time, .om-flip-axis-tag { font-size: var(--module-control-font); }
+@media (max-width: 1240px) {
+  .periscope-grid, .periscope-lower { grid-template-columns: 1fr; }
+  .periscope-controls { min-height: 0; flex-wrap: wrap; gap: 7px; padding: 9px 0; }
+  .periscope-select, .periscope-select:first-child { min-height: 51px; border: 1px solid #25262a; }
+  .periscope-ribbon { flex-wrap: wrap; gap: 10px 16px; padding-block: 7px; }
+  .periscope-ribbon > .underlying-select { min-height: 34px; }
+  .periscope-control-status { margin-left: 0; }
+  .periscope-source-row { grid-template-columns: minmax(160px, .9fr) repeat(2, minmax(130px, 1fr)); gap: 10px 14px; padding-block: 11px; }
+}

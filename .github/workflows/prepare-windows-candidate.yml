@@ -1,0 +1,83 @@
+name: Prepare Windows diagnostic candidate
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+concurrency:
+  group: windows-candidate
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: windows-2025
+    timeout-minutes: 60
+    steps:
+      - name: Isolate runtime paths before any application import
+        shell: powershell
+        run: |
+          $taskRoot = Join-Path $env:RUNNER_TEMP 'optionmesh-build'
+          $directories = @{ DATA='data'; CACHE='cache'; CONFIG='config'; LOG='logs' }
+          foreach ($kind in $directories.Keys) {
+            $folder = Join-Path $taskRoot $directories[$kind]
+            [IO.File]::AppendAllText($env:GITHUB_ENV, "OPTIONMESH_${kind}_ROOT=$folder`n", [Text.UTF8Encoding]::new($false))
+          }
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12.14'
+          architecture: x64
+      - name: Install locked build dependencies
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          python -m venv packaging/windows/.venv-build
+          if ($LASTEXITCODE -ne 0) { throw 'Build Python environment creation failed' }
+          $python = (Resolve-Path -LiteralPath 'packaging/windows/.venv-build/Scripts/python.exe').Path
+          & $python -m pip install --disable-pip-version-check -c requirements-windows.lock -r requirements-build.txt -r requirements-dev.txt
+          if ($LASTEXITCODE -ne 0) { throw 'Python dependency installation failed' }
+          npm.cmd ci --prefix frontend-v2
+          if ($LASTEXITCODE -ne 0) { throw 'Frontend dependency installation failed' }
+          npm.cmd ci --prefix desktop
+          if ($LASTEXITCODE -ne 0) { throw 'Desktop dependency installation failed' }
+      - name: Build locked diagnostic with the existing full pipeline
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $python = (Resolve-Path -LiteralPath 'packaging/windows/.venv-build/Scripts/python.exe').Path
+          & desktop/scripts/build-windows-x64.ps1 -DiagnosticUnsigned -PythonExecutable $python -SkipDependencyInstall
+          if ($LASTEXITCODE -ne 0) { throw 'Candidate pipeline failed' }
+      - name: Verify the candidate and its immutable source
+        shell: powershell
+        run: |
+          $version = (Get-Content desktop/package.json -Raw | ConvertFrom-Json).version
+          node desktop/scripts/stage-windows-candidate.mjs "desktop/artifacts/releases/$version" $env:GITHUB_SHA
+          if ($LASTEXITCODE -ne 0) { throw 'Candidate verification failed' }
+      - name: Test a fresh installation on the Windows runner
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $version = (Get-Content desktop/package.json -Raw | ConvertFrom-Json).version
+          $release = "desktop/artifacts/releases/$version"
+          $manifest = Get-Content -LiteralPath (Join-Path $release 'release-manifest.json') -Raw | ConvertFrom-Json
+          $installer = Join-Path $release $manifest.installer
+          $testDirectory = Join-Path $env:TEMP ("OptionMesh Installer $([char]0xe9) " + [Guid]::NewGuid().ToString('N'))
+          & desktop/scripts/smoke-installer.ps1 -Installer $installer -InstallDirectory $testDirectory -RunApplicationSmoke
+      - name: Keep a short-lived private candidate
+        if: github.event.repository.private
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: windows-diagnostic-${{ github.sha }}-${{ github.run_id }}
+          path: |
+            desktop/artifacts/releases/*/*-DIAGNOSTIC-UNSIGNED.exe
+            desktop/artifacts/releases/*/*-DIAGNOSTIC-UNSIGNED.exe.sha256
+            desktop/artifacts/releases/*/release-manifest.json
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 0

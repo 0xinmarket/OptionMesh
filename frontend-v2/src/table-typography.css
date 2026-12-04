@@ -1,0 +1,32 @@
+/* Shared operational-table scale — Option Chain is the reference surface. */
+/* Column labels */
+.alerts-table th,
+.flow-tape-table th,
+.oi-table th button,
+.chain-table-scroll th,
+.gex-table-scroll th,
+.contract-table-panel th {
+  font-size: var(--terminal-table-heading-size);
+}
+
+/* Comparable market values */
+.alerts-table td,
+.alerts-ticker b,
+.alerts-balance b,
+.alerts-balance i,
+.flow-tape-table td,
+.flow-contract,
+.flow-stock,
+.flow-ticker > span:last-child,
+.oi-table td,
+.oi-asset b,
+.oi-side-balance i,
+.chain-table-scroll td,
+.gex-table-scroll td,
+.contract-table-panel td,
+.contract-balance b,
+.contract-balance i {
+  font-size: var(--terminal-table-data-size);
+}
+
+/* Axes, legends, miniature gauges and provenance remain compact non-table UI. */

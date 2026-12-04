@@ -1,0 +1,133 @@
+{
+  "name": "optionmesh-desktop",
+  "private": true,
+  "version": "0.1.6",
+  "description": "OptionMesh Windows desktop shell",
+  "author": {
+    "name": "OptionMesh",
+    "url": "https://www.optionmesh.io"
+  },
+  "type": "module",
+  "main": "dist/main/main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prebuild": "node scripts/clean-dist.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint \"src/**/*.{ts,cts}\" \"test/**/*.ts\"",
+    "test": "vitest run && npm run test:release-preparation && npm run test:cache-seed-script && npm run test:installer-script && npm run test:distribution-script",
+    "test:release-preparation": "node --test test/stageWindowsCandidate.check.mjs",
+    "test:distribution-script": "powershell -NoProfile -ExecutionPolicy Bypass -File test/distributionScript.test.ps1",
+    "test:cache-seed-script": "powershell -NoProfile -ExecutionPolicy Bypass -File test/cacheSeedScript.test.ps1",
+    "test:installer-script": "powershell -NoProfile -ExecutionPolicy Bypass -File test/installerSmokeScript.test.ps1",
+    "validate": "npm run lint && npm run typecheck && npm run test && npm run build",
+    "icons": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-icons.ps1 && powershell -NoProfile -ExecutionPolicy Bypass -File scripts/qa-icons.ps1",
+    "presmoke:electron": "npm run icons && npm run build",
+    "smoke:electron": "node scripts/smoke-electron.mjs",
+    "presmoke:dpi": "npm run icons && npm run build",
+    "smoke:dpi": "node scripts/smoke-dpi.mjs",
+    "release:win:x64": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-windows-x64.ps1",
+    "prestart": "npm run icons && npm run build",
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@playwright/test": "1.63.0",
+    "@types/node": "^24.10.1",
+    "electron": "44.9.3",
+    "electron-builder": "^26.0.12",
+    "eslint": "^9.39.1",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.48.0",
+    "vitest": "^4.1.6"
+  },
+  "build": {
+    "appId": "com.optionmesh.terminal",
+    "productName": "OptionMesh Terminal",
+    "asar": true,
+    "directories": {
+      "output": "artifacts/releases/0.1.6"
+    },
+    "files": [
+      "dist/**",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "../docs/agent-cli.md",
+        "to": "agent-cli.md"
+      },
+      {
+        "from": "build/staging/frontend",
+        "to": "frontend",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "build/staging/engine",
+        "to": "engine",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "build/desktop-config.json",
+        "to": "desktop-config.json"
+      },
+      {
+        "from": "build/staging/updates",
+        "to": ".",
+        "filter": ["desktop-updates.json"]
+      },
+      {
+        "from": "build/staging/cache-seed",
+        "to": "cache-seed",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "build/staging/distribution",
+        "to": "distribution",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "build/icons/optionmesh-desktop-flux-white.png",
+        "to": "icon.png"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icons/optionmesh-desktop-flux-white.ico",
+      "executableName": "OptionMesh Terminal",
+      "requestedExecutionLevel": "asInvoker",
+      "artifactName": "OptionMesh-Windows-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "OptionMesh Terminal",
+      "installerIcon": "build/icons/optionmesh-desktop-flux-white.ico",
+      "uninstallerIcon": "build/icons/optionmesh-desktop-flux-white.ico",
+      "allowToChangeInstallationDirectory": true,
+      "deleteAppDataOnUninstall": false,
+      "runAfterFinish": false,
+      "buildUniversalInstaller": false
+    },
+    "publish": null
+  },
+  "dependencies": {
+    "electron-updater": "6.8.12"
+  }
+}

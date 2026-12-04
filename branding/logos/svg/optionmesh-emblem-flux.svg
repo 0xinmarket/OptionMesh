@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 13 34 36" role="img" aria-label="OptionMesh emblem">
+  <defs><linearGradient id="flux" x1="0%" y1="50%" x2="100%" y2="50%"><stop offset="0%" stop-color="#0A2E86"/><stop offset="56%" stop-color="#111184"/><stop offset="100%" stop-color="#5635B2"/></linearGradient></defs>
+  
+<path d="M 21.5 15 L 22 23.5 L 15.5 30 L 8 30 L 8 28.5 L 21.5 15 Z" fill="url(#flux)"/>
+<path d="M 23 15 L 28 15 L 28 23.5 L 38 29.5 L 37.5 31 L 28.5 31 L 23 25.5 L 23 15 Z" fill="url(#flux)"/>
+<path d="M 8 32 L 17.5 32 L 23 37.5 L 23 47 L 18 47 Q 18.75 44.42 17 43.5 L 17 38 L 9.5 35 L 8 33.5 L 8 32 Z" fill="url(#flux)"/>
+<path d="M 29.5 33 L 37.5 33 L 38 34.5 L 25.5 47 L 24 47 L 24 38.5 L 29.5 33 Z" fill="url(#flux)"/>
+</svg>

@@ -1,0 +1,163 @@
+{
+  "BTC": [
+    {
+      "id": "optionmesh-1796346616866-4vy5i",
+      "type": "trend-line",
+      "anchors": [
+        {
+          "time": 1788177600,
+          "price": 85905
+        },
+        {
+          "time": 1788180000,
+          "price": 87623.1
+        }
+      ],
+      "style": {
+        "lineColor": "#9aa8ff",
+        "lineWidth": 2,
+        "lineDash": [],
+        "fillColor": "rgba(17,17,132,.2)",
+        "fillOpacity": 0.2,
+        "showLabels": true,
+        "labelFont": "11px Futura, Futura PT, Century Gothic, Trebuchet MS, sans-serif",
+        "labelColor": "#f3f3f0"
+      },
+      "options": {
+        "visible": true,
+        "locked": false,
+        "zIndex": 0,
+        "extendLeft": false,
+        "extendRight": false,
+        "showAngle": false,
+        "showPriceChange": false,
+        "showPercentChange": false,
+        "showBars": false
+      }
+    },
+    {
+      "id": "optionmesh-1796346616921-u9y3w",
+      "type": "fib-retracement",
+      "anchors": [
+        {
+          "time": 1788177600,
+          "price": 85905
+        },
+        {
+          "time": 1788180000,
+          "price": 87623.1
+        }
+      ],
+      "style": {
+        "lineColor": "#b9a1ff",
+        "lineWidth": 2,
+        "lineDash": [],
+        "fillColor": "rgba(17,17,132,.2)",
+        "fillOpacity": 0.2,
+        "showLabels": true,
+        "labelFont": "11px Futura, Futura PT, Century Gothic, Trebuchet MS, sans-serif",
+        "labelColor": "#f3f3f0"
+      },
+      "options": {
+        "visible": true,
+        "locked": false,
+        "zIndex": 0,
+        "extendLeft": false,
+        "extendRight": false
+      }
+    },
+    {
+      "id": "optionmesh-1796346616964-v76no",
+      "type": "rectangle",
+      "anchors": [
+        {
+          "time": 1788177600,
+          "price": 85905
+        },
+        {
+          "time": 1788180000,
+          "price": 87623.1
+        }
+      ],
+      "style": {
+        "lineColor": "#9aa8ff",
+        "lineWidth": 2,
+        "lineDash": [],
+        "fillColor": "rgba(17,17,132,.2)",
+        "fillOpacity": 0.2,
+        "showLabels": true,
+        "labelFont": "11px Futura, Futura PT, Century Gothic, Trebuchet MS, sans-serif",
+        "labelColor": "#f3f3f0"
+      },
+      "options": {
+        "visible": true,
+        "locked": false,
+        "zIndex": 0,
+        "extendLeft": false,
+        "extendRight": false
+      }
+    },
+    {
+      "id": "optionmesh-1796346617005-c03bg",
+      "type": "date-price-range",
+      "anchors": [
+        {
+          "time": 1788177600,
+          "price": 85905
+        },
+        {
+          "time": 1788180000,
+          "price": 87623.1
+        }
+      ],
+      "style": {
+        "lineColor": "#9aa8ff",
+        "lineWidth": 2,
+        "lineDash": [],
+        "fillColor": "rgba(17,17,132,.2)",
+        "fillOpacity": 0.2,
+        "showLabels": true,
+        "labelFont": "11px Futura, Futura PT, Century Gothic, Trebuchet MS, sans-serif",
+        "labelColor": "#f3f3f0"
+      },
+      "options": {
+        "visible": true,
+        "locked": false,
+        "zIndex": 0,
+        "extendLeft": false,
+        "extendRight": false
+      }
+    },
+    {
+      "id": "optionmesh-1796346617040-w2wx2",
+      "type": "brush",
+      "anchors": [
+        {
+          "time": 1788177600,
+          "price": 85905
+        },
+        {
+          "time": 1788180000,
+          "price": 87623.1
+        }
+      ],
+      "style": {
+        "lineColor": "#9aa8ff",
+        "lineWidth": 2,
+        "lineDash": [],
+        "fillColor": "rgba(17,17,132,.2)",
+        "fillOpacity": 0.2,
+        "showLabels": true,
+        "labelFont": "11px Futura, Futura PT, Century Gothic, Trebuchet MS, sans-serif",
+        "labelColor": "#f3f3f0"
+      },
+      "options": {
+        "visible": true,
+        "locked": false,
+        "zIndex": 0,
+        "extendLeft": false,
+        "extendRight": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "sourceLocale": "fr-FR",
+  "targetLocale": "en-US",
+  "engine": "Argos Translate fr-en 1.9 with OptionMesh glossary post-editing",
+  "files": [
+    {
+      "filename": "OPTIONMESH_PART_00_FULL.md",
+      "sourceSha256": "5ff4376146be0d4a50f5669c28ea2db12dada475adef3c30fc6a9ac1a879ad7e",
+      "englishSha256": "5bd3bf5e9790b951f77061506b6c2a69a5d2668c2b79b5b5c6c67ddb9d295661"
+    },
+    {
+      "filename": "OPTIONMESH_PART_01_FULL.md",
+      "sourceSha256": "a87b7e2beeb5a569076ab3df4f0dc369b9d693ee0768f9895ec72d32a1f35523",
+      "englishSha256": "f6354add6b1030f8ba548db7b5cf81815c2d929b904086ea72493f972465ba3c"
+    },
+    {
+      "filename": "OPTIONMESH_PART_02_FULL.md",
+      "sourceSha256": "9f25d4678e17766ad3aedc15e4c6fb330406c2d05d69e8bbc113310d83a1193b",
+      "englishSha256": "76578d2c9df46d2915b3b17026bb3c642fa194574fd3510d286ca45426abb594"
+    },
+    {
+      "filename": "OPTIONMESH_PART_03_FULL.md",
+      "sourceSha256": "cbc67787e25cc59af33beb936ce13ae4899304a9d06270d20586eda4e72d552e",
+      "englishSha256": "b766bd90ead078032618c380cc8f01c1cc864d2b8900ea1d5b2118cb1ee05ff4"
+    },
+    {
+      "filename": "OPTIONMESH_PART_04_FULL.md",
+      "sourceSha256": "a5422738e4f90ece380701d9c0881858fd70c97117f4814f412612dfedc998d5",
+      "englishSha256": "c646e5533f9a0a105bf165c3ecc49e41cab51dd9d8515e640d2cb342a1713c7d"
+    },
+    {
+      "filename": "OPTIONMESH_PART_05_FULL.md",
+      "sourceSha256": "c25821bc59862215ec170f23bd9429bedfe0a91313d4a1cc6953892032454914",
+      "englishSha256": "ab9062603523df219279f990be94d49da99357e88f115f3772fd0f5f3cbd23ab"
+    },
+    {
+      "filename": "OPTIONMESH_PART_06_FULL.md",
+      "sourceSha256": "0288a62308691cf9842994088738643d321101048669e184677942a2e344425d",
+      "englishSha256": "b74d219f50481c2ecbfbd88938627e1dd77abde8d000f8b24af3ffded4c2fdeb"
+    },
+    {
+      "filename": "OPTIONMESH_PART_07_FULL.md",
+      "sourceSha256": "d855d08de80031ff495437c719b68486a8611dfbdae49b05435b4cc6b37b1ef3",
+      "englishSha256": "d1226a306ba92973b605df5dd9c5addf98854958407c2723e1e65e5156489198"
+    },
+    {
+      "filename": "OPTIONMESH_PART_08_FULL.md",
+      "sourceSha256": "a9d8b69c21595419a859549dbe2ca732d885cc571b41f4a84e25fe9d81f74ddf",
+      "englishSha256": "2b94d276978b9d822aa316a3802229e4561d107e26452fd5f01dc4a3af8b4582"
+    },
+    {
+      "filename": "OPTIONMESH_PART_10_FULL.md",
+      "sourceSha256": "14aed6dc408955dfc525ebd9043edce83f440415467ddcce1522c1ec7e3e53fd",
+      "englishSha256": "77e198ce9d8c910ccd82091c8b544679b27335415c4068f85f8d8a84623da2a0"
+    },
+    {
+      "filename": "OPTIONS_PART_00_FULL.md",
+      "sourceSha256": "3f2e80f529f930a60f7fa1bdf1bb1e5d2a9c0e0be1eb9ca1037e897bd1465ed1",
+      "englishSha256": "95c3af0ea9e05389f631644f36303d8a890a08cd248bfd4ef4765dcb2d1ffd92"
+    },
+    {
+      "filename": "OPTIONS_PART_01_FULL.md",
+      "sourceSha256": "58011382bc8573ac4da2ccf6403a773ba8b70f8f7842ef8e1cc51244f116deba",
+      "englishSha256": "a0e818b7153d9675e25b2392e55ff52062bbed6a1a7e216a5262137fb57d6fb4"
+    },
+    {
+      "filename": "OPTIONS_PART_02_FULL.md",
+      "sourceSha256": "a2e634e0ad36e15753e1100bf059f0e29f52a4364c082183961293646876b031",
+      "englishSha256": "a31f35159c102b450da0f81254c0eaf3d73ba1b9b5b75975bfa3948630495434"
+    },
+    {
+      "filename": "OPTIONS_PART_03_FULL.md",
+      "sourceSha256": "3a2df1c6d650afcf4f57d3cd4c9944362c319b683e19398177f5ac6a89c83792",
+      "englishSha256": "7b7b7ad14a2af70eb35b902b5eed23757529117de90eed4289f9d069da7a4c2d"
+    },
+    {
+      "filename": "OPTIONS_PART_04_FULL.md",
+      "sourceSha256": "797843e114ec3ddd73c2427808ec54c14ee8e00abeeeb226387dbb4a127644a0",
+      "englishSha256": "a7f19b31e46e13e51b265f9a6dc25045812892ab0d492eb50aa153db85032184"
+    },
+    {
+      "filename": "OPTIONS_PART_05_FULL.md",
+      "sourceSha256": "547e73b8474b4b7b776f2529ace451567e87012acc13f0aed55dd0cca71fcd1a",
+      "englishSha256": "e838d1f71b1aa9aab2d3b49a95a5a8023f63d4561a69841c3928be105f8a3959"
+    },
+    {
+      "filename": "OPTIONS_PART_06_FULL.md",
+      "sourceSha256": "78ca6c8ac4f4921eabc5c1eed4342dda4a431783a3563be2612c882825551156",
+      "englishSha256": "f5306a4bc98376b42dd43be1f87df154643756b976126baa48152a3c0e7a224f"
+    },
+    {
+      "filename": "OPTIONS_PART_07_FULL.md",
+      "sourceSha256": "a40d91b6147d9f8c9c7792222e30d15d7ab031f71252efa08041b9ba030e9cac",
+      "englishSha256": "7c78338bdfc0a7cabcdce695a97e294f511391bf97cf19e903f79fdbfcf2913e"
+    },
+    {
+      "filename": "OPTIONS_PART_08_FULL.md",
+      "sourceSha256": "20cbd23377a7a93bb9ffb7ea057c903567ef61b73207138c6e68dc2f86f68849",
+      "englishSha256": "d1b05fec9ec7724d448dc30050440a7e44aedd0b5d349d9daebe5e32bddb5307"
+    },
+    {
+      "filename": "OPTIONS_PART_09_FULL.md",
+      "sourceSha256": "979d642a176a8c20d6e9a7764015d146df95c0250b179a1624691a6137272d45",
+      "englishSha256": "47cdf385e6769a6286b357a36121148825b9c214b8aef48418c6a87df1341a9a"
+    },
+    {
+      "filename": "OPTIONS_PART_10_FULL.md",
+      "sourceSha256": "793bd1d8378c39e29d897e652bc00d3619354ec58154d9f7163016513ad8be91",
+      "englishSha256": "9765fb2e68f1589957b41615bcb6d3a53ba2285947a2110c194827e853ba055a"
+    },
+    {
+      "filename": "OPTIONS_PART_11_FULL.md",
+      "sourceSha256": "b667a64907faec5a54fa8c60f4e30093b39f7f20f458e5b6fe1c59c46acb962e",
+      "englishSha256": "0c5ae1e16096227f33456e8134373baf5b4479c80767998f377fb7caedaf040c"
+    },
+    {
+      "filename": "OPTIONS_PART_12_FULL.md",
+      "sourceSha256": "c90e64b3e56c1091c5662443c884bf673b5e8ecd0ced2141c8c70c0eae19e069",
+      "englishSha256": "75dbd907ad29269ca00e962019c5500ad7003c8dae62bb4f84c68bf36551bc92"
+    },
+    {
+      "filename": "OPTIONS_PART_13_FULL.md",
+      "sourceSha256": "9c7ce7ecee6c3b5e360b30ccbb8b893556a0d340a6300a95de76e17c6c029f6d",
+      "englishSha256": "bde90564ee31b1c43fcd2e245e732b92093136ae52596b6e71f92581121f8acf"
+    },
+    {
+      "filename": "OPTIONS_PART_14_FULL.md",
+      "sourceSha256": "96877fb952b27f14d55f6a1426fb8e05a623f738e66ecd1786e22dc446abd5d8",
+      "englishSha256": "36e3f31e775c1d6a09303c2d79b946dcb5af169d0c748ef0f2edb756833013df"
+    }
+  ],
+  "renumbering": {
+    "version": "1.0",
+    "convention": "Chapter 1, Lesson 1.1; Chapter 2, Lesson 2.1; no learner-facing chapter zero"
+  }
+}

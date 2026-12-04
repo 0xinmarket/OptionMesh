@@ -1,0 +1,52 @@
+/*
+ * OptionMesh interface typeface.
+ * Self-hosted WOFF2 assets keep the terminal visually stable and independent
+ * from third-party font CDNs.
+ */
+@font-face {
+  font-family: "Futura";
+  src: url("./assets/fonts/futura/Futura-Book.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Futura";
+  src: url("./assets/fonts/futura/Futura-Medium.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Futura";
+  src: url("./assets/fonts/futura/Futura-Medium.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Futura";
+  src: url("./assets/fonts/futura/Futura-Bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Futura";
+  src: url("./assets/fonts/futura/Futura-ExtraBold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Futura";
+  src: url("./assets/fonts/futura/Futura-ExtraBold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+}

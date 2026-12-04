@@ -1,0 +1,83 @@
+.underlying-context-bar {
+  position: relative;
+  display: flex;
+  min-height: 53px;
+  align-items: center;
+  gap: 13px;
+  border: 1px solid #292a2f;
+  border-radius: 8px;
+  background: #050506;
+  padding: 0 14px;
+  color: #a7a9b1;
+  font-family: var(--font-interface, "Futura", sans-serif);
+  font-variant-numeric: tabular-nums;
+}
+
+.underlying-context-bar > .underlying-select {
+  min-width: 86px;
+  flex: 0 0 auto;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.underlying-context-bar > .underlying-select > small {
+  display: block;
+  color: #85878e;
+  font-size: 7px;
+  font-weight: 500;
+  letter-spacing: .12em;
+}
+
+.underlying-context-bar > .underlying-select .underlying-select-trigger {
+  height: 29px;
+  border: 0;
+  background: transparent;
+  padding: 0;
+}
+
+.underlying-context-bar > .underlying-select .underlying-select-trigger strong {
+  margin-top: 3px;
+  color: #f7f7f4;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.underlying-context-bar > .underlying-select .underlying-select-menu {
+  right: auto;
+  left: -9px;
+}
+
+.underlying-context-bar .underlying-context-meta,
+.underlying-context-bar .chain-context-state,
+.underlying-context-bar .zero-context-state {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-left: auto;
+  color: #91939a;
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: .08em;
+  white-space: nowrap;
+}
+
+.underlying-context-bar .underlying-context-meta .is-live {
+  color: var(--signal-call);
+}
+
+@media (max-width: 840px) {
+  .underlying-context-bar {
+    min-height: 0;
+    flex-wrap: wrap;
+    padding: 10px 12px;
+  }
+
+  .underlying-context-bar .underlying-context-meta,
+  .underlying-context-bar .chain-context-state,
+  .underlying-context-bar .zero-context-state {
+    width: 100%;
+    flex-wrap: wrap;
+    margin-left: 0;
+  }
+}

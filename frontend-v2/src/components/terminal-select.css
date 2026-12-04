@@ -1,0 +1,11 @@
+.terminal-select-trigger { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 8px; margin-top: 3px; border: 0; background: transparent; color: #f2f2ee; padding: 0; font: inherit; font-size: 10px; font-weight: 700; cursor: pointer; }
+.terminal-select-trigger:disabled { color: #777a84; cursor: not-allowed; }
+.terminal-select-trigger svg { width: 12px; height: 12px; flex: 0 0 12px; fill: none; stroke: #858995; stroke-width: 1.2; }
+.terminal-select.is-open .terminal-select-trigger svg { transform: rotate(180deg); stroke: #aeb8ff; }
+.terminal-select-menu { position: absolute; z-index: 30; top: calc(100% + 4px); left: 0; width: 100%; border: 1px solid #393a42; border-radius: 6px; background: #09090c; box-shadow: 0 14px 28px rgba(0,0,0,.46); padding: 5px; }
+.terminal-select-menu::before { position: absolute; top: -1px; right: 8px; left: 8px; height: 1px; background: linear-gradient(90deg,#3a2575,#111184 52%,#0a2e86); content: ''; }
+.terminal-select-menu button { display: block; width: 100%; min-height: var(--module-control-height); border: 0; border-radius: 3px; background: transparent; color: #bfc0c6; padding: 7px 8px; font: inherit; font-size: var(--module-control-font); text-align: left; cursor: pointer; }
+.terminal-select-menu button:hover { background: var(--flux-hover); color: #fff; }
+.terminal-select-menu button.is-selected { background: linear-gradient(90deg,rgba(58,37,117,.78),rgba(17,17,132,.74) 52%,rgba(10,46,134,.66)); color: #fff; }
+.terminal-select-menu button.is-selected::after { float: right; content: '•'; }
+.terminal-select button:focus-visible { outline: 2px solid #8d86ff; outline-offset: 2px; }
