@@ -17,7 +17,7 @@ Compare public quotes and trades across **12 configured market data venues**. Op
 
 > **How does AGG add up open interest?** In a synthetic test, 2 Bybit contracts at 1 BTC each and 100 OKX contracts at 0.01 BTC each give **2 BTC + 1 BTC = 3 BTC of open interest**. The different contract sizes explain why the engine converts the quantities first. [Check the calculation](tests/test_aggregation.py)
 
-**Unsigned Windows x64 beta in qualification.** The installer link will appear here after qualification and publication. The 0.1.5 source is free for personal use. Professional or commercial use requires prior written permission. [License](LICENSE)
+**Unsigned Windows x64 beta.** [Download OptionMesh 0.1.6](https://github.com/0xinmarket/OptionMesh/releases/download/v0.1.6/OptionMesh-Windows-x64.exe). Windows may warn or block installation depending on your settings. OptionMesh is free for personal use. Professional or commercial use requires prior written permission. [License](LICENSE)
 
 <p align="center">
   <a href="https://www.optionmesh.io/"><img src="docs/readme/website.svg" alt="Visit the OptionMesh website" height="38"></a>
@@ -257,7 +257,7 @@ Preferences, retained market history, Academy notes and lesson progress belong t
 
 ## Command line for agents
 
-A read-only CLI is in development for scripts and agents. It reads market data and diagnostics from the same local engine as the desktop panels. The planned Windows installer will include the desktop app, CLI and runtime together, with no separate Python download. The 0.1.5 source snapshot predates the CLI.
+The Windows beta includes the desktop app, a read-only CLI and the local engine, with no separate Python download. The CLI reads market data and diagnostics from the same local engine as the desktop panels. See the [CLI guide](docs/agent-cli.md) for setup and commands.
 
 In the **development build**, run the following from the application directory. The first command describes the available commands and parameters as JSON and works with the terminal closed. The second asks the running desktop engine for up to five BTC chain rows from Deribit.
 
