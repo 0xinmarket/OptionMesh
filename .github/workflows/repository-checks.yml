@@ -1,0 +1,68 @@
+name: Repository checks
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: repository-checks-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Repository checks
+    runs-on: windows-2025
+    timeout-minutes: 20
+    env:
+      ELECTRON_SKIP_BINARY_DOWNLOAD: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12.14'
+          architecture: x64
+      - name: Isolate runtime data
+        shell: pwsh
+        run: |
+          $root = Join-Path $env:RUNNER_TEMP 'optionmesh-repository-checks'
+          foreach ($kind in 'DATA', 'CACHE', 'CONFIG', 'LOG') {
+            $directory = Join-Path $root ($kind.ToLowerInvariant())
+            New-Item -ItemType Directory -Path $directory -Force | Out-Null
+            "OPTIONMESH_${kind}_ROOT=$directory" >> $env:GITHUB_ENV
+          }
+      - name: Test the Python CLI and distribution preparation
+        shell: pwsh
+        run: |
+          python -m pip install --disable-pip-version-check -c requirements-windows.lock -r requirements-dev.txt
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -m pytest -q tests/test_agent_cli.py desktop/test/test_distribution_preparation.py
+      - name: Check the frontend
+        shell: pwsh
+        working-directory: frontend-v2
+        run: |
+          npm ci
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          npm run lint
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          npm run typecheck
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          npm test
+      - name: Check desktop release and update behavior
+        shell: pwsh
+        working-directory: desktop
+        run: |
+          npm ci
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          npm run typecheck
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          npm exec --offline -- vitest run test/buildConfig.test.ts test/releaseConfig.test.ts test/updates.test.ts
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          npm run test:release-preparation

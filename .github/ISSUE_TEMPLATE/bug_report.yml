@@ -1,0 +1,44 @@
+name: Report a bug
+description: Report a reproducible problem with the OptionMesh terminal or installer.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Remove credentials, account identifiers, and private data from screenshots and diagnostics. Use the private Security form for vulnerabilities.
+  - type: input
+    id: version
+    attributes:
+      label: OptionMesh version
+      placeholder: "Example: 0.1.7"
+    validations:
+      required: true
+  - type: input
+    id: module
+    attributes:
+      label: Module or area
+      placeholder: "Example: Option Chain, installer, or CLI"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed result
+    validations:
+      required: true
+  - type: textarea
+    id: market_context
+    attributes:
+      label: Market context and evidence
+      description: When relevant, include the underlying, expiry, data mode, venues, and displayed market time. Attach a redacted screenshot if helpful.

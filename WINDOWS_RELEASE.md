@@ -49,6 +49,9 @@ The script checks the hashes of these two synthetic profile files after each ins
 
 ## Publish after approval
 
-Prepare the GitHub release as a draft under the candidate's tag and mark it as a pre-release. Compare the source revision, release notes, attachments and hashes with the accepted candidate. After explicit publication approval, publish manually, verify the download anonymously and check that the beta appears in the public update feed. Link the README and website to that tagged release after confirming the downloaded file matches the accepted hash. The download takes the form `https://github.com/0xinmarket/OptionMesh/releases/download/v<version>/OptionMesh-Windows-x64.exe`.
+1. Verify the candidate commit and its tag. Prepare a GitHub release draft for that exact tag and mark Windows betas as pre-releases so the beta updater can discover them.
+2. Attach the exact qualified EXE, SHA-256 checksum file and release manifest before publishing. Verify the source revision, release notes, asset names and hashes while the release is still a draft. Release immutability locks the tag and assets after publication for releases covered by the repository setting.
+3. After explicit approval, publish manually. Check the beta in the public update feed and download the installer anonymously. Compare its SHA-256 with the qualified file, then update the README's links to the installer and source tag. The direct installer URL is `https://github.com/0xinmarket/OptionMesh/releases/download/v<version>/OptionMesh-Windows-x64.exe`.
+4. Before a stable release, qualify migration from the current beta. The beta channel currently discovers pre-releases only.
 
 If a published release needs to be withdrawn, preserve the local user data and ship a fix with a higher version.
