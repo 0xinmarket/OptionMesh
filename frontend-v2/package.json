@@ -1,7 +1,7 @@
 {
   "name": "optionmesh-terminal",
   "private": true,
-  "version": "0.1.6",
+  "version": "0.1.7",
   "type": "module",
   "scripts": {
     "training:sync": "node scripts/sync-training-content.mjs",

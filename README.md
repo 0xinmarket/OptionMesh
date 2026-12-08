@@ -275,6 +275,8 @@ $cli = Join-Path (Split-Path -Parent $desktopExe) 'resources\engine\optionmesh.e
 
 ## Build from source
 
+Use the [v0.1.7 source tag](https://github.com/0xinmarket/OptionMesh/tree/v0.1.7) for the exact revision used to build the published installer. Use the current default branch for development.
+
 To build the desktop snapshot, start at the root of a clean Windows x64 clone with Windows PowerShell 5.1, Node.js 24 and CPython 3.12.14 x64. Use a portable Python build with working TLS certificate verification. Set the first line to the path of that interpreter.
 
 ```powershell
@@ -301,7 +303,9 @@ The build produces an unsigned diagnostic installer, manifest and checksum under
 
 ## Support and license
 
-**Report a problem.** Include the app version, panel, underlying, expiry, data mode, venues and displayed market time. A short reproduction and a redacted screenshot help distinguish a missing field from a connection issue. Keep private notes and full profile data on your computer. [Contact OptionMesh](https://www.optionmesh.io/support/#contact)
+**Report a bug or suggest an improvement.** Use the [GitHub issue forms](https://github.com/0xinmarket/OptionMesh/issues/new/choose). Keep private notes and full profile data on your computer. For security concerns, use [GitHub's private vulnerability form](https://github.com/0xinmarket/OptionMesh/security/advisories/new).
+
+**Contribute.** Open a pull request from a working branch and check the test results before a maintainer merges it. See [Contributing](CONTRIBUTING.md) and the [security policy](SECURITY.md).
 
 **Use, modify and share.** The source code is public. You may use OptionMesh and its source free of charge for personal purposes, including research on your own investments. You may modify the code and share derivative versions free of charge under the same license. Credit OptionMesh, preserve the existing rights notices and prominently label the work “unofficial version”. [License](LICENSE) · [Third-party notices](docs/distribution/notices/)
 

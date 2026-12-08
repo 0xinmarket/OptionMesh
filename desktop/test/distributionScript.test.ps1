@@ -36,7 +36,7 @@ try {
     } finally { Remove-Item -LiteralPath $testNotes -ErrorAction SilentlyContinue }
     $betaBuilder = $buildAst.Find({
         param($ast)
-        $ast -is [Management.Automation.Language.FunctionDefinitionAst] -and $ast.Name -eq 'New-PublicBetaProject'
+        $ast -is [Management.Automation.Language.FunctionDefinitionAst] -and $ast.Name -eq 'New-WindowsPackageProject'
     }, $true)
     if (!$betaBuilder) { throw 'Public beta staging function is missing.' }
     . ([scriptblock]::Create($betaBuilder.Extent.Text))
@@ -49,7 +49,7 @@ try {
         Copy-Item -LiteralPath (Join-Path $repoRoot 'desktop/scripts/public-beta-installer.nsh') -Destination $fixtureScripts
         Copy-Item -LiteralPath (Join-Path $repoRoot 'desktop/package.json') -Destination $fixtureDesktop
         $expected = (Get-Content -Raw -LiteralPath (Join-Path $fixtureDesktop 'package.json') | ConvertFrom-Json).build
-        $betaRoot = New-PublicBetaProject -DesktopRoot $fixtureDesktop -StagingRoot $fixture -ReleaseRoot (Join-Path $fixture 'release')
+        $betaRoot = New-WindowsPackageProject -DesktopRoot $fixtureDesktop -StagingRoot $fixture -ReleaseRoot (Join-Path $fixture 'release') -PublicBeta
         $config = Get-Content -Raw -LiteralPath (Join-Path $betaRoot 'electron-builder.json') | ConvertFrom-Json
         if (!$config.nsis.oneClick -or !$config.nsis.runAfterFinish -or $config.nsis.allowToChangeInstallationDirectory) {
             throw 'The beta must install and launch without an install-location page.'
