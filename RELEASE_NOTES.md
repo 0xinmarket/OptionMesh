@@ -1,13 +1,7 @@
-# v0.1.6
+# v0.1.7
 
-- The Windows installer includes a command-line reader for local agents. Open the terminal, then use the bundled CLI to discover commands and read market health, sources, instruments, observed option trades, chain quotes and the volatility index.
-
-- OptionMesh opens directly without an activation step.
-- Academy and locally retained market data are available offline.
-- The data feed reports when live data is unavailable, even if Windows still reports a local network connection.
-- The update arrow shows available Windows beta releases and offers a direct download of the selected installer.
-- The Windows beta installer opens OptionMesh when installation finishes. To update, save your work and close OptionMesh before opening the downloaded installer.
-- Closing OptionMesh waits for Academy notes and preferences to be saved. If saving fails, the terminal stays open so you can retry.
-- The beta installer asks you to close OptionMesh if it is still running.
-- Windows may show a security warning or block this unsigned beta, depending on local settings.
-- Charting Tool preserves saved drawings and the existing Fibonacci colors, measurement panel, and brush endpoints.
+- OptionMesh opens directly without an account or activation key. The local terminal, Academy and saved market observations are available offline.
+- When a newer Windows beta is available, the update arrow shows the current version and the release notes. Choose Download installer to open the official GitHub download.
+- Save your Academy notes and close OptionMesh before running the new installer. The installer preserves local settings, history and Academy progress.
+- This Windows installer is unsigned. The SHA-256 checksum and release manifest are provided with the GitHub release.
+- The Windows x64 installer includes the terminal, the local engine and the read-only CLI.

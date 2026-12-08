@@ -43,16 +43,14 @@ and distribution of the new installer.
 
 ## Windows updater dependencies
 
-The installed `electron-updater@6.8.12` production dependency closure is now
-included in the inventory. Existing package versions were retained; npm
-deduplicated shared dependencies. Automatic updates remain disabled in the
-diagnostic build; no client release has been approved.
+The Windows package retains the pinned `electron-updater@6.8.12` and its MIT
+license. Its staged Node dependencies are listed in the notice inventory.
+The build replaces the updater's deferred-value import with an OptionMesh
+implementation after verifying the upstream file hash. The upstream
+`lazy-val@1.0.5` archive declares MIT but provides no complete license text.
+It remains a build-tool dependency and the package checks that the
+application archive excludes it. The manual GitHub beta archive excludes
+all runtime Node dependencies.
 
-`lazy-val@1.0.5` declares MIT but its installed archive contains no complete
-license text. Its published gitHead `b69ad4119f1b19bdab13c61ee2fcc88d46b89071`
-also contains no LICENSE/COPYING/NOTICE. [Published source revision](https://github.com/develar/lazy-val/tree/b69ad4119f1b19bdab13c61ee2fcc88d46b89071).
-The original package metadata remains in the source inventory. Builds that
-ship the signed update SDK still require the exact versioned text and review.
-The manual GitHub beta is built in a separate application directory and the
-build checks that its archive ships no runtime Node dependencies. This keeps
-`electron-updater` and `lazy-val` out of the beta application.
+Updated notice inventories must match the private distribution approval
+record before any public release build.
